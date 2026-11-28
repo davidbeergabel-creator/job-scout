@@ -1,29 +1,23 @@
 {
-  "board_errors": 8,
+  "board_errors": 3,
   "boards": 143,
   "failed_boards": [
-    "Cognyte (comeet-page:no token)",
-    "Dataloop (comeet-page:no token)",
-    "Infinidat (comeet-page:no token)",
     "Max (recruitee:404)",
-    "MazeBolt (comeet-page:no token)",
     "Mitiga (comeet-page:no token)",
-    "Nym Health (comeet-page:no token)",
     "Valens (recruitee:404)"
   ],
   "jsearch": null,
   "linkedin": {
-    "error": "429: <html><head>\n    <meta http-equiv=\"refresh\" content=\"1;url=https://www.linkedin.com\" />\n    <script type=\"text/javascrip",
     "requests": 12,
-    "results": 58,
+    "results": 59,
     "statuses": [
       200,
       200,
-      429,
       200,
       200,
       200,
-      429,
+      200,
+      200,
       200,
       200,
       200,
@@ -33,7 +27,7 @@
   },
   "new": 0,
   "notion": "nothing new",
-  "raw": 3540,
-  "relevant": 45,
-  "run": "2026-11-28T11:40:06+00:00"
+  "raw": 3631,
+  "relevant": 46,
+  "run": "2026-11-28T22:08:22+00:00"
 }
