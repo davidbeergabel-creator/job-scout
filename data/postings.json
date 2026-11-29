@@ -96,14 +96,6 @@
     "url": "https://job-boards.eu.greenhouse.io/scaleops/jobs/4971272101"
   },
   {
-    "company": "SQLink Group",
-    "location": "Tel Aviv District, Israel",
-    "posted": "2026-11-22",
-    "source": "linkedin",
-    "title": "Head of Digital, Data & AI",
-    "url": "https://il.linkedin.com/jobs/view/head-of-digital-data-ai-at-sqlink-group-4492352653"
-  },
-  {
     "company": "Dun & Bradstreet (Israel) Ltd.",
     "location": "Bnei Brak, Tel Aviv District, Israel",
     "posted": "2026-11-23",
@@ -312,15 +304,6 @@
     "url": "https://il.linkedin.com/jobs/view/%D7%93%D7%A8%D7%95%D7%A9-%D7%94-vp-sales-%D7%A1%D7%9E%D7%A0%D7%9B-%D7%9C-%D7%99%D7%AA-%D7%9E%D7%9B%D7%99%D7%A8%D7%95%D7%AA-4493811818"
   },
   {
-    "company": "DealHub",
-    "found": "2026-11-29",
-    "location": "Holon, IL",
-    "posted": "2026-11-27",
-    "source": "comeet:86.005",
-    "title": "VP Sales",
-    "url": "https://dealhub.io/careers/A3.27E/vp-sales/"
-  },
-  {
     "company": "Jobgether",
     "location": "Israel",
     "posted": "2026-11-27",
@@ -354,7 +337,6 @@
   },
   {
     "company": "DealHub",
-    "found": "2026-11-29",
     "location": "Holon, IL",
     "posted": "2026-11-28",
     "source": "comeet:86.005",
@@ -367,26 +349,49 @@
     "location": "Migdal HaEmeq, North District, Israel",
     "posted": "2026-11-29",
     "source": "linkedin",
-    "title": "Director of Operations (m/f/d)",
-    "url": "https://il.linkedin.com/jobs/view/director-of-operations-m-f-d-at-bruker-4496085041"
+    "title": "Director of Operations (m/f/d) (Location: Israel)",
+    "url": "https://il.linkedin.com/jobs/view/director-of-operations-m-f-d-location-israel-at-bruker-4496085041"
   },
   {
     "company": "DealHub",
-    "found": "2026-11-29",
     "location": "Holon, IL",
     "posted": "2026-11-29",
     "source": "comeet:86.005",
     "title": "Director of Customer Success Operations",
-    "url": "https://dealhub.io/careers/c6.464/director-of-customer-success-operations/?-updates"
+    "url": "https://dealhub.io/careers/c6.464/director-of-customer-success-operations/"
+  },
+  {
+    "company": "DealHub",
+    "location": "Holon, IL",
+    "posted": "2026-11-29",
+    "source": "comeet:86.005",
+    "title": "VP Sales",
+    "url": "https://dealhub.io/careers/a3.27e/vp-sales/"
+  },
+  {
+    "company": "GeoEdge",
+    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+    "posted": "2026-11-29",
+    "source": "linkedin",
+    "title": "VP Marketing",
+    "url": "https://il.linkedin.com/jobs/view/vp-marketing-at-geoedge-4489382979"
   },
   {
     "company": "JFrog",
-    "found": "2026-11-29",
     "location": "Tel Aviv, Israel",
     "posted": "2026-11-29",
     "source": "greenhouse:jfrog",
     "title": "Director of Product Management, AI Security",
     "url": "https://join.jfrog.com/job/?job=8427429&gh_jid=8427429"
+  },
+  {
+    "company": "Kubeus",
+    "found": "2026-11-29",
+    "location": "Tel Aviv District, Israel",
+    "posted": "2026-11-29",
+    "source": "linkedin",
+    "title": "Founding Head of Sales (Equity + Comission)",
+    "url": "https://il.linkedin.com/jobs/view/founding-head-of-sales-equity-%2B-comission-at-kubeus-4494298269"
   },
   {
     "company": "LiveU",
@@ -402,16 +407,7 @@
     "posted": "2026-11-29",
     "source": "comeet:A1.00C",
     "title": "Director of operations",
-    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-supply-chain/all/"
-  },
-  {
-    "company": "NYJL",
-    "found": "2026-11-29",
-    "location": "Tel Aviv District, Israel",
-    "posted": "2026-11-29",
-    "source": "linkedin",
-    "title": "Head of Growth",
-    "url": "https://il.linkedin.com/jobs/view/head-of-growth-at-nyjl-4494279462"
+    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-of-operations/all/"
   },
   {
     "company": "Personetics",
@@ -422,16 +418,24 @@
     "url": "https://personetics.com/us/careers/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
   },
   {
-    "company": "Personetics",
-    "location": "Giv'atayim, IL",
+    "company": "Riverside",
+    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
     "posted": "2026-11-29",
-    "source": "comeet:83.00A",
-    "title": "Head of AI",
-    "url": "https://personetics.com/us/careers/co/tel-aviv-israel/E5.075/head-of-ai/all/"
+    "source": "linkedin",
+    "title": "VP Marketing",
+    "url": "https://il.linkedin.com/jobs/view/vp-marketing-at-riverside-4470804423"
+  },
+  {
+    "company": "Stealth AI Startup",
+    "found": "2026-11-29",
+    "location": "Tel Aviv District, Israel",
+    "posted": "2026-11-29",
+    "source": "linkedin",
+    "title": "Head of Government Sales",
+    "url": "https://il.linkedin.com/jobs/view/head-of-government-sales-at-stealth-ai-startup-4495617417"
   },
   {
     "company": "Undisclosed",
-    "found": "2026-11-29",
     "location": "Tel Aviv District, Israel",
     "posted": "2026-11-29",
     "source": "linkedin",
