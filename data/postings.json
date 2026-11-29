@@ -136,14 +136,6 @@
     "url": "https://il.linkedin.com/jobs/view/head-of-ai-at-ma%C3%ABlys-4481080694"
   },
   {
-    "company": "Okoora",
-    "location": "Ramat Gan, Tel Aviv District, Israel",
-    "posted": "2026-11-23",
-    "source": "linkedin",
-    "title": "Head of Growth",
-    "url": "https://il.linkedin.com/jobs/view/head-of-growth-at-okoora-4490290513"
-  },
-  {
     "company": "Recruitx",
     "location": "Tel Aviv District, Israel",
     "posted": "2026-11-23",
@@ -240,14 +232,6 @@
     "url": "https://il.linkedin.com/jobs/view/head-of-business-operations-at-logz-io-4494612151"
   },
   {
-    "company": "Mixtiles",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-11-25",
-    "source": "linkedin",
-    "title": "Director Revenue Growth, easyplant",
-    "url": "https://il.linkedin.com/jobs/view/director-revenue-growth-easyplant-at-mixtiles-4494617464"
-  },
-  {
     "company": "Voodoo",
     "location": "Raanana, Center District, Israel",
     "posted": "2026-11-25",
@@ -328,12 +312,13 @@
     "url": "https://il.linkedin.com/jobs/view/%D7%93%D7%A8%D7%95%D7%A9-%D7%94-vp-sales-%D7%A1%D7%9E%D7%A0%D7%9B-%D7%9C-%D7%99%D7%AA-%D7%9E%D7%9B%D7%99%D7%A8%D7%95%D7%AA-4493811818"
   },
   {
-    "company": "Strauss Water Ltd. שטראוס מים",
-    "location": "Or Yehuda, Tel Aviv District, Israel",
-    "posted": "2026-11-26",
-    "source": "linkedin",
-    "title": "Head of Customer Experience & Service",
-    "url": "https://il.linkedin.com/jobs/view/head-of-customer-experience-service-at-strauss-water-ltd-%D7%A9%D7%98%D7%A8%D7%90%D7%95%D7%A1-%D7%9E%D7%99%D7%9D-4493821635"
+    "company": "DealHub",
+    "found": "2026-11-29",
+    "location": "Holon, IL",
+    "posted": "2026-11-27",
+    "source": "comeet:86.005",
+    "title": "VP Sales",
+    "url": "https://dealhub.io/careers/A3.27E/vp-sales/"
   },
   {
     "company": "Jobgether",
@@ -368,17 +353,70 @@
     "url": "https://il.linkedin.com/jobs/view/business-unit-director-solid-tumors-israel-at-beone-medicines-4487361085"
   },
   {
+    "company": "DealHub",
+    "found": "2026-11-29",
+    "location": "Holon, IL",
+    "posted": "2026-11-28",
+    "source": "comeet:86.005",
+    "title": "Head of Integrated Marketing",
+    "url": "https://dealhub.io/careers/C0.47A/head-of-integrated-marketing/"
+  },
+  {
+    "company": "Bruker",
+    "found": "2026-11-29",
+    "location": "Migdal HaEmeq, North District, Israel",
+    "posted": "2026-11-29",
+    "source": "linkedin",
+    "title": "Director of Operations (m/f/d)",
+    "url": "https://il.linkedin.com/jobs/view/director-of-operations-m-f-d-at-bruker-4496085041"
+  },
+  {
+    "company": "DealHub",
+    "found": "2026-11-29",
+    "location": "Holon, IL",
+    "posted": "2026-11-29",
+    "source": "comeet:86.005",
+    "title": "Director of Customer Success Operations",
+    "url": "https://dealhub.io/careers/c6.464/director-of-customer-success-operations/?-updates"
+  },
+  {
+    "company": "JFrog",
+    "found": "2026-11-29",
+    "location": "Tel Aviv, Israel",
+    "posted": "2026-11-29",
+    "source": "greenhouse:jfrog",
+    "title": "Director of Product Management, AI Security",
+    "url": "https://join.jfrog.com/job/?job=8427429&gh_jid=8427429"
+  },
+  {
+    "company": "LiveU",
+    "location": "Kfar Saba, Center District, Israel",
+    "posted": "2026-11-29",
+    "source": "linkedin",
+    "title": "Director of Data & AI",
+    "url": "https://il.linkedin.com/jobs/view/director-of-data-ai-at-liveu-4479504662"
+  },
+  {
     "company": "Lumenis",
     "location": "Petah Tikva, IL",
-    "posted": "2026-11-28",
+    "posted": "2026-11-29",
     "source": "comeet:A1.00C",
     "title": "Director of operations",
-    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-of-operations/all/"
+    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-supply-chain/all/"
+  },
+  {
+    "company": "NYJL",
+    "found": "2026-11-29",
+    "location": "Tel Aviv District, Israel",
+    "posted": "2026-11-29",
+    "source": "linkedin",
+    "title": "Head of Growth",
+    "url": "https://il.linkedin.com/jobs/view/head-of-growth-at-nyjl-4494279462"
   },
   {
     "company": "Personetics",
     "location": "Giv'atayim, IL",
-    "posted": "2026-11-28",
+    "posted": "2026-11-29",
     "source": "comeet:83.00A",
     "title": "Director Content & Corporate Marketing",
     "url": "https://personetics.com/us/careers/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
@@ -386,9 +424,18 @@
   {
     "company": "Personetics",
     "location": "Giv'atayim, IL",
-    "posted": "2026-11-28",
+    "posted": "2026-11-29",
     "source": "comeet:83.00A",
     "title": "Head of AI",
-    "url": "https://personetics.com/us/careers/co/tel-aviv-israel/E5.075/head-of-ai/"
+    "url": "https://personetics.com/us/careers/co/tel-aviv-israel/E5.075/head-of-ai/all/"
+  },
+  {
+    "company": "Undisclosed",
+    "found": "2026-11-29",
+    "location": "Tel Aviv District, Israel",
+    "posted": "2026-11-29",
+    "source": "linkedin",
+    "title": "Vice President of Worldwide Sales (Cyber)",
+    "url": "https://il.linkedin.com/jobs/view/vice-president-of-worldwide-sales-cyber-at-undisclosed-4495605407"
   }
 ]

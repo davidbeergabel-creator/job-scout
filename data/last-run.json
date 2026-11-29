@@ -1,6 +1,6 @@
 {
   "board_errors": 3,
-  "boards": 143,
+  "boards": 144,
   "failed_boards": [
     "Max (recruitee:404)",
     "Mitiga (comeet-page:no token)",
@@ -9,7 +9,7 @@
   "jsearch": null,
   "linkedin": {
     "requests": 12,
-    "results": 59,
+    "results": 56,
     "statuses": [
       200,
       200,
@@ -25,9 +25,13 @@
       200
     ]
   },
-  "new": 0,
-  "notion": "nothing new",
-  "raw": 3631,
-  "relevant": 46,
-  "run": "2026-11-28T22:08:22+00:00"
+  "new": 7,
+  "notion": {
+    "created": 6,
+    "failed": 0,
+    "skipped": 1
+  },
+  "raw": 3650,
+  "relevant": 50,
+  "run": "2026-11-29T11:51:52+00:00"
 }
