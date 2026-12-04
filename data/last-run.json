@@ -9,7 +9,7 @@
   "jsearch": null,
   "linkedin": {
     "requests": 12,
-    "results": 60,
+    "results": 53,
     "statuses": [
       200,
       200,
@@ -25,13 +25,13 @@
       200
     ]
   },
-  "new": 4,
+  "new": 3,
   "notion": {
-    "created": 4,
+    "created": 3,
     "failed": 0,
     "skipped": 0
   },
   "raw": 3642,
-  "relevant": 46,
-  "run": "2026-12-03T11:29:16+00:00"
+  "relevant": 42,
+  "run": "2026-12-04T08:45:08+00:00"
 }

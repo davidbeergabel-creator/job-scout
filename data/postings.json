@@ -58,14 +58,6 @@
   {
     "company": "Immunai",
     "location": "Ramat Gan, IL",
-    "posted": "2026-11-03",
-    "source": "comeet:37.009",
-    "title": "Head of AI",
-    "url": "https://www.comeet.com/jobs/immunai/37.009/head-of-ai/1F.B53"
-  },
-  {
-    "company": "Immunai",
-    "location": "Ramat Gan, IL",
     "posted": "2026-11-15",
     "source": "comeet:37.009",
     "title": "Director of AI Product",
@@ -96,22 +88,6 @@
     "url": "https://jobs.ashbyhq.com/semperis/3491def1-f0a7-4e51-83e1-8501602738e2"
   },
   {
-    "company": "DRS RADA Technologies",
-    "location": "Netanya, Center District, Israel",
-    "posted": "2026-11-26",
-    "source": "linkedin",
-    "title": "Senior Director of Business Development",
-    "url": "https://il.linkedin.com/jobs/view/senior-director-of-business-development-at-drs-rada-technologies-4495527828"
-  },
-  {
-    "company": "EssilorLuxottica",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-11-26",
-    "source": "linkedin",
-    "title": "Sales Director",
-    "url": "https://il.linkedin.com/jobs/view/sales-director-at-essilorluxottica-4493232122"
-  },
-  {
     "company": "JFrog",
     "location": "Tel Aviv/ Netanya, Israel",
     "posted": "2026-11-26",
@@ -120,37 +96,20 @@
     "url": "https://join.jfrog.com/job/?job=8419108&gh_jid=8419108"
   },
   {
-    "company": "Lev Hai LTD",
-    "location": "Tel Aviv District, Israel",
-    "posted": "2026-11-26",
-    "source": "linkedin",
-    "title": "דרוש/ה: VP Sales | סמנכ\"ל/ית מכירות",
-    "url": "https://il.linkedin.com/jobs/view/%D7%93%D7%A8%D7%95%D7%A9-%D7%94-vp-sales-%D7%A1%D7%9E%D7%A0%D7%9B-%D7%9C-%D7%99%D7%AA-%D7%9E%D7%9B%D7%99%D7%A8%D7%95%D7%AA-4493811818"
-  },
-  {
-    "company": "Strauss Water Ltd. שטראוס מים",
-    "found": "2026-12-03",
-    "location": "Or Yehuda, Tel Aviv District, Israel",
-    "posted": "2026-11-26",
-    "source": "linkedin",
-    "title": "Director of Customer Experience & Service",
-    "url": "https://il.linkedin.com/jobs/view/director-of-customer-experience-service-at-strauss-water-ltd-%D7%A9%D7%98%D7%A8%D7%90%D7%95%D7%A1-%D7%9E%D7%99%D7%9D-4493821635"
-  },
-  {
-    "company": "Jobgether",
-    "location": "Israel",
-    "posted": "2026-11-27",
-    "source": "linkedin",
-    "title": "Head of Marketing (Skill Games App)",
-    "url": "https://il.linkedin.com/jobs/view/head-of-marketing-skill-games-app-at-jobgether-4495082590"
-  },
-  {
     "company": "Lumenis",
     "location": "Yokne'am Illit, IL",
     "posted": "2026-11-27",
     "source": "comeet:A1.00C",
     "title": "Head of Marketing",
     "url": "https://lumenis.com/about/careers/co/lumenis-yokneam-tlv/7D.378/head-of-marketing/all/"
+  },
+  {
+    "company": "MilestoneZero",
+    "location": "Rishon LeZion, Center District, Israel",
+    "posted": "2026-11-27",
+    "source": "linkedin",
+    "title": "VP Delivery",
+    "url": "https://il.linkedin.com/jobs/view/vp-delivery-at-milestonezero-4493853296"
   },
   {
     "company": "ValueTech LTD",
@@ -282,7 +241,6 @@
   },
   {
     "company": "ChainGPT",
-    "found": "2026-12-03",
     "location": "Israel",
     "posted": "2026-12-02",
     "source": "linkedin",
@@ -291,20 +249,11 @@
   },
   {
     "company": "Cybereact",
-    "found": "2026-12-03",
     "location": "Tel Aviv District, Israel",
     "posted": "2026-12-02",
     "source": "linkedin",
     "title": "Revenue Director – North American Market",
     "url": "https://il.linkedin.com/jobs/view/revenue-director-%E2%80%93-north-american-market-at-cybereact-4495185527"
-  },
-  {
-    "company": "DealHub",
-    "location": "Holon, IL",
-    "posted": "2026-12-02",
-    "source": "comeet:86.005",
-    "title": "VP Sales",
-    "url": "https://dealhub.io/careers/A3.27E/vp-sales/"
   },
   {
     "company": "Dot Compliance",
@@ -323,14 +272,6 @@
     "url": "https://www.fireblocks.com/careers/position?gh_jid=4730676006"
   },
   {
-    "company": "Rafael Advanced Defense Systems",
-    "location": "North District, Israel",
-    "posted": "2026-12-02",
-    "source": "linkedin",
-    "title": "Head Of AI Transformation",
-    "url": "https://il.linkedin.com/jobs/view/head-of-ai-transformation-at-rafael-advanced-defense-systems-4487288185"
-  },
-  {
     "company": "ScaleOps",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
     "posted": "2026-12-02",
@@ -347,45 +288,55 @@
     "url": "https://il.linkedin.com/jobs/view/vp-operations-at-scaleops-4488677438"
   },
   {
-    "company": "BizTalent",
-    "location": "Israel",
+    "company": "BTC searching",
+    "found": "2026-12-04",
+    "location": "Tel Aviv District, Israel",
     "posted": "2026-12-03",
     "source": "linkedin",
-    "title": "VP Marketing",
-    "url": "https://il.linkedin.com/jobs/view/vp-marketing-at-biztalent-4495468394"
+    "title": "Head of Product Strategy & Partnerships",
+    "url": "https://il.linkedin.com/jobs/view/head-of-product-strategy-partnerships-at-btc-searching-4498134987"
   },
   {
     "company": "DealHub",
-    "location": "Holon, IL",
-    "posted": "2026-12-03",
-    "source": "comeet:86.005",
-    "title": "Director of Customer Success Operations",
-    "url": "https://dealhub.io/careers/c6.464/director-of-customer-success-operations/?-updates"
-  },
-  {
-    "company": "DealHub",
-    "found": "2026-12-03",
     "location": "Holon, IL",
     "posted": "2026-12-03",
     "source": "comeet:86.005",
     "title": "Director of Customer Support",
-    "url": "https://www.comeet.com/jobs/dealhub/86.005/director-of-customer-support/91.67A"
+    "url": "https://dealhub.io/careers/91.67A/director-of-customer-support/"
   },
   {
     "company": "DealHub",
     "location": "Holon, IL",
     "posted": "2026-12-03",
     "source": "comeet:86.005",
-    "title": "Head of Integrated Marketing",
-    "url": "https://dealhub.io/careers/C0.47A/head-of-integrated-marketing/?ref=trueup"
+    "title": "VP Sales",
+    "url": "https://dealhub.io/careers/a3.27e/vp-sales/"
   },
   {
-    "company": "Lumenis",
-    "location": "Petah Tikva, IL",
+    "company": "IAI - Israel Aerospace Industries",
+    "found": "2026-12-04",
+    "location": "Center District, Israel",
     "posted": "2026-12-03",
-    "source": "comeet:A1.00C",
-    "title": "Director of operations",
-    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-supply-chain/all/"
+    "source": "linkedin",
+    "title": "Vice President & General Manager - Military Aircraft Division",
+    "url": "https://il.linkedin.com/jobs/view/vice-president-general-manager-military-aircraft-division-at-iai-israel-aerospace-industries-4495489603"
+  },
+  {
+    "company": "Immunai",
+    "location": "Ramat Gan, IL",
+    "posted": "2026-12-03",
+    "source": "comeet:37.009",
+    "title": "Head of AI",
+    "url": "https://www.comeet.com/jobs/immunai/37.009/head-of-ai/1F.B53"
+  },
+  {
+    "company": "JFrog",
+    "found": "2026-12-04",
+    "location": "Tel Aviv/ Netanya, Israel",
+    "posted": "2026-12-03",
+    "source": "greenhouse:jfrog",
+    "title": "Director of Product Management - Business Applications",
+    "url": "https://join.jfrog.com/job/?job=8438841&gh_jid=8438841"
   },
   {
     "company": "MazeBolt",
@@ -396,11 +347,27 @@
     "url": "https://mazebolt.com/careers-apply/co/technical-services/17.071/vp-customer-success-delivery/all"
   },
   {
+    "company": "DealHub",
+    "location": "Holon, IL",
+    "posted": "2026-12-04",
+    "source": "comeet:86.005",
+    "title": "Director of Customer Success Operations",
+    "url": "https://dealhub.io/careers/C6.464/director-of-customer-success-operations/?utm_gclid="
+  },
+  {
+    "company": "Lumenis",
+    "location": "Petah Tikva, IL",
+    "posted": "2026-12-04",
+    "source": "comeet:A1.00C",
+    "title": "Director of operations",
+    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-of-operations/all/"
+  },
+  {
     "company": "Personetics",
     "location": "Giv'atayim, IL",
-    "posted": "2026-12-03",
+    "posted": "2026-12-04",
     "source": "comeet:83.00A",
     "title": "Director Content & Corporate Marketing",
-    "url": "https://personetics.com/us/careers-4/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
+    "url": "https://personetics.com/us/careers/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
   }
 ]

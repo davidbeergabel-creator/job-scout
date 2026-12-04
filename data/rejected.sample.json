@@ -173,15 +173,6 @@
   {
     "company": "Aidoc",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-02",
-    "source": "greenhouse:aidocmedical",
-    "title": "Legal Director",
-    "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5009604101",
-    "why": "excluded function"
-  },
-  {
-    "company": "Aidoc",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
     "posted": "2026-10-21",
     "source": "greenhouse:aidocmedical",
     "title": "Principal Engineer - AI First Development Lead",
@@ -357,6 +348,15 @@
     "source": "greenhouse:appsflyer",
     "title": "Agency Alliances Manager",
     "url": "https://careers.appsflyer.com/jobs/position/8937554002?gh_jid=8937554002",
+    "why": "not senior"
+  },
+  {
+    "company": "AppsFlyer",
+    "location": "Herzliya",
+    "posted": "2026-11-23",
+    "source": "greenhouse:appsflyer",
+    "title": "Application Security Engineer",
+    "url": "https://careers.appsflyer.com/jobs/position/8394076002?gh_jid=8394076002",
     "why": "not senior"
   }
 ]
