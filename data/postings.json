@@ -104,22 +104,6 @@
     "url": "https://lumenis.com/about/careers/co/lumenis-yokneam-tlv/7D.378/head-of-marketing/all/"
   },
   {
-    "company": "MilestoneZero",
-    "location": "Rishon LeZion, Center District, Israel",
-    "posted": "2026-11-27",
-    "source": "linkedin",
-    "title": "VP Delivery",
-    "url": "https://il.linkedin.com/jobs/view/vp-delivery-at-milestonezero-4493853296"
-  },
-  {
-    "company": "ValueTech LTD",
-    "location": "Center District, Israel",
-    "posted": "2026-11-27",
-    "source": "linkedin",
-    "title": "Head of Enterprise AI",
-    "url": "https://il.linkedin.com/jobs/view/head-of-enterprise-ai-at-valuetech-ltd-4495814959"
-  },
-  {
     "company": "BeOne Medicines",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
     "posted": "2026-11-28",
@@ -289,7 +273,6 @@
   },
   {
     "company": "BTC searching",
-    "found": "2026-12-04",
     "location": "Tel Aviv District, Israel",
     "posted": "2026-12-03",
     "source": "linkedin",
@@ -305,16 +288,7 @@
     "url": "https://dealhub.io/careers/91.67A/director-of-customer-support/"
   },
   {
-    "company": "DealHub",
-    "location": "Holon, IL",
-    "posted": "2026-12-03",
-    "source": "comeet:86.005",
-    "title": "VP Sales",
-    "url": "https://dealhub.io/careers/a3.27e/vp-sales/"
-  },
-  {
     "company": "IAI - Israel Aerospace Industries",
-    "found": "2026-12-04",
     "location": "Center District, Israel",
     "posted": "2026-12-03",
     "source": "linkedin",
@@ -331,7 +305,6 @@
   },
   {
     "company": "JFrog",
-    "found": "2026-12-04",
     "location": "Tel Aviv/ Netanya, Israel",
     "posted": "2026-12-03",
     "source": "greenhouse:jfrog",
@@ -339,20 +312,20 @@
     "url": "https://join.jfrog.com/job/?job=8438841&gh_jid=8438841"
   },
   {
-    "company": "MazeBolt",
-    "location": "Ramat Gan, IL",
-    "posted": "2026-12-03",
-    "source": "comeet:A7.00C",
-    "title": "VP Customer Success & Delivery",
-    "url": "https://mazebolt.com/careers-apply/co/technical-services/17.071/vp-customer-success-delivery/all"
+    "company": "DealHub",
+    "location": "Holon, IL",
+    "posted": "2026-12-04",
+    "source": "comeet:86.005",
+    "title": "Director of Customer Success Operations",
+    "url": "https://dealhub.io/careers/C6.464/director-of-customer-success-operations/"
   },
   {
     "company": "DealHub",
     "location": "Holon, IL",
     "posted": "2026-12-04",
     "source": "comeet:86.005",
-    "title": "Director of Customer Success Operations",
-    "url": "https://dealhub.io/careers/C6.464/director-of-customer-success-operations/?utm_gclid="
+    "title": "VP Sales",
+    "url": "https://dealhub.io/careers/A3.27E/vp-sales/"
   },
   {
     "company": "Lumenis",
@@ -360,7 +333,15 @@
     "posted": "2026-12-04",
     "source": "comeet:A1.00C",
     "title": "Director of operations",
-    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-of-operations/all/"
+    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-supply-chain/all/"
+  },
+  {
+    "company": "MazeBolt",
+    "location": "Ramat Gan, IL",
+    "posted": "2026-12-04",
+    "source": "comeet:A7.00C",
+    "title": "VP Customer Success & Delivery",
+    "url": "https://mazebolt.com/careers-apply/co/ramat-gan/17.071/vp-customer-success-delivery"
   },
   {
     "company": "Personetics",
@@ -368,6 +349,14 @@
     "posted": "2026-12-04",
     "source": "comeet:83.00A",
     "title": "Director Content & Corporate Marketing",
-    "url": "https://personetics.com/us/careers/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
+    "url": "https://personetics.com/us/careers-4/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
+  },
+  {
+    "company": "adidas",
+    "location": "Holon, Tel Aviv District, Israel",
+    "posted": "2026-12-04",
+    "source": "linkedin",
+    "title": "SR. Director WHS & Franchise, Israel",
+    "url": "https://il.linkedin.com/jobs/view/sr-director-whs-franchise-israel-at-adidas-4488532887"
   }
 ]
