@@ -104,14 +104,6 @@
     "url": "https://lumenis.com/about/careers/co/lumenis-yokneam-tlv/7D.378/head-of-marketing/all/"
   },
   {
-    "company": "BeOne Medicines",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-11-28",
-    "source": "linkedin",
-    "title": "Business Unit Director - Solid Tumors Israel",
-    "url": "https://il.linkedin.com/jobs/view/business-unit-director-solid-tumors-israel-at-beone-medicines-4487361085"
-  },
-  {
     "company": "Bruker",
     "location": "Migdal HaEmeq, North District, Israel",
     "posted": "2026-11-29",
@@ -136,14 +128,6 @@
     "url": "https://join.jfrog.com/job/?job=8427429&gh_jid=8427429"
   },
   {
-    "company": "NYJL",
-    "location": "Tel Aviv District, Israel",
-    "posted": "2026-11-29",
-    "source": "linkedin",
-    "title": "Head of Growth",
-    "url": "https://il.linkedin.com/jobs/view/head-of-growth-at-nyjl-4494279462"
-  },
-  {
     "company": "Riverside",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
     "posted": "2026-11-29",
@@ -152,28 +136,12 @@
     "url": "https://il.linkedin.com/jobs/view/vp-marketing-at-riverside-4470804423"
   },
   {
-    "company": "Blink",
-    "location": "Herzliya, Tel Aviv District, Israel",
-    "posted": "2026-11-30",
-    "source": "linkedin",
-    "title": "Head of Growth",
-    "url": "https://il.linkedin.com/jobs/view/head-of-growth-at-blink-4496322695"
-  },
-  {
     "company": "IBI Investment House",
     "location": "Tel Aviv District, Israel",
     "posted": "2026-11-30",
     "source": "linkedin",
     "title": "VP Operations & Transformation - Position No. 1736",
     "url": "https://il.linkedin.com/jobs/view/vp-operations-transformation-position-no-1736-at-ibi-investment-house-4473463676"
-  },
-  {
-    "company": "JobsSeek",
-    "location": "Tel Aviv District, Israel",
-    "posted": "2026-11-30",
-    "source": "linkedin",
-    "title": "Vice President Client Services",
-    "url": "https://il.linkedin.com/jobs/view/vice-president-client-services-at-jobsseek-4496343433"
   },
   {
     "company": "Canonical",
@@ -316,24 +284,8 @@
     "location": "Holon, IL",
     "posted": "2026-12-04",
     "source": "comeet:86.005",
-    "title": "Director of Customer Success Operations",
-    "url": "https://dealhub.io/careers/C6.464/director-of-customer-success-operations/"
-  },
-  {
-    "company": "DealHub",
-    "location": "Holon, IL",
-    "posted": "2026-12-04",
-    "source": "comeet:86.005",
     "title": "VP Sales",
     "url": "https://dealhub.io/careers/A3.27E/vp-sales/"
-  },
-  {
-    "company": "Lumenis",
-    "location": "Petah Tikva, IL",
-    "posted": "2026-12-04",
-    "source": "comeet:A1.00C",
-    "title": "Director of operations",
-    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-supply-chain/all/"
   },
   {
     "company": "MazeBolt",
@@ -344,19 +296,35 @@
     "url": "https://mazebolt.com/careers-apply/co/ramat-gan/17.071/vp-customer-success-delivery"
   },
   {
-    "company": "Personetics",
-    "location": "Giv'atayim, IL",
-    "posted": "2026-12-04",
-    "source": "comeet:83.00A",
-    "title": "Director Content & Corporate Marketing",
-    "url": "https://personetics.com/us/careers-4/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
-  },
-  {
     "company": "adidas",
     "location": "Holon, Tel Aviv District, Israel",
     "posted": "2026-12-04",
     "source": "linkedin",
     "title": "SR. Director WHS & Franchise, Israel",
     "url": "https://il.linkedin.com/jobs/view/sr-director-whs-franchise-israel-at-adidas-4488532887"
+  },
+  {
+    "company": "DealHub",
+    "location": "Holon, IL",
+    "posted": "2026-12-05",
+    "source": "comeet:86.005",
+    "title": "Director of Customer Success Operations",
+    "url": "https://dealhub.io/careers/c6.464/director-of-customer-success-operations/?-updates"
+  },
+  {
+    "company": "Lumenis",
+    "location": "Petah Tikva, IL",
+    "posted": "2026-12-05",
+    "source": "comeet:A1.00C",
+    "title": "Director of operations",
+    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-supply-chain/all/"
+  },
+  {
+    "company": "Personetics",
+    "location": "Giv'atayim, IL",
+    "posted": "2026-12-05",
+    "source": "comeet:83.00A",
+    "title": "Director Content & Corporate Marketing",
+    "url": "https://personetics.com/us/careers/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
   }
 ]

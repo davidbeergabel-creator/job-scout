@@ -8,8 +8,9 @@
   ],
   "jsearch": null,
   "linkedin": {
+    "error": "429: <html><head>\n    <meta http-equiv=\"refresh\" content=\"1;url=https://www.linkedin.com\" />\n    <script type=\"text/javascrip",
     "requests": 12,
-    "results": 53,
+    "results": 49,
     "statuses": [
       200,
       200,
@@ -19,15 +20,15 @@
       200,
       200,
       200,
+      429,
       200,
-      200,
-      200,
+      429,
       200
     ]
   },
   "new": 0,
   "notion": "nothing new",
-  "raw": 3637,
-  "relevant": 41,
-  "run": "2026-12-05T02:53:51+00:00"
+  "raw": 3632,
+  "relevant": 37,
+  "run": "2026-12-05T11:51:22+00:00"
 }
