@@ -128,12 +128,28 @@
     "url": "https://join.jfrog.com/job/?job=8427429&gh_jid=8427429"
   },
   {
+    "company": "NYJL",
+    "location": "Tel Aviv District, Israel",
+    "posted": "2026-11-29",
+    "source": "linkedin",
+    "title": "Head of Growth",
+    "url": "https://il.linkedin.com/jobs/view/head-of-growth-at-nyjl-4494279462"
+  },
+  {
     "company": "Riverside",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
     "posted": "2026-11-29",
     "source": "linkedin",
     "title": "VP Marketing",
     "url": "https://il.linkedin.com/jobs/view/vp-marketing-at-riverside-4470804423"
+  },
+  {
+    "company": "Blink",
+    "location": "Herzliya, Tel Aviv District, Israel",
+    "posted": "2026-11-30",
+    "source": "linkedin",
+    "title": "Head of Growth",
+    "url": "https://il.linkedin.com/jobs/view/head-of-growth-at-blink-4496322695"
   },
   {
     "company": "IBI Investment House",
@@ -288,14 +304,6 @@
     "url": "https://dealhub.io/careers/A3.27E/vp-sales/"
   },
   {
-    "company": "MazeBolt",
-    "location": "Ramat Gan, IL",
-    "posted": "2026-12-04",
-    "source": "comeet:A7.00C",
-    "title": "VP Customer Success & Delivery",
-    "url": "https://mazebolt.com/careers-apply/co/ramat-gan/17.071/vp-customer-success-delivery"
-  },
-  {
     "company": "adidas",
     "location": "Holon, Tel Aviv District, Israel",
     "posted": "2026-12-04",
@@ -318,6 +326,14 @@
     "source": "comeet:A1.00C",
     "title": "Director of operations",
     "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-supply-chain/all/"
+  },
+  {
+    "company": "MazeBolt",
+    "location": "Ramat Gan, IL",
+    "posted": "2026-12-05",
+    "source": "comeet:A7.00C",
+    "title": "VP Customer Success & Delivery",
+    "url": "https://mazebolt.com/careers-apply/co/technical-services/17.071/vp-customer-success-delivery/all"
   },
   {
     "company": "Personetics",
