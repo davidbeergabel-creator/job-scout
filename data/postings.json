@@ -16,14 +16,6 @@
     "url": "https://www.coralogix.com/careers/co/ramat-gan-israel/B5.F66/vp-operations/all/"
   },
   {
-    "company": "Similarweb",
-    "location": "Tel Aviv, Israel",
-    "posted": "2026-10-14",
-    "source": "greenhouse:similarweb",
-    "title": "Director of Product Management -Sales Intelligence",
-    "url": "https://job-boards.greenhouse.io/similarweb/jobs/8258464"
-  },
-  {
     "company": "Logz.io",
     "location": "Tel Aviv, Business Operations",
     "posted": "2026-10-15",
@@ -126,14 +118,6 @@
     "source": "greenhouse:jfrog",
     "title": "Director of Product Management, AI Security",
     "url": "https://join.jfrog.com/job/?job=8427429&gh_jid=8427429"
-  },
-  {
-    "company": "NYJL",
-    "location": "Tel Aviv District, Israel",
-    "posted": "2026-11-29",
-    "source": "linkedin",
-    "title": "Head of Growth",
-    "url": "https://il.linkedin.com/jobs/view/head-of-growth-at-nyjl-4494279462"
   },
   {
     "company": "Riverside",
@@ -264,14 +248,6 @@
     "url": "https://il.linkedin.com/jobs/view/head-of-product-strategy-partnerships-at-btc-searching-4498134987"
   },
   {
-    "company": "DealHub",
-    "location": "Holon, IL",
-    "posted": "2026-12-03",
-    "source": "comeet:86.005",
-    "title": "Director of Customer Support",
-    "url": "https://dealhub.io/careers/91.67A/director-of-customer-support/"
-  },
-  {
     "company": "IAI - Israel Aerospace Industries",
     "location": "Center District, Israel",
     "posted": "2026-12-03",
@@ -296,36 +272,12 @@
     "url": "https://join.jfrog.com/job/?job=8438841&gh_jid=8438841"
   },
   {
-    "company": "DealHub",
-    "location": "Holon, IL",
-    "posted": "2026-12-04",
-    "source": "comeet:86.005",
-    "title": "VP Sales",
-    "url": "https://dealhub.io/careers/A3.27E/vp-sales/"
-  },
-  {
     "company": "adidas",
     "location": "Holon, Tel Aviv District, Israel",
     "posted": "2026-12-04",
     "source": "linkedin",
     "title": "SR. Director WHS & Franchise, Israel",
     "url": "https://il.linkedin.com/jobs/view/sr-director-whs-franchise-israel-at-adidas-4488532887"
-  },
-  {
-    "company": "DealHub",
-    "location": "Holon, IL",
-    "posted": "2026-12-05",
-    "source": "comeet:86.005",
-    "title": "Director of Customer Success Operations",
-    "url": "https://dealhub.io/careers/c6.464/director-of-customer-success-operations/?-updates"
-  },
-  {
-    "company": "Lumenis",
-    "location": "Petah Tikva, IL",
-    "posted": "2026-12-05",
-    "source": "comeet:A1.00C",
-    "title": "Director of operations",
-    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-supply-chain/all/"
   },
   {
     "company": "MazeBolt",
@@ -336,11 +288,52 @@
     "url": "https://mazebolt.com/careers-apply/co/technical-services/17.071/vp-customer-success-delivery/all"
   },
   {
+    "company": "DealHub",
+    "location": "Holon, IL",
+    "posted": "2026-12-06",
+    "source": "comeet:86.005",
+    "title": "Director of Customer Success Operations",
+    "url": "https://dealhub.io/careers/C6.464/director-of-customer-success-operations/"
+  },
+  {
+    "company": "DealHub",
+    "location": "Holon, IL",
+    "posted": "2026-12-06",
+    "source": "comeet:86.005",
+    "title": "Director of Customer Support",
+    "url": "https://dealhub.io/careers/91.67A/director-of-customer-support/"
+  },
+  {
+    "company": "DealHub",
+    "location": "Holon, IL",
+    "posted": "2026-12-06",
+    "source": "comeet:86.005",
+    "title": "VP Sales",
+    "url": "https://dealhub.io/careers/A3.27E/vp-sales/"
+  },
+  {
+    "company": "Lumenis",
+    "location": "Petah Tikva, IL",
+    "posted": "2026-12-06",
+    "source": "comeet:A1.00C",
+    "title": "Director of operations",
+    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-supply-chain/all/"
+  },
+  {
     "company": "Personetics",
     "location": "Giv'atayim, IL",
-    "posted": "2026-12-05",
+    "posted": "2026-12-06",
     "source": "comeet:83.00A",
     "title": "Director Content & Corporate Marketing",
-    "url": "https://personetics.com/us/careers/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
+    "url": "https://personetics.com/us/careers-4/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
+  },
+  {
+    "company": "Still in stealth",
+    "found": "2026-12-06",
+    "location": "Tel Aviv District, Israel",
+    "posted": "2026-12-06",
+    "source": "linkedin",
+    "title": "Founding Head of Sales (Equity + Comission)",
+    "url": "https://il.linkedin.com/jobs/view/founding-head-of-sales-equity-%2B-comission-4496412053"
   }
 ]
