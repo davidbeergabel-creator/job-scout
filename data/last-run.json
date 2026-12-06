@@ -1,9 +1,10 @@
 {
-  "board_errors": 3,
+  "board_errors": 4,
   "boards": 144,
   "failed_boards": [
     "Max (recruitee:404)",
     "Mitiga (comeet-page:no token)",
+    "NeuReality (comeet-page:202)",
     "Valens (recruitee:404)"
   ],
   "jsearch": null,
@@ -25,13 +26,9 @@
       200
     ]
   },
-  "new": 1,
-  "notion": {
-    "created": 1,
-    "failed": 0,
-    "skipped": 0
-  },
-  "raw": 3634,
-  "relevant": 38,
-  "run": "2026-12-06T11:47:58+00:00"
+  "new": 0,
+  "notion": "nothing new",
+  "raw": 3637,
+  "relevant": 37,
+  "run": "2026-12-06T22:22:25+00:00"
 }
