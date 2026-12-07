@@ -104,22 +104,6 @@
     "url": "https://join.jfrog.com/job/?job=8427429&gh_jid=8427429"
   },
   {
-    "company": "Blink",
-    "location": "Herzliya, Tel Aviv District, Israel",
-    "posted": "2026-11-30",
-    "source": "linkedin",
-    "title": "Head of Growth",
-    "url": "https://il.linkedin.com/jobs/view/head-of-growth-at-blink-4496322695"
-  },
-  {
-    "company": "IBI Investment House",
-    "location": "Tel Aviv District, Israel",
-    "posted": "2026-11-30",
-    "source": "linkedin",
-    "title": "VP Operations & Transformation - Position No. 1736",
-    "url": "https://il.linkedin.com/jobs/view/vp-operations-transformation-position-no-1736-at-ibi-investment-house-4473463676"
-  },
-  {
     "company": "Canonical",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
     "posted": "2026-12-01",
@@ -248,6 +232,15 @@
     "url": "https://join.jfrog.com/job/?job=8438841&gh_jid=8438841"
   },
   {
+    "company": "ULTRA RED",
+    "found": "2026-12-07",
+    "location": "Tel Aviv District, Israel",
+    "posted": "2026-12-03",
+    "source": "linkedin",
+    "title": "Marketing Director",
+    "url": "https://il.linkedin.com/jobs/view/marketing-director-at-ultra-red-4498114941"
+  },
+  {
     "company": "adidas",
     "location": "Holon, Tel Aviv District, Israel",
     "posted": "2026-12-04",
@@ -262,14 +255,6 @@
     "source": "comeet:A7.00C",
     "title": "VP Customer Success & Delivery",
     "url": "https://mazebolt.com/careers-apply/co/technical-services/17.071/vp-customer-success-delivery/all"
-  },
-  {
-    "company": "DealHub",
-    "location": "Holon, IL",
-    "posted": "2026-12-06",
-    "source": "comeet:86.005",
-    "title": "Director of Customer Success Operations",
-    "url": "https://dealhub.io/careers/C6.464/director-of-customer-success-operations/?-updates"
   },
   {
     "company": "DealHub",
@@ -296,14 +281,6 @@
     "url": "https://il.linkedin.com/jobs/view/director-of-business-technology-ai-ops-at-lemonade-4464327329"
   },
   {
-    "company": "Lumenis",
-    "location": "Petah Tikva, IL",
-    "posted": "2026-12-06",
-    "source": "comeet:A1.00C",
-    "title": "Director of operations",
-    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-of-operations/all/"
-  },
-  {
     "company": "Okoora",
     "location": "Ramat Gan, Tel Aviv District, Israel",
     "posted": "2026-12-06",
@@ -312,19 +289,79 @@
     "url": "https://il.linkedin.com/jobs/view/head-of-sales-at-okoora-4427436409"
   },
   {
-    "company": "Personetics",
-    "location": "Giv'atayim, IL",
-    "posted": "2026-12-06",
-    "source": "comeet:83.00A",
-    "title": "Director Content & Corporate Marketing",
-    "url": "https://personetics.com/us/careers/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
+    "company": "Aidoc",
+    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+    "posted": "2026-12-07",
+    "source": "greenhouse:aidocmedical",
+    "title": "Director of Operations, Workplace Experience",
+    "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5011870101"
   },
   {
-    "company": "Still in stealth",
+    "company": "Bynet Data Centers",
+    "found": "2026-12-07",
     "location": "Tel Aviv District, Israel",
-    "posted": "2026-12-06",
+    "posted": "2026-12-07",
     "source": "linkedin",
-    "title": "Founding Head of Sales (Equity + Comission)",
-    "url": "https://il.linkedin.com/jobs/view/founding-head-of-sales-equity-%2B-comission-4496412053"
+    "title": "Chief Operating Officer",
+    "url": "https://il.linkedin.com/jobs/view/chief-operating-officer-at-bynet-data-centers-4498407219"
+  },
+  {
+    "company": "Ceragon",
+    "found": "2026-12-07",
+    "location": "Rosh Ha'ayin, IL",
+    "posted": "2026-12-07",
+    "source": "comeet:D3.003",
+    "title": "Director of AI Transformation",
+    "url": "https://www.ceragon.com/about-ceragon/careers/director-of-ai-transformation-10-679"
+  },
+  {
+    "company": "Ceragon Networks",
+    "found": "2026-12-07",
+    "location": "Rosh HaAyin, Center District, Israel",
+    "posted": "2026-12-07",
+    "source": "linkedin",
+    "title": "Director of AI Transformation",
+    "url": "https://il.linkedin.com/jobs/view/director-of-ai-transformation-at-ceragon-networks-4499233829"
+  },
+  {
+    "company": "DealHub",
+    "location": "Holon, IL",
+    "posted": "2026-12-07",
+    "source": "comeet:86.005",
+    "title": "Director of Customer Success Operations",
+    "url": "https://dealhub.io/careers/C6.464/director-of-customer-success-operations/"
+  },
+  {
+    "company": "Enterprise Performance Platform",
+    "found": "2026-12-07",
+    "location": "Ramat Gan, Tel Aviv District, Israel",
+    "posted": "2026-12-07",
+    "source": "linkedin",
+    "title": "Senior Sales Director (Sole Position) Israel-Based Enterprise and Mid-Market Customers",
+    "url": "https://il.linkedin.com/jobs/view/senior-sales-director-sole-position-israel-based-enterprise-and-mid-market-customers-4496462180"
+  },
+  {
+    "company": "Lumenis",
+    "location": "Petah Tikva, IL",
+    "posted": "2026-12-07",
+    "source": "comeet:A1.00C",
+    "title": "Director of operations",
+    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-supply-chain/all/"
+  },
+  {
+    "company": "MediaForce",
+    "location": "Holon, Tel Aviv District, Israel",
+    "posted": "2026-12-07",
+    "source": "linkedin",
+    "title": "Director of Demand Growth & Partnerships",
+    "url": "https://il.linkedin.com/jobs/view/director-of-demand-growth-partnerships%C2%A0-at-mediaforce-4496461673"
+  },
+  {
+    "company": "Personetics",
+    "location": "Giv'atayim, IL",
+    "posted": "2026-12-07",
+    "source": "comeet:83.00A",
+    "title": "Director Content & Corporate Marketing",
+    "url": "https://personetics.com/us/careers-4/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
   }
 ]
