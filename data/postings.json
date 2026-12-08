@@ -112,14 +112,6 @@
     "url": "https://il.linkedin.com/jobs/view/partner-sales-director-ihv-alliances-at-canonical-4489177839"
   },
   {
-    "company": "Jobgether",
-    "location": "Israel",
-    "posted": "2026-12-01",
-    "source": "linkedin",
-    "title": "Fintech Co-Founder / CCO",
-    "url": "https://il.linkedin.com/jobs/view/fintech-co-founder-cco-at-jobgether-4496245534"
-  },
-  {
     "company": "Logz.io",
     "location": "Tel Aviv District, Israel",
     "posted": "2026-12-01",
@@ -232,15 +224,6 @@
     "url": "https://join.jfrog.com/job/?job=8438841&gh_jid=8438841"
   },
   {
-    "company": "ULTRA RED",
-    "found": "2026-12-07",
-    "location": "Tel Aviv District, Israel",
-    "posted": "2026-12-03",
-    "source": "linkedin",
-    "title": "Marketing Director",
-    "url": "https://il.linkedin.com/jobs/view/marketing-director-at-ultra-red-4498114941"
-  },
-  {
     "company": "adidas",
     "location": "Holon, Tel Aviv District, Israel",
     "posted": "2026-12-04",
@@ -263,14 +246,6 @@
     "source": "comeet:86.005",
     "title": "Director of Customer Support",
     "url": "https://dealhub.io/careers/91.67A/director-of-customer-support/"
-  },
-  {
-    "company": "DealHub",
-    "location": "Holon, IL",
-    "posted": "2026-12-06",
-    "source": "comeet:86.005",
-    "title": "VP Sales",
-    "url": "https://dealhub.io/careers/A3.27E/vp-sales/"
   },
   {
     "company": "Lemonade",
@@ -298,7 +273,6 @@
   },
   {
     "company": "Bynet Data Centers",
-    "found": "2026-12-07",
     "location": "Tel Aviv District, Israel",
     "posted": "2026-12-07",
     "source": "linkedin",
@@ -307,7 +281,6 @@
   },
   {
     "company": "Ceragon",
-    "found": "2026-12-07",
     "location": "Rosh Ha'ayin, IL",
     "posted": "2026-12-07",
     "source": "comeet:D3.003",
@@ -316,7 +289,6 @@
   },
   {
     "company": "Ceragon Networks",
-    "found": "2026-12-07",
     "location": "Rosh HaAyin, Center District, Israel",
     "posted": "2026-12-07",
     "source": "linkedin",
@@ -329,11 +301,18 @@
     "posted": "2026-12-07",
     "source": "comeet:86.005",
     "title": "Director of Customer Success Operations",
-    "url": "https://dealhub.io/careers/C6.464/director-of-customer-success-operations/"
+    "url": "https://dealhub.io/careers/C6.464/customer-success-operations-manager/"
+  },
+  {
+    "company": "DealHub",
+    "location": "Holon, IL",
+    "posted": "2026-12-07",
+    "source": "comeet:86.005",
+    "title": "VP Sales",
+    "url": "https://dealhub.io/careers/a3.27e/vp-sales/"
   },
   {
     "company": "Enterprise Performance Platform",
-    "found": "2026-12-07",
     "location": "Ramat Gan, Tel Aviv District, Israel",
     "posted": "2026-12-07",
     "source": "linkedin",
@@ -346,7 +325,7 @@
     "posted": "2026-12-07",
     "source": "comeet:A1.00C",
     "title": "Director of operations",
-    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-supply-chain/all/"
+    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-of-operations/all/"
   },
   {
     "company": "MediaForce",
@@ -362,6 +341,6 @@
     "posted": "2026-12-07",
     "source": "comeet:83.00A",
     "title": "Director Content & Corporate Marketing",
-    "url": "https://personetics.com/us/careers-4/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
+    "url": "https://personetics.com/us/careers/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
   }
 ]

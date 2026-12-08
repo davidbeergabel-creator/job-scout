@@ -1,16 +1,15 @@
 {
-  "board_errors": 3,
+  "board_errors": 2,
   "boards": 144,
   "failed_boards": [
     "Max (recruitee:404)",
-    "Mitiga (comeet-page:no token)",
     "Valens (recruitee:404)"
   ],
   "jsearch": null,
   "linkedin": {
     "error": "429: <html><head>\n    <meta http-equiv=\"refresh\" content=\"1;url=https://www.linkedin.com\" />\n    <script type=\"text/javascrip",
     "requests": 12,
-    "results": 50,
+    "results": 41,
     "statuses": [
       200,
       200,
@@ -22,17 +21,13 @@
       200,
       200,
       200,
-      200,
+      429,
       200
     ]
   },
-  "new": 5,
-  "notion": {
-    "created": 5,
-    "failed": 0,
-    "skipped": 0
-  },
-  "raw": 3629,
-  "relevant": 41,
-  "run": "2026-12-07T13:12:32+00:00"
+  "new": 0,
+  "notion": "nothing new",
+  "raw": 3628,
+  "relevant": 38,
+  "run": "2026-12-08T04:20:49+00:00"
 }
