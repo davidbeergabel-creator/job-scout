@@ -104,44 +104,12 @@
     "url": "https://join.jfrog.com/job/?job=8427429&gh_jid=8427429"
   },
   {
-    "company": "Canonical",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-01",
-    "source": "linkedin",
-    "title": "Partner Sales Director - IHV Alliances",
-    "url": "https://il.linkedin.com/jobs/view/partner-sales-director-ihv-alliances-at-canonical-4489177839"
-  },
-  {
-    "company": "Logz.io",
-    "location": "Tel Aviv District, Israel",
-    "posted": "2026-12-01",
-    "source": "linkedin",
-    "title": "Head of Business Operations",
-    "url": "https://il.linkedin.com/jobs/view/head-of-business-operations-at-logz-io-4494612151"
-  },
-  {
-    "company": "Nova Ltd.",
-    "location": "Rehovot, Center District, Israel",
-    "posted": "2026-12-01",
-    "source": "linkedin",
-    "title": "AI Director",
-    "url": "https://il.linkedin.com/jobs/view/ai-director-at-nova-ltd-4496276986"
-  },
-  {
     "company": "Payoneer",
     "location": "Herzliya, Tel Aviv District, Israel",
     "posted": "2026-12-01",
     "source": "greenhouse:payoneer",
     "title": "Director, AI Governance & Responsible AI",
     "url": "https://www.payoneer.com/careers/position/8364230/?gh_jid=8364230"
-  },
-  {
-    "company": "ScaleOps",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-01",
-    "source": "linkedin",
-    "title": "VP AI",
-    "url": "https://il.linkedin.com/jobs/view/vp-ai-at-scaleops-4488870361"
   },
   {
     "company": "ChainGPT",
@@ -158,22 +126,6 @@
     "source": "linkedin",
     "title": "Revenue Director – North American Market",
     "url": "https://il.linkedin.com/jobs/view/revenue-director-%E2%80%93-north-american-market-at-cybereact-4495185527"
-  },
-  {
-    "company": "Dot Compliance",
-    "location": "Rehovot, IL",
-    "posted": "2026-12-02",
-    "source": "comeet:89.00D",
-    "title": "Director of Strategic Marketing Initiatives",
-    "url": "https://www.dotcompliance.com/job-page/co/il/20.67C/director-of-strategic-marketing-initiatives/all/"
-  },
-  {
-    "company": "Fireblocks",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-02",
-    "source": "greenhouse:fireblocks",
-    "title": "VP Product Marketing",
-    "url": "https://www.fireblocks.com/careers/position?gh_jid=4730676006"
   },
   {
     "company": "ScaleOps",
@@ -230,6 +182,14 @@
     "source": "linkedin",
     "title": "SR. Director WHS & Franchise, Israel",
     "url": "https://il.linkedin.com/jobs/view/sr-director-whs-franchise-israel-at-adidas-4488532887"
+  },
+  {
+    "company": "Aidoc",
+    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+    "posted": "2026-12-05",
+    "source": "linkedin",
+    "title": "Director of GenAI Operations",
+    "url": "https://il.linkedin.com/jobs/view/director-of-genai-operations-at-aidoc-4445001488"
   },
   {
     "company": "MazeBolt",
@@ -300,32 +260,8 @@
     "location": "Holon, IL",
     "posted": "2026-12-07",
     "source": "comeet:86.005",
-    "title": "Director of Customer Success Operations",
-    "url": "https://dealhub.io/careers/C6.464/customer-success-operations-manager/"
-  },
-  {
-    "company": "DealHub",
-    "location": "Holon, IL",
-    "posted": "2026-12-07",
-    "source": "comeet:86.005",
     "title": "VP Sales",
     "url": "https://dealhub.io/careers/a3.27e/vp-sales/"
-  },
-  {
-    "company": "Enterprise Performance Platform",
-    "location": "Ramat Gan, Tel Aviv District, Israel",
-    "posted": "2026-12-07",
-    "source": "linkedin",
-    "title": "Senior Sales Director (Sole Position) Israel-Based Enterprise and Mid-Market Customers",
-    "url": "https://il.linkedin.com/jobs/view/senior-sales-director-sole-position-israel-based-enterprise-and-mid-market-customers-4496462180"
-  },
-  {
-    "company": "Lumenis",
-    "location": "Petah Tikva, IL",
-    "posted": "2026-12-07",
-    "source": "comeet:A1.00C",
-    "title": "Director of operations",
-    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-of-operations/all/"
   },
   {
     "company": "MediaForce",
@@ -342,5 +278,82 @@
     "source": "comeet:83.00A",
     "title": "Director Content & Corporate Marketing",
     "url": "https://personetics.com/us/careers/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
+  },
+  {
+    "company": "Airwallex",
+    "found": "2026-12-08",
+    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+    "posted": "2026-12-08",
+    "source": "linkedin",
+    "title": "Sales Director, Israel",
+    "url": "https://il.linkedin.com/jobs/view/sales-director-israel-at-airwallex-4497449874"
+  },
+  {
+    "company": "Confidential Company",
+    "found": "2026-12-08",
+    "location": "Haifa, Haifa District, Israel",
+    "posted": "2026-12-08",
+    "source": "linkedin",
+    "title": "Chief Commercial Officer",
+    "url": "https://il.linkedin.com/jobs/view/chief-commercial-officer-at-confidential-company-4498697277"
+  },
+  {
+    "company": "DealHub",
+    "location": "Holon, IL",
+    "posted": "2026-12-08",
+    "source": "comeet:86.005",
+    "title": "Director of Customer Success Operations",
+    "url": "https://dealhub.io/careers/C6.464/director-of-customer-success-operations/"
+  },
+  {
+    "company": "Dot Compliance",
+    "location": "Rehovot, IL",
+    "posted": "2026-12-08",
+    "source": "comeet:89.00D",
+    "title": "Director of Strategic Marketing Initiatives",
+    "url": "https://www.dotcompliance.com/job-page/co/il/20.67C/director-of-strategic-marketing-initiatives/all/"
+  },
+  {
+    "company": "ELAD HR",
+    "found": "2026-12-08",
+    "location": "Haifa District, Israel",
+    "posted": "2026-12-08",
+    "source": "linkedin",
+    "title": "סמנכ\"ל/ית שיווק ומכירות - נדל\"ן | VP of Real Estate Sales & Marketing",
+    "url": "https://il.linkedin.com/jobs/view/%D7%A1%D7%9E%D7%A0%D7%9B-%D7%9C-%D7%99%D7%AA-%D7%A9%D7%99%D7%95%D7%95%D7%A7-%D7%95%D7%9E%D7%9B%D7%99%D7%A8%D7%95%D7%AA-%D7%A0%D7%93%D7%9C-%D7%9F-vp-of-real-estate-sales-marketing-at-elad-hr-4498688432"
+  },
+  {
+    "company": "Fireblocks",
+    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+    "posted": "2026-12-08",
+    "source": "greenhouse:fireblocks",
+    "title": "VP Product Marketing",
+    "url": "https://www.fireblocks.com/careers/position?gh_jid=4730676006"
+  },
+  {
+    "company": "Lumenis",
+    "location": "Petah Tikva, IL",
+    "posted": "2026-12-08",
+    "source": "comeet:A1.00C",
+    "title": "Director of operations",
+    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-supply-chain/all/"
+  },
+  {
+    "company": "Muza-Hr",
+    "found": "2026-12-08",
+    "location": "Center District, Israel",
+    "posted": "2026-12-08",
+    "source": "linkedin",
+    "title": "International Sales Director",
+    "url": "https://il.linkedin.com/jobs/view/international-sales-director-at-muza-hr-4497454108"
+  },
+  {
+    "company": "The Magnum Ice Cream Company",
+    "found": "2026-12-08",
+    "location": "Shoham, Center District, Israel",
+    "posted": "2026-12-08",
+    "source": "linkedin",
+    "title": "Vice President of Customer Development",
+    "url": "https://il.linkedin.com/jobs/view/vice-president-of-customer-development-at-the-magnum-ice-cream-company-4499837275"
   }
 ]
