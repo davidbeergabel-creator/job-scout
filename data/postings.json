@@ -8,14 +8,6 @@
     "url": "https://www.coralogix.com/careers/co/ramat-gan-israel/0C.D60/vp-business-applications/all/"
   },
   {
-    "company": "Coralogix",
-    "location": "Ramat Gan Israel",
-    "posted": "",
-    "source": "comeet-wp:B5.F66",
-    "title": "Vp Operations",
-    "url": "https://www.coralogix.com/careers/co/ramat-gan-israel/B5.F66/vp-operations/all/"
-  },
-  {
     "company": "Logz.io",
     "location": "Tel Aviv, Business Operations",
     "posted": "2026-10-15",
@@ -38,14 +30,6 @@
     "source": "greenhouse:aidocmedical",
     "title": "Director of Enterprise Portfolio Marketing",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5018967101"
-  },
-  {
-    "company": "Immunai",
-    "location": "Ramat Gan, IL",
-    "posted": "2026-11-15",
-    "source": "comeet:37.009",
-    "title": "Director of AI Product",
-    "url": "https://www.comeet.com/jobs/immunai/37.009/director-of-ai-product/FC.D6C"
   },
   {
     "company": "ScaleOps",
@@ -110,14 +94,6 @@
     "source": "linkedin",
     "title": "Vice President & General Manager - Military Aircraft Division",
     "url": "https://il.linkedin.com/jobs/view/vice-president-general-manager-military-aircraft-division-at-iai-israel-aerospace-industries-4495489603"
-  },
-  {
-    "company": "Immunai",
-    "location": "Ramat Gan, IL",
-    "posted": "2026-12-03",
-    "source": "comeet:37.009",
-    "title": "Head of AI",
-    "url": "https://www.comeet.com/jobs/immunai/37.009/head-of-ai/1F.B53"
   },
   {
     "company": "JFrog",
@@ -216,14 +192,6 @@
     "url": "https://il.linkedin.com/jobs/view/chief-commercial-officer-at-confidential-company-4498697277"
   },
   {
-    "company": "DealHub",
-    "location": "Holon, IL",
-    "posted": "2026-12-08",
-    "source": "comeet:86.005",
-    "title": "Director of Customer Success Operations",
-    "url": "https://dealhub.io/careers/C6.464/director-of-customer-success-operations/"
-  },
-  {
     "company": "ELAD HR",
     "location": "Haifa District, Israel",
     "posted": "2026-12-08",
@@ -277,7 +245,7 @@
     "posted": "2026-12-09",
     "source": "comeet:86.005",
     "title": "VP Sales",
-    "url": "https://dealhub.io/careers/A3.27E/vp-sales/"
+    "url": "https://dealhub.io/careers/a3.27e/vp-sales/"
   },
   {
     "company": "Dot Compliance",
@@ -285,11 +253,10 @@
     "posted": "2026-12-09",
     "source": "comeet:89.00D",
     "title": "Director of Strategic Marketing Initiatives",
-    "url": "https://www.dotcompliance.com/job-page/co/il/20.67C/director-of-strategic-marketing-initiatives/all/?1796134283693"
+    "url": "https://www.dotcompliance.com/job-page/co/il/20.67C/director-of-strategic-marketing-initiatives/all/"
   },
   {
     "company": "Gotfriends",
-    "found": "2026-12-09",
     "location": "Tel Aviv District, Israel",
     "posted": "2026-12-09",
     "source": "linkedin",
@@ -306,7 +273,6 @@
   },
   {
     "company": "Moveo Source",
-    "found": "2026-12-09",
     "location": "Lod, Center District, Israel",
     "posted": "2026-12-09",
     "source": "linkedin",
@@ -315,7 +281,6 @@
   },
   {
     "company": "OurRitual",
-    "found": "2026-12-09",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
     "posted": "2026-12-09",
     "source": "linkedin",
@@ -332,11 +297,18 @@
   },
   {
     "company": "Rafael Advanced Defense Systems",
-    "found": "2026-12-09",
     "location": "North District, Israel",
     "posted": "2026-12-09",
     "source": "linkedin",
     "title": "Director of Business Development",
     "url": "https://il.linkedin.com/jobs/view/director-of-business-development-at-rafael-advanced-defense-systems-4500261756"
+  },
+  {
+    "company": "DealHub",
+    "location": "Holon, IL",
+    "posted": "2026-12-10",
+    "source": "comeet:86.005",
+    "title": "Director of Customer Success Operations",
+    "url": "https://dealhub.io/careers/C6.464/director-of-customer-success-operations/"
   }
 ]
