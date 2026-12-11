@@ -74,15 +74,6 @@
   {
     "company": "Alma",
     "location": "Paris",
-    "posted": "2026-09-22",
-    "source": "ashby:alma",
-    "title": "Head of Legal - Financial Services",
-    "url": "https://jobs.ashbyhq.com/alma/62903231-2aa8-4a39-b1ba-edf36344b0c1",
-    "why": "excluded function"
-  },
-  {
-    "company": "Alma",
-    "location": "Paris",
     "posted": "2026-10-01",
     "source": "ashby:alma",
     "title": "Engineering Manager - Mobile App",
@@ -105,15 +96,6 @@
     "source": "ashby:alma",
     "title": "Senior Mobile Engineer - React Native (Paris or Remote France)",
     "url": "https://jobs.ashbyhq.com/alma/50c5bf4d-7061-4c71-a4c7-d560c29570b1",
-    "why": "not senior"
-  },
-  {
-    "company": "Alma",
-    "location": "Paris",
-    "posted": "2026-10-21",
-    "source": "ashby:alma",
-    "title": "Experimentation & Tracking engineer",
-    "url": "https://jobs.ashbyhq.com/alma/5cd06b6a-0cfe-455c-a08e-9728a052488a",
     "why": "not senior"
   },
   {
@@ -324,6 +306,15 @@
     "why": "not senior"
   },
   {
+    "company": "Alma",
+    "location": "Paris",
+    "posted": "2026-12-10",
+    "source": "ashby:alma",
+    "title": "Senior Product Manager - Treasury",
+    "url": "https://jobs.ashbyhq.com/alma/ca27e9ef-0bde-4b48-9e64-e17a65a955fd",
+    "why": "not senior"
+  },
+  {
     "company": "Aidoc",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
     "posted": "2026-10-21",
@@ -357,6 +348,15 @@
     "source": "greenhouse:aidocmedical",
     "title": "AI Solution Engineer",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5013115101",
+    "why": "not senior"
+  },
+  {
+    "company": "Aidoc",
+    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+    "posted": "2026-11-16",
+    "source": "greenhouse:aidocmedical",
+    "title": "AI Staff Software Engineer, ML Platform",
+    "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4876560101",
     "why": "not senior"
   }
 ]
