@@ -308,6 +308,24 @@
   {
     "company": "Alma",
     "location": "Paris",
+    "posted": "2026-12-11",
+    "source": "ashby:alma",
+    "title": "GRC Specialist",
+    "url": "https://jobs.ashbyhq.com/alma/31654003-7946-4022-8f05-16a79ea13643",
+    "why": "not senior"
+  },
+  {
+    "company": "Alma",
+    "location": "Paris",
+    "posted": "2026-12-11",
+    "source": "ashby:alma",
+    "title": "Senior Motion Designer",
+    "url": "https://jobs.ashbyhq.com/alma/b3746c05-a0a2-4a32-97d3-71386189aab6",
+    "why": "not senior"
+  },
+  {
+    "company": "Alma",
+    "location": "Paris",
     "posted": "2026-12-10",
     "source": "ashby:alma",
     "title": "Senior Product Manager - Treasury",
@@ -339,24 +357,6 @@
     "source": "greenhouse:aidocmedical",
     "title": "AI Software Tech Lead, ML",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4965141101",
-    "why": "not senior"
-  },
-  {
-    "company": "Aidoc",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-07",
-    "source": "greenhouse:aidocmedical",
-    "title": "AI Solution Engineer",
-    "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5013115101",
-    "why": "not senior"
-  },
-  {
-    "company": "Aidoc",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-11-16",
-    "source": "greenhouse:aidocmedical",
-    "title": "AI Staff Software Engineer, ML Platform",
-    "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4876560101",
     "why": "not senior"
   }
 ]

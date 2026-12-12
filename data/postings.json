@@ -64,14 +64,6 @@
     "url": "https://www.payoneer.com/careers/position/8364230/?gh_jid=8364230"
   },
   {
-    "company": "adidas",
-    "location": "Holon, Tel Aviv District, Israel",
-    "posted": "2026-12-04",
-    "source": "linkedin",
-    "title": "SR. Director WHS & Franchise, Israel",
-    "url": "https://il.linkedin.com/jobs/view/sr-director-whs-franchise-israel-at-adidas-4488532887"
-  },
-  {
     "company": "DealHub",
     "location": "Holon, IL",
     "posted": "2026-12-06",
@@ -110,6 +102,14 @@
     "source": "linkedin",
     "title": "Director of AI Transformation",
     "url": "https://il.linkedin.com/jobs/view/director-of-ai-transformation-at-ceragon-networks-4499233829"
+  },
+  {
+    "company": "Enterprise Performance Platform",
+    "location": "Ramat Gan, Tel Aviv District, Israel",
+    "posted": "2026-12-07",
+    "source": "linkedin",
+    "title": "Senior Sales Director (Sole Position) Israel-Based Enterprise and Mid-Market Customers",
+    "url": "https://il.linkedin.com/jobs/view/senior-sales-director-sole-position-israel-based-enterprise-and-mid-market-customers-4496462180"
   },
   {
     "company": "MediaForce",
@@ -256,13 +256,13 @@
     "url": "https://il.linkedin.com/jobs/view/vice-president-of-sales-defense-technology-at-kroll-consulting-4500821587"
   },
   {
-    "company": "MeCommerce.il",
-    "found": "2026-12-11",
-    "location": "Haifa District, Israel",
+    "company": "Mondarine",
+    "found": "2026-12-12",
+    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
     "posted": "2026-12-10",
     "source": "linkedin",
-    "title": "Vice President of Sales",
-    "url": "https://il.linkedin.com/jobs/view/vice-president-of-sales-at-mecommerce-il-4498756997"
+    "title": "Head of B2B Sales",
+    "url": "https://il.linkedin.com/jobs/view/head-of-b2b-sales-at-mondarine-4498777701"
   },
   {
     "company": "Ceragon",
@@ -286,7 +286,16 @@
     "posted": "2026-12-11",
     "source": "comeet:86.005",
     "title": "VP Sales",
-    "url": "https://dealhub.io/careers/a3.27e/vp-sales/"
+    "url": "https://dealhub.io/careers/A3.27E/vp-sales/"
+  },
+  {
+    "company": "Jobgether",
+    "found": "2026-12-12",
+    "location": "Israel",
+    "posted": "2026-12-11",
+    "source": "linkedin",
+    "title": "VP, Strategic Partnerships (Insurance & Claims)",
+    "url": "https://il.linkedin.com/jobs/view/vp-strategic-partnerships-insurance-claims-at-jobgether-4500147375"
   },
   {
     "company": "Lumenis",
@@ -302,6 +311,6 @@
     "posted": "2026-12-11",
     "source": "comeet:83.00A",
     "title": "Director Content & Corporate Marketing",
-    "url": "https://personetics.com/us/careers/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
+    "url": "https://personetics.com/us/careers-4/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
   }
 ]
