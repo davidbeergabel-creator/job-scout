@@ -1,21 +1,20 @@
 {
-  "board_errors": 5,
+  "board_errors": 3,
   "boards": 144,
   "failed_boards": [
-    "Comeet (comeet-page:504)",
     "Max (recruitee:404)",
-    "NeuReality (comeet-page:202)",
     "Valens (recruitee:404)",
     "XM Cyber (comeet-page:404)"
   ],
   "jsearch": null,
   "linkedin": {
+    "error": "429: <html><head>\n    <meta http-equiv=\"refresh\" content=\"1;url=https://www.linkedin.com\" />\n    <script type=\"text/javascrip",
     "requests": 12,
-    "results": 46,
+    "results": 48,
     "statuses": [
       200,
       200,
-      200,
+      429,
       200,
       200,
       200,
@@ -27,9 +26,13 @@
       200
     ]
   },
-  "new": 0,
-  "notion": "nothing new",
-  "raw": 3615,
-  "relevant": 36,
-  "run": "2026-12-12T18:03:00+00:00"
+  "new": 3,
+  "notion": {
+    "created": 3,
+    "failed": 0,
+    "skipped": 0
+  },
+  "raw": 3620,
+  "relevant": 40,
+  "run": "2026-12-13T09:06:38+00:00"
 }
