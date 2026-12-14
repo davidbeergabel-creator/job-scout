@@ -72,38 +72,6 @@
     "url": "https://dealhub.io/careers/91.67A/director-of-customer-support/"
   },
   {
-    "company": "Bynet Data Centers",
-    "location": "Tel Aviv District, Israel",
-    "posted": "2026-12-07",
-    "source": "linkedin",
-    "title": "Chief Operating Officer",
-    "url": "https://il.linkedin.com/jobs/view/chief-operating-officer-at-bynet-data-centers-4498407219"
-  },
-  {
-    "company": "Ceragon Networks",
-    "location": "Rosh HaAyin, Center District, Israel",
-    "posted": "2026-12-07",
-    "source": "linkedin",
-    "title": "Director of AI Transformation",
-    "url": "https://il.linkedin.com/jobs/view/director-of-ai-transformation-at-ceragon-networks-4499233829"
-  },
-  {
-    "company": "Enterprise Performance Platform",
-    "location": "Ramat Gan, Tel Aviv District, Israel",
-    "posted": "2026-12-07",
-    "source": "linkedin",
-    "title": "Senior Sales Director (Sole Position) Israel-Based Enterprise and Mid-Market Customers",
-    "url": "https://il.linkedin.com/jobs/view/senior-sales-director-sole-position-israel-based-enterprise-and-mid-market-customers-4496462180"
-  },
-  {
-    "company": "MediaForce",
-    "location": "Holon, Tel Aviv District, Israel",
-    "posted": "2026-12-07",
-    "source": "linkedin",
-    "title": "Director of Demand Growth & Partnerships",
-    "url": "https://il.linkedin.com/jobs/view/director-of-demand-growth-partnerships%C2%A0-at-mediaforce-4496461673"
-  },
-  {
     "company": "Airwallex",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
     "posted": "2026-12-08",
@@ -184,22 +152,6 @@
     "url": "https://il.linkedin.com/jobs/view/general-manager-eor-at-deel-4456509359"
   },
   {
-    "company": "JFrog",
-    "location": "Tel Aviv/ Netanya, Israel",
-    "posted": "2026-12-10",
-    "source": "greenhouse:jfrog",
-    "title": "Director of Product Marketing, Governance",
-    "url": "https://join.jfrog.com/job/?job=8419108&gh_jid=8419108"
-  },
-  {
-    "company": "Mondarine",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-10",
-    "source": "linkedin",
-    "title": "Head of B2B Sales",
-    "url": "https://il.linkedin.com/jobs/view/head-of-b2b-sales-at-mondarine-4498777701"
-  },
-  {
     "company": "Ceragon",
     "location": "Rosh Ha'ayin, IL",
     "posted": "2026-12-11",
@@ -214,38 +166,6 @@
     "source": "linkedin",
     "title": "VP, Strategic Partnerships (Insurance & Claims)",
     "url": "https://il.linkedin.com/jobs/view/vp-strategic-partnerships-insurance-claims-at-jobgether-4500147375"
-  },
-  {
-    "company": "Immunai",
-    "location": "Ramat Gan, IL",
-    "posted": "2026-12-12",
-    "source": "comeet:37.009",
-    "title": "Director of AI Product Management",
-    "url": "https://www.comeet.com/jobs/immunai/37.009/director-of-ai-product-management/97.67A"
-  },
-  {
-    "company": "DealHub",
-    "location": "Holon, IL",
-    "posted": "2026-12-13",
-    "source": "comeet:86.005",
-    "title": "Director of Customer Success Operations",
-    "url": "https://dealhub.io/careers/C6.464/director-of-customer-success-operations/"
-  },
-  {
-    "company": "DealHub",
-    "location": "Holon, IL",
-    "posted": "2026-12-13",
-    "source": "comeet:86.005",
-    "title": "VP Sales",
-    "url": "https://dealhub.io/careers/A3.27E/vp-sales/"
-  },
-  {
-    "company": "Dot Compliance",
-    "location": "Rehovot, IL",
-    "posted": "2026-12-13",
-    "source": "comeet:89.00D",
-    "title": "Director of Strategic Marketing Initiatives",
-    "url": "https://www.dotcompliance.com/job-page/co/il/20.67C/director-of-strategic-marketing-initiatives/all/"
   },
   {
     "company": "Expert Executive Recruiters (EER Global)",
@@ -296,14 +216,6 @@
     "url": "https://il.linkedin.com/jobs/view/head-of-business-operations-at-logz-io-4494612151"
   },
   {
-    "company": "Lumenis",
-    "location": "Petah Tikva, IL",
-    "posted": "2026-12-13",
-    "source": "comeet:A1.00C",
-    "title": "Director of operations",
-    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-of-operations/all/"
-  },
-  {
     "company": "MeCommerce.il",
     "location": "Haifa District, Israel",
     "posted": "2026-12-13",
@@ -321,7 +233,6 @@
   },
   {
     "company": "Talentium",
-    "found": "2026-12-14",
     "location": "Center District, Israel",
     "posted": "2026-12-13",
     "source": "linkedin",
@@ -330,12 +241,103 @@
   },
   {
     "company": "Webtronic.io",
-    "found": "2026-12-14",
     "location": "Tel Aviv District, Israel",
     "posted": "2026-12-13",
     "source": "linkedin",
     "title": "Chief Revenue Officer",
     "url": "https://il.linkedin.com/jobs/view/chief-revenue-officer-at-webtronic-io-4499904400"
+  },
+  {
+    "company": "BTC searching",
+    "found": "2026-12-14",
+    "location": "Tel Aviv District, Israel",
+    "posted": "2026-12-14",
+    "source": "linkedin",
+    "title": "Vice President Operations",
+    "url": "https://il.linkedin.com/jobs/view/vice-president-operations-at-btc-searching-4502226056"
+  },
+  {
+    "company": "DealHub",
+    "location": "Holon, IL",
+    "posted": "2026-12-14",
+    "source": "comeet:86.005",
+    "title": "Director of Customer Success Operations",
+    "url": "https://dealhub.io/careers/C6.464/director-of-customer-success-operations/?-updates"
+  },
+  {
+    "company": "DealHub",
+    "location": "Holon, IL",
+    "posted": "2026-12-14",
+    "source": "comeet:86.005",
+    "title": "VP Sales",
+    "url": "https://dealhub.io/careers/A3.27E/vp-sales/"
+  },
+  {
+    "company": "Dot Compliance",
+    "location": "Rehovot, IL",
+    "posted": "2026-12-14",
+    "source": "comeet:89.00D",
+    "title": "Director of Strategic Marketing Initiatives",
+    "url": "https://www.dotcompliance.com/job-page/co/il/20.67C/director-of-strategic-marketing-initiatives/all/"
+  },
+  {
+    "company": "HR Search Recruitment (IL) - Accounting | Finance | Hospitality",
+    "found": "2026-12-14",
+    "location": "South District, Israel",
+    "posted": "2026-12-14",
+    "source": "linkedin",
+    "title": "General Manager JB-9813",
+    "url": "https://il.linkedin.com/jobs/view/general-manager-jb-9813-at-hr-search-recruitment-il-accounting-finance-hospitality-4501940104"
+  },
+  {
+    "company": "Immunai",
+    "location": "Ramat Gan, IL",
+    "posted": "2026-12-14",
+    "source": "comeet:37.009",
+    "title": "Director of AI Product Management",
+    "url": "https://www.comeet.com/jobs/immunai/37.009/director-of-ai-product-management/97.67A"
+  },
+  {
+    "company": "JFrog",
+    "location": "Tel Aviv/ Netanya, Israel",
+    "posted": "2026-12-14",
+    "source": "greenhouse:jfrog",
+    "title": "Director of Product Marketing, Governance",
+    "url": "https://join.jfrog.com/job/?job=8419108&gh_jid=8419108"
+  },
+  {
+    "company": "JFrog",
+    "found": "2026-12-14",
+    "location": "tel aviv",
+    "posted": "2026-12-14",
+    "source": "greenhouse:jfrog",
+    "title": "VP of Professional Services",
+    "url": "https://join.jfrog.com/job/?job=8474612&gh_jid=8474612"
+  },
+  {
+    "company": "JFrog",
+    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+    "posted": "2026-12-14",
+    "source": "linkedin",
+    "title": "VP of Professional Services",
+    "url": "https://il.linkedin.com/jobs/view/vp-of-professional-services-at-jfrog-4501247034"
+  },
+  {
+    "company": "Lumenis",
+    "location": "Petah Tikva, IL",
+    "posted": "2026-12-14",
+    "source": "comeet:A1.00C",
+    "title": "Director of operations",
+    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-of-operations/all/"
+  },
+  {
+    "company": "NBN Connect",
+    "found": "2026-12-14",
+    "location": "Herzliya, Tel Aviv District, Israel",
+    "posted": "2026-12-14",
+    "source": "linkedin",
+    "title": "Chief Marketing Officer",
+    "url": "https://il.linkedin.com/jobs/view/chief-marketing-officer-at-nbn-connect-4501982069"
   },
   {
     "company": "Personetics",
@@ -344,5 +346,22 @@
     "source": "comeet:83.00A",
     "title": "Director Content & Corporate Marketing",
     "url": "https://personetics.com/us/careers-4/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
+  },
+  {
+    "company": "Seeking Alpha",
+    "found": "2026-12-14",
+    "location": "Raanana, Center District, Israel",
+    "posted": "2026-12-14",
+    "source": "linkedin",
+    "title": "VP Marketing",
+    "url": "https://il.linkedin.com/jobs/view/vp-marketing-at-seeking-alpha-4502226075"
+  },
+  {
+    "company": "Seeking Alpha",
+    "location": "Center District, Israel",
+    "posted": "2026-12-14",
+    "source": "linkedin",
+    "title": "VP Marketing",
+    "url": "https://il.linkedin.com/jobs/view/vp-marketing-at-seeking-alpha-4501954961"
   }
 ]
