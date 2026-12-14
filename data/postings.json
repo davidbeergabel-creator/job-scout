@@ -72,22 +72,6 @@
     "url": "https://dealhub.io/careers/91.67A/director-of-customer-support/"
   },
   {
-    "company": "Lemonade",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-06",
-    "source": "linkedin",
-    "title": "Director of Business Technology & AI Ops",
-    "url": "https://il.linkedin.com/jobs/view/director-of-business-technology-ai-ops-at-lemonade-4464327329"
-  },
-  {
-    "company": "Okoora",
-    "location": "Ramat Gan, Tel Aviv District, Israel",
-    "posted": "2026-12-06",
-    "source": "linkedin",
-    "title": "Head of Sales",
-    "url": "https://il.linkedin.com/jobs/view/head-of-sales-at-okoora-4427436409"
-  },
-  {
     "company": "Bynet Data Centers",
     "location": "Tel Aviv District, Israel",
     "posted": "2026-12-07",
@@ -168,14 +152,6 @@
     "url": "https://il.linkedin.com/jobs/view/vice-president-of-customer-development-at-the-magnum-ice-cream-company-4499837275"
   },
   {
-    "company": "Gotfriends",
-    "location": "Tel Aviv District, Israel",
-    "posted": "2026-12-09",
-    "source": "linkedin",
-    "title": "Head of AI/ML",
-    "url": "https://il.linkedin.com/jobs/view/head-of-ai-ml-at-gotfriends-4497913953"
-  },
-  {
     "company": "OurRitual",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
     "posted": "2026-12-09",
@@ -208,30 +184,6 @@
     "url": "https://il.linkedin.com/jobs/view/general-manager-eor-at-deel-4456509359"
   },
   {
-    "company": "Dot Compliance",
-    "location": "Rehovot, IL",
-    "posted": "2026-12-10",
-    "source": "comeet:89.00D",
-    "title": "Director of Strategic Marketing Initiatives",
-    "url": "https://www.dotcompliance.com/job-page/co/il/20.67C/director-of-strategic-marketing-initiatives/all/"
-  },
-  {
-    "company": "JFrog",
-    "location": "Tel Aviv, Israel",
-    "posted": "2026-12-10",
-    "source": "greenhouse:jfrog",
-    "title": "Director of Product Management, AI Security",
-    "url": "https://join.jfrog.com/job/?job=8427429&gh_jid=8427429"
-  },
-  {
-    "company": "JFrog",
-    "location": "Tel Aviv/ Netanya, Israel",
-    "posted": "2026-12-10",
-    "source": "greenhouse:jfrog",
-    "title": "Director of Product Management - Business Applications",
-    "url": "https://join.jfrog.com/job/?job=8438841&gh_jid=8438841"
-  },
-  {
     "company": "JFrog",
     "location": "Tel Aviv/ Netanya, Israel",
     "posted": "2026-12-10",
@@ -240,12 +192,12 @@
     "url": "https://join.jfrog.com/job/?job=8419108&gh_jid=8419108"
   },
   {
-    "company": "Kroll Consulting",
-    "location": "Herzliya, Tel Aviv District, Israel",
+    "company": "Mondarine",
+    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
     "posted": "2026-12-10",
     "source": "linkedin",
-    "title": "Vice President of Sales- Defense Technology",
-    "url": "https://il.linkedin.com/jobs/view/vice-president-of-sales-defense-technology-at-kroll-consulting-4500821587"
+    "title": "Head of B2B Sales",
+    "url": "https://il.linkedin.com/jobs/view/head-of-b2b-sales-at-mondarine-4498777701"
   },
   {
     "company": "Ceragon",
@@ -264,16 +216,7 @@
     "url": "https://il.linkedin.com/jobs/view/vp-strategic-partnerships-insurance-claims-at-jobgether-4500147375"
   },
   {
-    "company": "DealHub",
-    "location": "Holon, IL",
-    "posted": "2026-12-12",
-    "source": "comeet:86.005",
-    "title": "Director of Customer Success Operations",
-    "url": "https://dealhub.io/careers/C6.464/customer-success-operations-manager/"
-  },
-  {
     "company": "Immunai",
-    "found": "2026-12-13",
     "location": "Ramat Gan, IL",
     "posted": "2026-12-12",
     "source": "comeet:37.009",
@@ -285,8 +228,32 @@
     "location": "Holon, IL",
     "posted": "2026-12-13",
     "source": "comeet:86.005",
+    "title": "Director of Customer Success Operations",
+    "url": "https://dealhub.io/careers/C6.464/director-of-customer-success-operations/"
+  },
+  {
+    "company": "DealHub",
+    "location": "Holon, IL",
+    "posted": "2026-12-13",
+    "source": "comeet:86.005",
     "title": "VP Sales",
     "url": "https://dealhub.io/careers/A3.27E/vp-sales/"
+  },
+  {
+    "company": "Dot Compliance",
+    "location": "Rehovot, IL",
+    "posted": "2026-12-13",
+    "source": "comeet:89.00D",
+    "title": "Director of Strategic Marketing Initiatives",
+    "url": "https://www.dotcompliance.com/job-page/co/il/20.67C/director-of-strategic-marketing-initiatives/all/"
+  },
+  {
+    "company": "Expert Executive Recruiters (EER Global)",
+    "location": "Center District, Israel",
+    "posted": "2026-12-13",
+    "source": "linkedin",
+    "title": "Director of International E-commerce - D2C",
+    "url": "https://il.linkedin.com/jobs/view/director-of-international-e-commerce-d2c-at-expert-executive-recruiters-eer-global-4500913407"
   },
   {
     "company": "Guesty",
@@ -295,6 +262,38 @@
     "source": "linkedin",
     "title": "Head of CX Operations",
     "url": "https://il.linkedin.com/jobs/view/head-of-cx-operations-at-guesty-4500907364"
+  },
+  {
+    "company": "Immunai",
+    "location": "Ramat Gan, Tel Aviv District, Israel",
+    "posted": "2026-12-13",
+    "source": "linkedin",
+    "title": "Director of AI Product Management",
+    "url": "https://il.linkedin.com/jobs/view/director-of-ai-product-management-at-immunai-4501747464"
+  },
+  {
+    "company": "JFrog",
+    "location": "Tel Aviv, Israel",
+    "posted": "2026-12-13",
+    "source": "greenhouse:jfrog",
+    "title": "Director of Product Management, AI Security",
+    "url": "https://join.jfrog.com/job/?job=8427429&gh_jid=8427429"
+  },
+  {
+    "company": "JFrog",
+    "location": "Tel Aviv/ Netanya, Israel",
+    "posted": "2026-12-13",
+    "source": "greenhouse:jfrog",
+    "title": "Director of Product Management - Business Applications",
+    "url": "https://join.jfrog.com/job/?job=8438841&gh_jid=8438841"
+  },
+  {
+    "company": "Logz.io",
+    "location": "Tel Aviv District, Israel",
+    "posted": "2026-12-13",
+    "source": "linkedin",
+    "title": "Head of Business Operations",
+    "url": "https://il.linkedin.com/jobs/view/head-of-business-operations-at-logz-io-4494612151"
   },
   {
     "company": "Lumenis",
@@ -313,16 +312,7 @@
     "url": "https://il.linkedin.com/jobs/view/vice-president-of-sales-at-mecommerce-il-4498756997"
   },
   {
-    "company": "Moveo Source",
-    "location": "Lod, Center District, Israel",
-    "posted": "2026-12-13",
-    "source": "linkedin",
-    "title": "Head of Commercial Planning & Analytics",
-    "url": "https://il.linkedin.com/jobs/view/head-of-commercial-planning-analytics-at-moveo-source-4499351725"
-  },
-  {
     "company": "PIXEL SIGHT",
-    "found": "2026-12-13",
     "location": "Herzliya, Tel Aviv District, Israel",
     "posted": "2026-12-13",
     "source": "linkedin",
@@ -330,20 +320,29 @@
     "url": "https://il.linkedin.com/jobs/view/vp-operations-at-pixel-sight-4500599421"
   },
   {
-    "company": "Personetics",
-    "location": "Giv'atayim, IL",
-    "posted": "2026-12-13",
-    "source": "comeet:83.00A",
-    "title": "Director Content & Corporate Marketing",
-    "url": "https://personetics.com/us/careers/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
-  },
-  {
-    "company": "RealAState",
-    "found": "2026-12-13",
-    "location": "Israel",
+    "company": "Talentium",
+    "found": "2026-12-14",
+    "location": "Center District, Israel",
     "posted": "2026-12-13",
     "source": "linkedin",
-    "title": "🚀 We're Hiring | Founding Head of Growth – PropTech",
-    "url": "https://il.linkedin.com/jobs/view/%F0%9F%9A%80-we-re-hiring-founding-head-of-growth-%E2%80%93-proptech-at-realastate-4499594455"
+    "title": "General Manager - Relocation",
+    "url": "https://il.linkedin.com/jobs/view/general-manager-relocation-at-talentium-4500929515"
+  },
+  {
+    "company": "Webtronic.io",
+    "found": "2026-12-14",
+    "location": "Tel Aviv District, Israel",
+    "posted": "2026-12-13",
+    "source": "linkedin",
+    "title": "Chief Revenue Officer",
+    "url": "https://il.linkedin.com/jobs/view/chief-revenue-officer-at-webtronic-io-4499904400"
+  },
+  {
+    "company": "Personetics",
+    "location": "Giv'atayim, IL",
+    "posted": "2026-12-14",
+    "source": "comeet:83.00A",
+    "title": "Director Content & Corporate Marketing",
+    "url": "https://personetics.com/us/careers-4/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
   }
 ]

@@ -1,6 +1,6 @@
 {
   "board_errors": 3,
-  "boards": 144,
+  "boards": 145,
   "failed_boards": [
     "Max (recruitee:404)",
     "Valens (recruitee:404)",
@@ -8,13 +8,12 @@
   ],
   "jsearch": null,
   "linkedin": {
-    "error": "429: <html><head>\n    <meta http-equiv=\"refresh\" content=\"1;url=https://www.linkedin.com\" />\n    <script type=\"text/javascrip",
     "requests": 12,
-    "results": 48,
+    "results": 51,
     "statuses": [
       200,
       200,
-      429,
+      200,
       200,
       200,
       200,
@@ -26,13 +25,13 @@
       200
     ]
   },
-  "new": 3,
+  "new": 2,
   "notion": {
-    "created": 3,
+    "created": 2,
     "failed": 0,
     "skipped": 0
   },
-  "raw": 3620,
-  "relevant": 40,
-  "run": "2026-12-13T09:06:38+00:00"
+  "raw": 3634,
+  "relevant": 39,
+  "run": "2026-12-14T00:50:42+00:00"
 }
