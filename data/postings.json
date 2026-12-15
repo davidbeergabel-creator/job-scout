@@ -80,52 +80,12 @@
     "url": "https://il.linkedin.com/jobs/view/sales-director-israel-at-airwallex-4497449874"
   },
   {
-    "company": "Confidential Company",
-    "location": "Haifa, Haifa District, Israel",
-    "posted": "2026-12-08",
-    "source": "linkedin",
-    "title": "Chief Commercial Officer",
-    "url": "https://il.linkedin.com/jobs/view/chief-commercial-officer-at-confidential-company-4498697277"
-  },
-  {
-    "company": "ELAD HR",
-    "location": "Haifa District, Israel",
-    "posted": "2026-12-08",
-    "source": "linkedin",
-    "title": "סמנכ\"ל/ית שיווק ומכירות - נדל\"ן | VP of Real Estate Sales & Marketing",
-    "url": "https://il.linkedin.com/jobs/view/%D7%A1%D7%9E%D7%A0%D7%9B-%D7%9C-%D7%99%D7%AA-%D7%A9%D7%99%D7%95%D7%95%D7%A7-%D7%95%D7%9E%D7%9B%D7%99%D7%A8%D7%95%D7%AA-%D7%A0%D7%93%D7%9C-%D7%9F-vp-of-real-estate-sales-marketing-at-elad-hr-4498688432"
-  },
-  {
     "company": "Fireblocks",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
     "posted": "2026-12-08",
     "source": "greenhouse:fireblocks",
     "title": "VP Product Marketing",
     "url": "https://www.fireblocks.com/careers/position?gh_jid=4730676006"
-  },
-  {
-    "company": "Muza-Hr",
-    "location": "Center District, Israel",
-    "posted": "2026-12-08",
-    "source": "linkedin",
-    "title": "International Sales Director",
-    "url": "https://il.linkedin.com/jobs/view/international-sales-director-at-muza-hr-4497454108"
-  },
-  {
-    "company": "The Magnum Ice Cream Company",
-    "location": "Shoham, Center District, Israel",
-    "posted": "2026-12-08",
-    "source": "linkedin",
-    "title": "Vice President of Customer Development",
-    "url": "https://il.linkedin.com/jobs/view/vice-president-of-customer-development-at-the-magnum-ice-cream-company-4499837275"
-  },
-  {
-    "company": "OurRitual",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-09",
-    "source": "linkedin",
-    "title": "Head of AI Product",
-    "url": "https://il.linkedin.com/jobs/view/head-of-ai-product-at-ourritual-4491585452"
   },
   {
     "company": "Rafael Advanced Defense Systems",
@@ -152,44 +112,12 @@
     "url": "https://il.linkedin.com/jobs/view/general-manager-eor-at-deel-4456509359"
   },
   {
-    "company": "Ceragon",
-    "location": "Rosh Ha'ayin, IL",
-    "posted": "2026-12-11",
-    "source": "comeet:D3.003",
-    "title": "Director of AI Transformation",
-    "url": "https://www.ceragon.com/about-ceragon/careers/director-of-ai-transformation-10-679"
-  },
-  {
     "company": "Jobgether",
     "location": "Israel",
     "posted": "2026-12-11",
     "source": "linkedin",
     "title": "VP, Strategic Partnerships (Insurance & Claims)",
     "url": "https://il.linkedin.com/jobs/view/vp-strategic-partnerships-insurance-claims-at-jobgether-4500147375"
-  },
-  {
-    "company": "Expert Executive Recruiters (EER Global)",
-    "location": "Center District, Israel",
-    "posted": "2026-12-13",
-    "source": "linkedin",
-    "title": "Director of International E-commerce - D2C",
-    "url": "https://il.linkedin.com/jobs/view/director-of-international-e-commerce-d2c-at-expert-executive-recruiters-eer-global-4500913407"
-  },
-  {
-    "company": "Guesty",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-13",
-    "source": "linkedin",
-    "title": "Head of CX Operations",
-    "url": "https://il.linkedin.com/jobs/view/head-of-cx-operations-at-guesty-4500907364"
-  },
-  {
-    "company": "Immunai",
-    "location": "Ramat Gan, Tel Aviv District, Israel",
-    "posted": "2026-12-13",
-    "source": "linkedin",
-    "title": "Director of AI Product Management",
-    "url": "https://il.linkedin.com/jobs/view/director-of-ai-product-management-at-immunai-4501747464"
   },
   {
     "company": "JFrog",
@@ -249,7 +177,6 @@
   },
   {
     "company": "BTC searching",
-    "found": "2026-12-14",
     "location": "Tel Aviv District, Israel",
     "posted": "2026-12-14",
     "source": "linkedin",
@@ -262,7 +189,7 @@
     "posted": "2026-12-14",
     "source": "comeet:86.005",
     "title": "Director of Customer Success Operations",
-    "url": "https://dealhub.io/careers/C6.464/director-of-customer-success-operations/?-updates"
+    "url": "https://dealhub.io/careers/C6.464/director-of-customer-success-operations/"
   },
   {
     "company": "DealHub",
@@ -281,8 +208,15 @@
     "url": "https://www.dotcompliance.com/job-page/co/il/20.67C/director-of-strategic-marketing-initiatives/all/"
   },
   {
+    "company": "Expert Executive Recruiters (EER Global)",
+    "location": "Center District, Israel",
+    "posted": "2026-12-14",
+    "source": "linkedin",
+    "title": "Director of International E-commerce - D2C",
+    "url": "https://il.linkedin.com/jobs/view/director-of-international-e-commerce-d2c-at-expert-executive-recruiters-eer-global-4500913407"
+  },
+  {
     "company": "HR Search Recruitment (IL) - Accounting | Finance | Hospitality",
-    "found": "2026-12-14",
     "location": "South District, Israel",
     "posted": "2026-12-14",
     "source": "linkedin",
@@ -307,7 +241,6 @@
   },
   {
     "company": "JFrog",
-    "found": "2026-12-14",
     "location": "tel aviv",
     "posted": "2026-12-14",
     "source": "greenhouse:jfrog",
@@ -323,33 +256,7 @@
     "url": "https://il.linkedin.com/jobs/view/vp-of-professional-services-at-jfrog-4501247034"
   },
   {
-    "company": "Lumenis",
-    "location": "Petah Tikva, IL",
-    "posted": "2026-12-14",
-    "source": "comeet:A1.00C",
-    "title": "Director of operations",
-    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-of-operations/all/"
-  },
-  {
-    "company": "NBN Connect",
-    "found": "2026-12-14",
-    "location": "Herzliya, Tel Aviv District, Israel",
-    "posted": "2026-12-14",
-    "source": "linkedin",
-    "title": "Chief Marketing Officer",
-    "url": "https://il.linkedin.com/jobs/view/chief-marketing-officer-at-nbn-connect-4501982069"
-  },
-  {
-    "company": "Personetics",
-    "location": "Giv'atayim, IL",
-    "posted": "2026-12-14",
-    "source": "comeet:83.00A",
-    "title": "Director Content & Corporate Marketing",
-    "url": "https://personetics.com/us/careers-4/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
-  },
-  {
     "company": "Seeking Alpha",
-    "found": "2026-12-14",
     "location": "Raanana, Center District, Israel",
     "posted": "2026-12-14",
     "source": "linkedin",
@@ -363,5 +270,46 @@
     "source": "linkedin",
     "title": "VP Marketing",
     "url": "https://il.linkedin.com/jobs/view/vp-marketing-at-seeking-alpha-4501954961"
+  },
+  {
+    "company": "Ceragon",
+    "location": "Rosh Ha'ayin, IL",
+    "posted": "2026-12-15",
+    "source": "comeet:D3.003",
+    "title": "Director of AI Transformation",
+    "url": "https://www.ceragon.com/about-ceragon/careers/director-of-ai-transformation-10-679"
+  },
+  {
+    "company": "Google",
+    "found": "2026-12-15",
+    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+    "posted": "2026-12-15",
+    "source": "linkedin",
+    "title": "Head of Performance Solutions, Large Customer Sales (Hebrew, English)",
+    "url": "https://il.linkedin.com/jobs/view/head-of-performance-solutions-large-customer-sales-hebrew-english-at-google-4501475222"
+  },
+  {
+    "company": "Lumenis",
+    "location": "Petah Tikva, IL",
+    "posted": "2026-12-15",
+    "source": "comeet:A1.00C",
+    "title": "Director of operations",
+    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-of-operations/all/"
+  },
+  {
+    "company": "Personetics",
+    "location": "Giv'atayim, IL",
+    "posted": "2026-12-15",
+    "source": "comeet:83.00A",
+    "title": "Director Content & Corporate Marketing",
+    "url": "https://personetics.com/us/careers/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
+  },
+  {
+    "company": "Riverside",
+    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+    "posted": "2026-12-15",
+    "source": "linkedin",
+    "title": "VP Marketing",
+    "url": "https://il.linkedin.com/jobs/view/vp-marketing-at-riverside-4470804423"
   }
 ]
