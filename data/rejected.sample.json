@@ -166,6 +166,15 @@
     "location": "US",
     "posted": "2026-12-16",
     "source": "greenhouse:aidocmedical",
+    "title": "Sales Director - Neurovascular and Cardiovascular",
+    "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5082222101",
+    "why": "not Israel"
+  },
+  {
+    "company": "Aidoc",
+    "location": "US",
+    "posted": "2026-12-16",
+    "source": "greenhouse:aidocmedical",
     "title": "Sales Engineer",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4972430101",
     "why": "not senior"
@@ -289,6 +298,15 @@
   },
   {
     "company": "Aidoc",
+    "location": "US",
+    "posted": "2026-12-16",
+    "source": "greenhouse:aidocmedical",
+    "title": "Technical Support Engineer",
+    "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4905355101",
+    "why": "not senior"
+  },
+  {
+    "company": "Aidoc",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
     "posted": "2026-12-16",
     "source": "greenhouse:aidocmedical",
@@ -301,53 +319,8 @@
     "location": "US",
     "posted": "2026-12-16",
     "source": "greenhouse:aidocmedical",
-    "title": "Technical Support Engineer",
-    "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4905355101",
-    "why": "not senior"
-  },
-  {
-    "company": "Aidoc",
-    "location": "US",
-    "posted": "2026-12-16",
-    "source": "greenhouse:aidocmedical",
     "title": "Value Demonstration Product Manager",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5048726101",
-    "why": "not senior"
-  },
-  {
-    "company": "Apiiro",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-08-09",
-    "source": "greenhouse:apiiro",
-    "title": "AI Engineer",
-    "url": "https://job-boards.greenhouse.io/apiiro/jobs/7683988003",
-    "why": "not senior"
-  },
-  {
-    "company": "Apiiro",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-08-09",
-    "source": "greenhouse:apiiro",
-    "title": "Product Manager",
-    "url": "https://job-boards.greenhouse.io/apiiro/jobs/7812494003",
-    "why": "not senior"
-  },
-  {
-    "company": "Apiiro",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-11-17",
-    "source": "greenhouse:apiiro",
-    "title": "Security Research Engineer",
-    "url": "https://job-boards.greenhouse.io/apiiro/jobs/7809871003",
-    "why": "not senior"
-  },
-  {
-    "company": "Apiiro",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-16",
-    "source": "greenhouse:apiiro",
-    "title": "Software Engineer",
-    "url": "https://job-boards.greenhouse.io/apiiro/jobs/6670059003",
     "why": "not senior"
   },
   {
@@ -357,6 +330,33 @@
     "source": "greenhouse:appsflyer",
     "title": "Account Executive",
     "url": "https://careers.appsflyer.com/jobs/position/8899536002?gh_jid=8899536002",
+    "why": "not senior"
+  },
+  {
+    "company": "AppsFlyer",
+    "location": "San Francisco",
+    "posted": "2026-12-16",
+    "source": "greenhouse:appsflyer",
+    "title": "Account Executive",
+    "url": "https://careers.appsflyer.com/jobs/position/8976741002?gh_jid=8976741002",
+    "why": "not senior"
+  },
+  {
+    "company": "AppsFlyer",
+    "location": "New York",
+    "posted": "2026-11-17",
+    "source": "greenhouse:appsflyer",
+    "title": "Agency Alliances Manager",
+    "url": "https://careers.appsflyer.com/jobs/position/8937554002?gh_jid=8937554002",
+    "why": "not senior"
+  },
+  {
+    "company": "AppsFlyer",
+    "location": "Herzliya",
+    "posted": "2026-11-23",
+    "source": "greenhouse:appsflyer",
+    "title": "Application Security Engineer",
+    "url": "https://careers.appsflyer.com/jobs/position/8394076002?gh_jid=8394076002",
     "why": "not senior"
   }
 ]
