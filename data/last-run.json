@@ -1,8 +1,10 @@
 {
-  "board_errors": 5,
+  "board_errors": 7,
   "boards": 145,
   "failed_boards": [
+    "Explorium (comeet-page:0)",
     "Max (recruitee:404)",
+    "NeuReality (comeet-page:no token)",
     "Pango (comeet-page:470)",
     "Upwind (comeet-page:no token)",
     "Valens (recruitee:404)",
@@ -10,30 +12,31 @@
   ],
   "jsearch": null,
   "linkedin": {
+    "error": "429: <html><head>\n    <meta http-equiv=\"refresh\" content=\"1;url=https://www.linkedin.com\" />\n    <script type=\"text/javascrip",
     "requests": 12,
-    "results": 47,
+    "results": 35,
     "statuses": [
       200,
+      429,
       200,
       200,
+      429,
+      200,
+      429,
       200,
       200,
+      429,
       200,
-      200,
-      200,
-      200,
-      200,
-      200,
-      200
+      429
     ]
   },
-  "new": 1,
+  "new": 2,
   "notion": {
-    "created": 1,
+    "created": 2,
     "failed": 0,
     "skipped": 0
   },
-  "raw": 3530,
-  "relevant": 34,
-  "run": "2026-12-15T15:24:12+00:00"
+  "raw": 3529,
+  "relevant": 37,
+  "run": "2026-12-16T09:30:40+00:00"
 }
