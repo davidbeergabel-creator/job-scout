@@ -64,22 +64,6 @@
     "url": "https://www.fireblocks.com/careers/position?gh_jid=4730676006"
   },
   {
-    "company": "Buildots",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-10",
-    "source": "linkedin",
-    "title": "Director of Global Operations (Maternity Leave)",
-    "url": "https://il.linkedin.com/jobs/view/director-of-global-operations-maternity-leave-at-buildots-4498764557"
-  },
-  {
-    "company": "Deel",
-    "location": "Israel",
-    "posted": "2026-12-10",
-    "source": "linkedin",
-    "title": "General Manager, EOR",
-    "url": "https://il.linkedin.com/jobs/view/general-manager-eor-at-deel-4456509359"
-  },
-  {
     "company": "Jobgether",
     "location": "Israel",
     "posted": "2026-12-11",
@@ -112,14 +96,6 @@
     "url": "https://join.jfrog.com/job/?job=8438841&gh_jid=8438841"
   },
   {
-    "company": "Logz.io",
-    "location": "Tel Aviv District, Israel",
-    "posted": "2026-12-13",
-    "source": "linkedin",
-    "title": "Head of Business Operations",
-    "url": "https://il.linkedin.com/jobs/view/head-of-business-operations-at-logz-io-4494612151"
-  },
-  {
     "company": "MeCommerce.il",
     "location": "Haifa District, Israel",
     "posted": "2026-12-13",
@@ -134,14 +110,6 @@
     "source": "linkedin",
     "title": "General Manager - Relocation",
     "url": "https://il.linkedin.com/jobs/view/general-manager-relocation-at-talentium-4500929515"
-  },
-  {
-    "company": "Webtronic.io",
-    "location": "Tel Aviv District, Israel",
-    "posted": "2026-12-13",
-    "source": "linkedin",
-    "title": "Chief Revenue Officer",
-    "url": "https://il.linkedin.com/jobs/view/chief-revenue-officer-at-webtronic-io-4499904400"
   },
   {
     "company": "BTC searching",
@@ -257,11 +225,12 @@
   },
   {
     "company": "Dun & Bradstreet (Israel) Ltd.",
+    "found": "2026-12-17",
     "location": "Bnei Brak, Tel Aviv District, Israel",
     "posted": "2026-12-16",
     "source": "linkedin",
-    "title": "Head of Inside Sales & Customer Success",
-    "url": "https://il.linkedin.com/jobs/view/head-of-inside-sales-customer-success-at-dun-bradstreet-israel-ltd-4501893577"
+    "title": "Head of Inside Sales",
+    "url": "https://il.linkedin.com/jobs/view/head-of-inside-sales-at-dun-bradstreet-israel-ltd-4501893577"
   },
   {
     "company": "Fireblocks",
@@ -270,22 +239,6 @@
     "source": "linkedin",
     "title": "VP Product Marketing",
     "url": "https://il.linkedin.com/jobs/view/vp-product-marketing-at-fireblocks-4494452484"
-  },
-  {
-    "company": "Infinidat",
-    "location": "Herzliya, IL",
-    "posted": "2026-12-16",
-    "source": "comeet:D6.003",
-    "title": "Director, Enterprise AI Data Platform",
-    "url": "https://www.comeet.com/jobs/infinidat/D6.003/director-enterprise-ai-data-platform/D9.374"
-  },
-  {
-    "company": "Infinidat",
-    "location": "Herzliya, Tel Aviv District, Israel",
-    "posted": "2026-12-16",
-    "source": "linkedin",
-    "title": "Director, Enterprise AI Data Platform",
-    "url": "https://il.linkedin.com/jobs/view/director-enterprise-ai-data-platform-at-infinidat-4501163498"
   },
   {
     "company": "Omnea",
@@ -325,7 +278,7 @@
     "posted": "2026-12-17",
     "source": "comeet:86.005",
     "title": "Director of Customer Success Operations",
-    "url": "https://dealhub.io/careers/C6.464/director-of-customer-success-operations/"
+    "url": "https://dealhub.io/careers/C6.464/director-of-customer-success-operations/?-updates="
   },
   {
     "company": "Dot Compliance",
@@ -333,7 +286,23 @@
     "posted": "2026-12-17",
     "source": "comeet:89.00D",
     "title": "Director of Strategic Marketing Initiatives",
-    "url": "https://www.dotcompliance.com/job-page/co/il/20.67C/director-of-strategic-marketing-initiatives/all/?pms_record_id=CAND_20250825_075642_0cbd6029&pms_email=ashishpamak.work%40gmail.com&pms_log_id=f6ddc20f-9c2c-42f8-b9f8-322683a7f0e0"
+    "url": "https://www.dotcompliance.com/job-page/co/il/20.67C/director-of-strategic-marketing-initiatives/all/?pms_record_id=CAND_20260422_075733_ddb3a1b7&pms_email=farook2meet.work%40gmail.com&pms_log_id=a67b4ab9-7441-4850-96e4-029bc60fab91"
+  },
+  {
+    "company": "GeoEdge",
+    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+    "posted": "2026-12-17",
+    "source": "linkedin",
+    "title": "VP Marketing",
+    "url": "https://il.linkedin.com/jobs/view/vp-marketing-at-geoedge-4489382979"
+  },
+  {
+    "company": "HR Home",
+    "location": "Center District, Israel",
+    "posted": "2026-12-17",
+    "source": "linkedin",
+    "title": "VP Global Business Development & Sales",
+    "url": "https://il.linkedin.com/jobs/view/vp-global-business-development-sales-at-hr-home-4491838763"
   },
   {
     "company": "JFrog",
@@ -352,11 +321,19 @@
     "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-of-operations/all/"
   },
   {
+    "company": "Okoora",
+    "location": "Ramat Gan, Tel Aviv District, Israel",
+    "posted": "2026-12-17",
+    "source": "linkedin",
+    "title": "Head of Sales",
+    "url": "https://il.linkedin.com/jobs/view/head-of-sales-at-okoora-4427436409"
+  },
+  {
     "company": "Personetics",
     "location": "Giv'atayim, IL",
     "posted": "2026-12-17",
     "source": "comeet:83.00A",
     "title": "Director Content & Corporate Marketing",
-    "url": "https://personetics.com/us/careers/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
+    "url": "https://personetics.com/us/careers-4/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
   }
 ]
