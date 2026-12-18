@@ -8,19 +8,18 @@
     "Pango (comeet-page:470)",
     "Upwind (comeet-page:no token)",
     "Valens (recruitee:404)",
-    "XM Cyber (comeet-page:404)"
+    "XM Cyber (comeet-page:0)"
   ],
   "jsearch": null,
   "linkedin": {
-    "error": "429: <html><head>\n    <meta http-equiv=\"refresh\" content=\"1;url=https://www.linkedin.com\" />\n    <script type=\"text/javascrip",
     "requests": 12,
-    "results": 51,
+    "results": 56,
     "statuses": [
       200,
       200,
       200,
       200,
-      429,
+      200,
       200,
       200,
       200,
@@ -30,13 +29,13 @@
       200
     ]
   },
-  "new": 2,
+  "new": 1,
   "notion": {
-    "created": 2,
+    "created": 1,
     "failed": 0,
     "skipped": 0
   },
-  "raw": 3544,
-  "relevant": 42,
-  "run": "2026-12-18T09:30:04+00:00"
+  "raw": 3541,
+  "relevant": 44,
+  "run": "2026-12-18T19:45:35+00:00"
 }
