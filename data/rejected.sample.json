@@ -1,8 +1,44 @@
 [
   {
-    "company": "Aidoc",
+    "company": "Apiiro",
+    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+    "posted": "2026-08-09",
+    "source": "greenhouse:apiiro",
+    "title": "AI Engineer",
+    "url": "https://job-boards.greenhouse.io/apiiro/jobs/7683988003",
+    "why": "not senior"
+  },
+  {
+    "company": "Apiiro",
+    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+    "posted": "2026-08-09",
+    "source": "greenhouse:apiiro",
+    "title": "Product Manager",
+    "url": "https://job-boards.greenhouse.io/apiiro/jobs/7812494003",
+    "why": "not senior"
+  },
+  {
+    "company": "Apiiro",
+    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+    "posted": "2026-11-17",
+    "source": "greenhouse:apiiro",
+    "title": "Security Research Engineer",
+    "url": "https://job-boards.greenhouse.io/apiiro/jobs/7809871003",
+    "why": "not senior"
+  },
+  {
+    "company": "Apiiro",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
     "posted": "2026-12-16",
+    "source": "greenhouse:apiiro",
+    "title": "Software Engineer",
+    "url": "https://job-boards.greenhouse.io/apiiro/jobs/6670059003",
+    "why": "not senior"
+  },
+  {
+    "company": "Aidoc",
+    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+    "posted": "2026-12-20",
     "source": "greenhouse:aidocmedical",
     "title": "AI Algorithm Tech Lead",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4876551101",
@@ -11,7 +47,7 @@
   {
     "company": "Aidoc",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-16",
+    "posted": "2026-12-20",
     "source": "greenhouse:aidocmedical",
     "title": "AI Software Team Lead, ML Platform",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4876590101",
@@ -20,7 +56,7 @@
   {
     "company": "Aidoc",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-16",
+    "posted": "2026-12-20",
     "source": "greenhouse:aidocmedical",
     "title": "AI Software Tech Lead, ML",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4965141101",
@@ -29,7 +65,7 @@
   {
     "company": "Aidoc",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-16",
+    "posted": "2026-12-20",
     "source": "greenhouse:aidocmedical",
     "title": "AI Solution Engineer",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5013115101",
@@ -38,7 +74,7 @@
   {
     "company": "Aidoc",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-16",
+    "posted": "2026-12-20",
     "source": "greenhouse:aidocmedical",
     "title": "AI Staff Software Engineer, ML Platform",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4876560101",
@@ -47,7 +83,7 @@
   {
     "company": "Aidoc",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-16",
+    "posted": "2026-12-20",
     "source": "greenhouse:aidocmedical",
     "title": "Backend Tech Lead",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4925761101",
@@ -56,7 +92,7 @@
   {
     "company": "Aidoc",
     "location": "US",
-    "posted": "2026-12-16",
+    "posted": "2026-12-20",
     "source": "greenhouse:aidocmedical",
     "title": "Consortium Partnerships Success Manager",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4872320101",
@@ -65,7 +101,7 @@
   {
     "company": "Aidoc",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-16",
+    "posted": "2026-12-20",
     "source": "greenhouse:aidocmedical",
     "title": "Customer Success Manager",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5075052101",
@@ -74,7 +110,7 @@
   {
     "company": "Aidoc",
     "location": "US",
-    "posted": "2026-12-16",
+    "posted": "2026-12-20",
     "source": "greenhouse:aidocmedical",
     "title": "Customer Success Manager - Central",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4872027101",
@@ -83,7 +119,7 @@
   {
     "company": "Aidoc",
     "location": "US",
-    "posted": "2026-12-16",
+    "posted": "2026-12-20",
     "source": "greenhouse:aidocmedical",
     "title": "Customer Success Manager - East",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4870032101",
@@ -92,7 +128,7 @@
   {
     "company": "Aidoc",
     "location": "US",
-    "posted": "2026-12-18",
+    "posted": "2026-12-20",
     "source": "greenhouse:aidocmedical",
     "title": "Customer Success Manager - Strategic",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5073067101",
@@ -101,7 +137,7 @@
   {
     "company": "Aidoc",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-17",
+    "posted": "2026-12-20",
     "source": "greenhouse:aidocmedical",
     "title": "Director of Clinical Operations",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5082774101",
@@ -110,7 +146,7 @@
   {
     "company": "Aidoc",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-16",
+    "posted": "2026-12-20",
     "source": "greenhouse:aidocmedical",
     "title": "Director of IT Security",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4965332101",
@@ -119,7 +155,7 @@
   {
     "company": "Aidoc",
     "location": "US",
-    "posted": "2026-12-16",
+    "posted": "2026-12-20",
     "source": "greenhouse:aidocmedical",
     "title": "Director of Radiology, Product Marketing",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5024228101",
@@ -128,7 +164,7 @@
   {
     "company": "Aidoc",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-16",
+    "posted": "2026-12-20",
     "source": "greenhouse:aidocmedical",
     "title": "Engineering Team Lead",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5009493101",
@@ -137,7 +173,7 @@
   {
     "company": "Aidoc",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-16",
+    "posted": "2026-12-20",
     "source": "greenhouse:aidocmedical",
     "title": "Event and Field Marketing Manager",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5032301101",
@@ -146,7 +182,7 @@
   {
     "company": "Aidoc",
     "location": "US",
-    "posted": "2026-12-16",
+    "posted": "2026-12-20",
     "source": "greenhouse:aidocmedical",
     "title": "Implementation Manager",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4967087101",
@@ -155,7 +191,7 @@
   {
     "company": "Aidoc",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-16",
+    "posted": "2026-12-20",
     "source": "greenhouse:aidocmedical",
     "title": "Information Delivery & Visualization Engineer",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5013714101",
@@ -164,7 +200,7 @@
   {
     "company": "Aidoc",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-17",
+    "posted": "2026-12-20",
     "source": "greenhouse:aidocmedical",
     "title": "IT Support Specialist",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5082867101",
@@ -173,7 +209,7 @@
   {
     "company": "Aidoc",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-16",
+    "posted": "2026-12-20",
     "source": "greenhouse:aidocmedical",
     "title": "Principal Engineer - AI First Development Lead",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4882428101",
@@ -182,7 +218,7 @@
   {
     "company": "Aidoc",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-16",
+    "posted": "2026-12-20",
     "source": "greenhouse:aidocmedical",
     "title": "Revenue Controller (ML Replacement)",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5054836101",
@@ -191,7 +227,7 @@
   {
     "company": "Aidoc",
     "location": "US",
-    "posted": "2026-12-17",
+    "posted": "2026-12-20",
     "source": "greenhouse:aidocmedical",
     "title": "Sales Director - Neurovascular and Cardiovascular",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5082222101",
@@ -200,7 +236,7 @@
   {
     "company": "Aidoc",
     "location": "US",
-    "posted": "2026-12-16",
+    "posted": "2026-12-20",
     "source": "greenhouse:aidocmedical",
     "title": "Sales Engineer",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4972430101",
@@ -209,7 +245,7 @@
   {
     "company": "Aidoc",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-16",
+    "posted": "2026-12-20",
     "source": "greenhouse:aidocmedical",
     "title": "SecOps Engineer",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4920296101",
@@ -218,7 +254,7 @@
   {
     "company": "Aidoc",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-16",
+    "posted": "2026-12-20",
     "source": "greenhouse:aidocmedical",
     "title": "Senior AI Platform Product Manager",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5034843101",
@@ -227,7 +263,7 @@
   {
     "company": "Aidoc",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-16",
+    "posted": "2026-12-20",
     "source": "greenhouse:aidocmedical",
     "title": "Senior Application Security Engineer",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5030918101",
@@ -236,7 +272,7 @@
   {
     "company": "Aidoc",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-16",
+    "posted": "2026-12-20",
     "source": "greenhouse:aidocmedical",
     "title": "Senior Cloud Security Engineer",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5030916101",
@@ -245,7 +281,7 @@
   {
     "company": "Aidoc",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-16",
+    "posted": "2026-12-20",
     "source": "greenhouse:aidocmedical",
     "title": "Senior Data Engineer",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4904239101",
@@ -254,7 +290,7 @@
   {
     "company": "Aidoc",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-16",
+    "posted": "2026-12-20",
     "source": "greenhouse:aidocmedical",
     "title": "Senior DevOps Engineer",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4902462101",
@@ -263,7 +299,7 @@
   {
     "company": "Aidoc",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-17",
+    "posted": "2026-12-20",
     "source": "greenhouse:aidocmedical",
     "title": "Senior Full Stack Engineer",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4889904101",
@@ -272,7 +308,7 @@
   {
     "company": "Aidoc",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-16",
+    "posted": "2026-12-20",
     "source": "greenhouse:aidocmedical",
     "title": "Senior Product Analyst",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4868634101",
@@ -281,7 +317,7 @@
   {
     "company": "Aidoc",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-16",
+    "posted": "2026-12-20",
     "source": "greenhouse:aidocmedical",
     "title": "Senior Security Engineer",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4920094101",
@@ -290,7 +326,7 @@
   {
     "company": "Aidoc",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-16",
+    "posted": "2026-12-20",
     "source": "greenhouse:aidocmedical",
     "title": "Senior Software Engineer",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4864308101",
@@ -299,7 +335,7 @@
   {
     "company": "Aidoc",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-16",
+    "posted": "2026-12-20",
     "source": "greenhouse:aidocmedical",
     "title": "Senior Talent Acquisition Partner (ML Replacement)",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5057794101",
@@ -308,7 +344,7 @@
   {
     "company": "Aidoc",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-16",
+    "posted": "2026-12-20",
     "source": "greenhouse:aidocmedical",
     "title": "Staff Security Engineer",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5041243101",
@@ -317,46 +353,10 @@
   {
     "company": "Aidoc",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-16",
+    "posted": "2026-12-20",
     "source": "greenhouse:aidocmedical",
     "title": "Staff Software Engineer",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4864312101",
-    "why": "not senior"
-  },
-  {
-    "company": "Aidoc",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-16",
-    "source": "greenhouse:aidocmedical",
-    "title": "Strategic Product Analyst",
-    "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4952195101",
-    "why": "not senior"
-  },
-  {
-    "company": "Aidoc",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-16",
-    "source": "greenhouse:aidocmedical",
-    "title": "Technical Support Engineer",
-    "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5028169101",
-    "why": "not senior"
-  },
-  {
-    "company": "Aidoc",
-    "location": "US",
-    "posted": "2026-12-16",
-    "source": "greenhouse:aidocmedical",
-    "title": "Technical Support Engineer",
-    "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4905355101",
-    "why": "not senior"
-  },
-  {
-    "company": "Aidoc",
-    "location": "US",
-    "posted": "2026-12-16",
-    "source": "greenhouse:aidocmedical",
-    "title": "Value Demonstration Product Manager",
-    "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5048726101",
     "why": "not senior"
   }
 ]
