@@ -6,14 +6,14 @@
     "Max (recruitee:404)",
     "NeuReality (comeet-page:no token)",
     "Pango (comeet-page:470)",
-    "Upwind (comeet-page:no token)",
+    "Upwind (comeet-page:429)",
     "Valens (recruitee:404)",
-    "XM Cyber (comeet-page:404)"
+    "XM Cyber (comeet-page:0)"
   ],
   "jsearch": null,
   "linkedin": {
     "requests": 12,
-    "results": 57,
+    "results": 56,
     "statuses": [
       200,
       200,
@@ -29,9 +29,13 @@
       200
     ]
   },
-  "new": 0,
-  "notion": "nothing new",
-  "raw": 3554,
-  "relevant": 44,
-  "run": "2026-12-19T23:52:37+00:00"
+  "new": 2,
+  "notion": {
+    "created": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "raw": 3543,
+  "relevant": 43,
+  "run": "2026-12-20T09:17:13+00:00"
 }
