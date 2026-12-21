@@ -1,7 +1,8 @@
 {
-  "board_errors": 7,
+  "board_errors": 8,
   "boards": 145,
   "failed_boards": [
+    "AllCloud (comeet-page:403)",
     "Explorium (comeet-page:0)",
     "Max (recruitee:404)",
     "NeuReality (comeet-page:no token)",
@@ -13,7 +14,7 @@
   "jsearch": null,
   "linkedin": {
     "requests": 12,
-    "results": 55,
+    "results": 49,
     "statuses": [
       200,
       200,
@@ -29,13 +30,13 @@
       200
     ]
   },
-  "new": 2,
+  "new": 4,
   "notion": {
-    "created": 2,
+    "created": 4,
     "failed": 0,
     "skipped": 0
   },
-  "raw": 3536,
+  "raw": 3498,
   "relevant": 44,
-  "run": "2026-12-21T10:27:48+00:00"
+  "run": "2026-12-21T22:36:20+00:00"
 }

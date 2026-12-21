@@ -1,20 +1,38 @@
 [
   {
-    "company": "Ceragon",
+    "company": "Cyera",
     "found": "2026-12-21",
-    "location": "Rosh Ha'ayin, IL",
+    "location": "Tel Aviv-Yafo, IL",
     "posted": "2026-12-21",
-    "source": "comeet:D3.003",
-    "title": "Director of Global Planning",
-    "url": "https://www.ceragon.com/about-ceragon/careers/"
+    "source": "comeet:17.008",
+    "title": "Senior Director of Product Marketing, Identity Security",
+    "url": "https://www.comeet.com/jobs/cyera/17.008/senior-director-of-product-marketing-identity-security/AA.675"
   },
   {
-    "company": "MKS Inc.",
+    "company": "IAI - Israel Aerospace Industries",
     "found": "2026-12-21",
-    "location": "Jerusalem District, Israel",
+    "location": "Yehud Monosson, Center District, Israel",
     "posted": "2026-12-21",
     "source": "linkedin",
-    "title": "Sales Director",
-    "url": "https://il.linkedin.com/jobs/view/sales-director-at-mks-inc-4502877283"
+    "title": "Head of Business – Electro-Optics",
+    "url": "https://il.linkedin.com/jobs/view/head-of-business-%E2%80%93-electro-optics-at-iai-israel-aerospace-industries-4502875970"
+  },
+  {
+    "company": "Scytale",
+    "found": "2026-12-21",
+    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+    "posted": "2026-12-21",
+    "source": "linkedin",
+    "title": "Head of Partnerships & Alliances",
+    "url": "https://il.linkedin.com/jobs/view/head-of-partnerships-alliances-at-scytale-4504811940"
+  },
+  {
+    "company": "Sapiens",
+    "found": "2026-12-21",
+    "location": "Holon, Tel Aviv District, Israel",
+    "posted": "2026-12-21",
+    "source": "linkedin",
+    "title": "SVP Delivery Centre of Excellence",
+    "url": "https://il.linkedin.com/jobs/view/svp-delivery-centre-of-excellence-at-sapiens-4504829052"
   }
 ]

@@ -64,60 +64,12 @@
     "url": "https://join.jfrog.com/job/?job=8438841&gh_jid=8438841"
   },
   {
-    "company": "BTC searching",
-    "location": "Tel Aviv District, Israel",
-    "posted": "2026-12-14",
-    "source": "linkedin",
-    "title": "Vice President Operations",
-    "url": "https://il.linkedin.com/jobs/view/vice-president-operations-at-btc-searching-4502226056"
-  },
-  {
-    "company": "Expert Executive Recruiters (EER Global)",
-    "location": "Center District, Israel",
-    "posted": "2026-12-14",
-    "source": "linkedin",
-    "title": "Director of International E-commerce - D2C",
-    "url": "https://il.linkedin.com/jobs/view/director-of-international-e-commerce-d2c-at-expert-executive-recruiters-eer-global-4500913407"
-  },
-  {
     "company": "JFrog",
     "location": "Tel Aviv/ Netanya, Israel",
     "posted": "2026-12-14",
     "source": "greenhouse:jfrog",
     "title": "Director of Product Marketing, Governance",
     "url": "https://join.jfrog.com/job/?job=8419108&gh_jid=8419108"
-  },
-  {
-    "company": "JFrog",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-14",
-    "source": "linkedin",
-    "title": "VP of Professional Services",
-    "url": "https://il.linkedin.com/jobs/view/vp-of-professional-services-at-jfrog-4501247034"
-  },
-  {
-    "company": "Seeking Alpha",
-    "location": "Raanana, Center District, Israel",
-    "posted": "2026-12-14",
-    "source": "linkedin",
-    "title": "VP Marketing",
-    "url": "https://il.linkedin.com/jobs/view/vp-marketing-at-seeking-alpha-4502226075"
-  },
-  {
-    "company": "Seeking Alpha",
-    "location": "Center District, Israel",
-    "posted": "2026-12-14",
-    "source": "linkedin",
-    "title": "VP Marketing",
-    "url": "https://il.linkedin.com/jobs/view/vp-marketing-at-seeking-alpha-4501954961"
-  },
-  {
-    "company": "ShipIn Systems",
-    "location": "Center District, Israel",
-    "posted": "2026-12-14",
-    "source": "linkedin",
-    "title": "Head of Sales (EMEA)",
-    "url": "https://il.linkedin.com/jobs/view/head-of-sales-emea-at-shipin-systems-4501231909"
   },
   {
     "company": "DataSeeds.AI",
@@ -182,14 +134,6 @@
     "source": "linkedin",
     "title": "General Manager",
     "url": "https://il.linkedin.com/jobs/view/general-manager-at-soho-house-co-4494176764"
-  },
-  {
-    "company": "Voodoo",
-    "location": "Raanana, Center District, Israel",
-    "posted": "2026-12-16",
-    "source": "linkedin",
-    "title": "Head of Growth",
-    "url": "https://il.linkedin.com/jobs/view/head-of-growth-at-voodoo-4404088655"
   },
   {
     "company": "Earnix",
@@ -272,22 +216,6 @@
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4941568101"
   },
   {
-    "company": "Ceragon",
-    "location": "Rosh Ha'ayin, IL",
-    "posted": "2026-12-20",
-    "source": "comeet:D3.003",
-    "title": "Director of AI Transformation",
-    "url": "https://www.ceragon.com/about-ceragon/careers/director-of-ai-transformation-10-679"
-  },
-  {
-    "company": "Dot Compliance",
-    "location": "Rehovot, IL",
-    "posted": "2026-12-20",
-    "source": "comeet:89.00D",
-    "title": "Director of Strategic Marketing Initiatives",
-    "url": "https://www.dotcompliance.com/job-page/co/il/20.67C/director-of-strategic-marketing-initiatives/all/"
-  },
-  {
     "company": "Immunai",
     "location": "Ramat Gan, IL",
     "posted": "2026-12-20",
@@ -329,12 +257,28 @@
   },
   {
     "company": "Ceragon",
-    "found": "2026-12-21",
+    "location": "Rosh Ha'ayin, IL",
+    "posted": "2026-12-21",
+    "source": "comeet:D3.003",
+    "title": "Director of AI Transformation",
+    "url": "https://www.ceragon.com/about-ceragon/careers/director-of-ai-transformation-10-679"
+  },
+  {
+    "company": "Ceragon",
     "location": "Rosh Ha'ayin, IL",
     "posted": "2026-12-21",
     "source": "comeet:D3.003",
     "title": "Director of Global Planning",
-    "url": "https://www.ceragon.com/about-ceragon/careers/"
+    "url": "https://www.ceragon.com/about-ceragon/careers/director-of-global-planning-ca-674"
+  },
+  {
+    "company": "Cyera",
+    "found": "2026-12-21",
+    "location": "Tel Aviv-Yafo, IL",
+    "posted": "2026-12-21",
+    "source": "comeet:17.008",
+    "title": "Senior Director of Product Marketing, Identity Security",
+    "url": "https://www.comeet.com/jobs/cyera/17.008/senior-director-of-product-marketing-identity-security/AA.675"
   },
   {
     "company": "DealHub",
@@ -342,7 +286,24 @@
     "posted": "2026-12-21",
     "source": "comeet:86.005",
     "title": "Director of Customer Success Operations",
-    "url": "https://dealhub.io/careers/c6.464/director-of-customer-success-operations/"
+    "url": "https://dealhub.io/careers/C6.464/director-of-customer-success-operations/"
+  },
+  {
+    "company": "Dot Compliance",
+    "location": "Rehovot, IL",
+    "posted": "2026-12-21",
+    "source": "comeet:89.00D",
+    "title": "Director of Strategic Marketing Initiatives",
+    "url": "https://www.dotcompliance.com/job-page/co/il/20.67C/director-of-strategic-marketing-initiatives/all/"
+  },
+  {
+    "company": "IAI - Israel Aerospace Industries",
+    "found": "2026-12-21",
+    "location": "Yehud Monosson, Center District, Israel",
+    "posted": "2026-12-21",
+    "source": "linkedin",
+    "title": "Head of Business – Electro-Optics",
+    "url": "https://il.linkedin.com/jobs/view/head-of-business-%E2%80%93-electro-optics-at-iai-israel-aerospace-industries-4502875970"
   },
   {
     "company": "Lumenis",
@@ -350,11 +311,10 @@
     "posted": "2026-12-21",
     "source": "comeet:A1.00C",
     "title": "Director of operations",
-    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-supply-chain/all/"
+    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-of-operations/all/"
   },
   {
     "company": "MKS Inc.",
-    "found": "2026-12-21",
     "location": "Jerusalem District, Israel",
     "posted": "2026-12-21",
     "source": "linkedin",
@@ -370,11 +330,37 @@
     "url": "https://personetics.com/us/careers/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
   },
   {
+    "company": "Rafael Advanced Defense Systems",
+    "location": "North District, Israel",
+    "posted": "2026-12-21",
+    "source": "linkedin",
+    "title": "Head Of AI Transformation",
+    "url": "https://il.linkedin.com/jobs/view/head-of-ai-transformation-at-rafael-advanced-defense-systems-4504588349"
+  },
+  {
     "company": "Robyn Capital",
     "location": "Tel Aviv District, Israel",
     "posted": "2026-12-21",
     "source": "linkedin",
     "title": "Head of Data & AI Operations",
     "url": "https://il.linkedin.com/jobs/view/head-of-data-ai-operations-at-robyn-capital-4504518373"
+  },
+  {
+    "company": "Sapiens",
+    "found": "2026-12-21",
+    "location": "Holon, Tel Aviv District, Israel",
+    "posted": "2026-12-21",
+    "source": "linkedin",
+    "title": "SVP Delivery Centre of Excellence",
+    "url": "https://il.linkedin.com/jobs/view/svp-delivery-centre-of-excellence-at-sapiens-4504829052"
+  },
+  {
+    "company": "Scytale",
+    "found": "2026-12-21",
+    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+    "posted": "2026-12-21",
+    "source": "linkedin",
+    "title": "Head of Partnerships & Alliances",
+    "url": "https://il.linkedin.com/jobs/view/head-of-partnerships-alliances-at-scytale-4504811940"
   }
 ]
