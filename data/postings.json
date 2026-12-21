@@ -80,14 +80,6 @@
     "url": "https://il.linkedin.com/jobs/view/director-of-international-e-commerce-d2c-at-expert-executive-recruiters-eer-global-4500913407"
   },
   {
-    "company": "HR Search Recruitment (IL) - Accounting | Finance | Hospitality",
-    "location": "South District, Israel",
-    "posted": "2026-12-14",
-    "source": "linkedin",
-    "title": "General Manager JB-9813",
-    "url": "https://il.linkedin.com/jobs/view/general-manager-jb-9813-at-hr-search-recruitment-il-accounting-finance-hospitality-4501940104"
-  },
-  {
     "company": "JFrog",
     "location": "Tel Aviv/ Netanya, Israel",
     "posted": "2026-12-14",
@@ -288,14 +280,6 @@
     "url": "https://www.ceragon.com/about-ceragon/careers/director-of-ai-transformation-10-679"
   },
   {
-    "company": "DealHub",
-    "location": "Holon, IL",
-    "posted": "2026-12-20",
-    "source": "comeet:86.005",
-    "title": "Director of Customer Success Operations",
-    "url": "https://dealhub.io/careers/c6.464/director-of-customer-success-operations/?-updates"
-  },
-  {
     "company": "Dot Compliance",
     "location": "Rehovot, IL",
     "posted": "2026-12-20",
@@ -320,32 +304,7 @@
     "url": "https://il.linkedin.com/jobs/view/country-manager-at-kela-technologies-4504516475"
   },
   {
-    "company": "Kroll Consulting",
-    "location": "Herzliya, Tel Aviv District, Israel",
-    "posted": "2026-12-20",
-    "source": "linkedin",
-    "title": "Vice President of Sales- Defense Technology",
-    "url": "https://il.linkedin.com/jobs/view/vice-president-of-sales-defense-technology-at-kroll-consulting-4504506112"
-  },
-  {
-    "company": "Lumenis",
-    "location": "Petah Tikva, IL",
-    "posted": "2026-12-20",
-    "source": "comeet:A1.00C",
-    "title": "Director of operations",
-    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6c.477/director-supply-chain/all/"
-  },
-  {
-    "company": "Personetics",
-    "location": "Giv'atayim, IL",
-    "posted": "2026-12-20",
-    "source": "comeet:83.00A",
-    "title": "Director Content & Corporate Marketing",
-    "url": "https://personetics.com/us/careers-4/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
-  },
-  {
     "company": "Recruitx",
-    "found": "2026-12-21",
     "location": "Center District, Israel",
     "posted": "2026-12-20",
     "source": "linkedin",
@@ -367,5 +326,55 @@
     "source": "linkedin",
     "title": "Founding Head of Growth",
     "url": "https://il.linkedin.com/jobs/view/founding-head-of-growth-at-pomela-4503710207"
+  },
+  {
+    "company": "Ceragon",
+    "found": "2026-12-21",
+    "location": "Rosh Ha'ayin, IL",
+    "posted": "2026-12-21",
+    "source": "comeet:D3.003",
+    "title": "Director of Global Planning",
+    "url": "https://www.ceragon.com/about-ceragon/careers/"
+  },
+  {
+    "company": "DealHub",
+    "location": "Holon, IL",
+    "posted": "2026-12-21",
+    "source": "comeet:86.005",
+    "title": "Director of Customer Success Operations",
+    "url": "https://dealhub.io/careers/c6.464/director-of-customer-success-operations/"
+  },
+  {
+    "company": "Lumenis",
+    "location": "Petah Tikva, IL",
+    "posted": "2026-12-21",
+    "source": "comeet:A1.00C",
+    "title": "Director of operations",
+    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-supply-chain/all/"
+  },
+  {
+    "company": "MKS Inc.",
+    "found": "2026-12-21",
+    "location": "Jerusalem District, Israel",
+    "posted": "2026-12-21",
+    "source": "linkedin",
+    "title": "Sales Director",
+    "url": "https://il.linkedin.com/jobs/view/sales-director-at-mks-inc-4502877283"
+  },
+  {
+    "company": "Personetics",
+    "location": "Giv'atayim, IL",
+    "posted": "2026-12-21",
+    "source": "comeet:83.00A",
+    "title": "Director Content & Corporate Marketing",
+    "url": "https://personetics.com/us/careers/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
+  },
+  {
+    "company": "Robyn Capital",
+    "location": "Tel Aviv District, Israel",
+    "posted": "2026-12-21",
+    "source": "linkedin",
+    "title": "Head of Data & AI Operations",
+    "url": "https://il.linkedin.com/jobs/view/head-of-data-ai-operations-at-robyn-capital-4504518373"
   }
 ]

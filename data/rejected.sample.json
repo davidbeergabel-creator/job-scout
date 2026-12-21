@@ -91,6 +91,15 @@
   },
   {
     "company": "Aidoc",
+    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+    "posted": "2026-12-21",
+    "source": "greenhouse:aidocmedical",
+    "title": "Clinical Experts Team Lead",
+    "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5085389101",
+    "why": "not senior"
+  },
+  {
+    "company": "Aidoc",
     "location": "US",
     "posted": "2026-12-20",
     "source": "greenhouse:aidocmedical",
@@ -348,15 +357,6 @@
     "source": "greenhouse:aidocmedical",
     "title": "Staff Security Engineer",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5041243101",
-    "why": "not senior"
-  },
-  {
-    "company": "Aidoc",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-20",
-    "source": "greenhouse:aidocmedical",
-    "title": "Staff Software Engineer",
-    "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4864312101",
     "why": "not senior"
   }
 ]

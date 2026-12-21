@@ -1,11 +1,20 @@
 [
   {
-    "company": "Recruitx",
+    "company": "Ceragon",
     "found": "2026-12-21",
-    "location": "Center District, Israel",
-    "posted": "2026-12-20",
+    "location": "Rosh Ha'ayin, IL",
+    "posted": "2026-12-21",
+    "source": "comeet:D3.003",
+    "title": "Director of Global Planning",
+    "url": "https://www.ceragon.com/about-ceragon/careers/"
+  },
+  {
+    "company": "MKS Inc.",
+    "found": "2026-12-21",
+    "location": "Jerusalem District, Israel",
+    "posted": "2026-12-21",
     "source": "linkedin",
-    "title": "Director of Marketing JB-5796",
-    "url": "https://il.linkedin.com/jobs/view/director-of-marketing-jb-5796-at-recruitx-4504523973"
+    "title": "Sales Director",
+    "url": "https://il.linkedin.com/jobs/view/sales-director-at-mks-inc-4502877283"
   }
 ]
