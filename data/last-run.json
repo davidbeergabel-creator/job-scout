@@ -1,12 +1,9 @@
 {
-  "board_errors": 10,
+  "board_errors": 7,
   "boards": 145,
   "failed_boards": [
     "Explorium (comeet-page:0)",
-    "Insightec (comeet-page:403)",
-    "Linx Security (comeet-page:403)",
     "Max (recruitee:404)",
-    "Moovit (comeet-page:403)",
     "NeuReality (comeet-page:no token)",
     "Pango (comeet-page:470)",
     "Upwind (comeet-page:429)",
@@ -32,9 +29,13 @@
       200
     ]
   },
-  "new": 0,
-  "notion": "nothing new",
-  "raw": 3492,
-  "relevant": 44,
-  "run": "2026-12-20T19:21:17+00:00"
+  "new": 1,
+  "notion": {
+    "created": 1,
+    "failed": 0,
+    "skipped": 0
+  },
+  "raw": 3539,
+  "relevant": 43,
+  "run": "2026-12-21T00:23:50+00:00"
 }

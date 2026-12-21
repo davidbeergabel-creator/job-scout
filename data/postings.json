@@ -1,13 +1,5 @@
 [
   {
-    "company": "Coralogix",
-    "location": "Ramat Gan Israel",
-    "posted": "",
-    "source": "comeet-wp:0C.D60",
-    "title": "Vp Business Applications",
-    "url": "https://www.coralogix.com/careers/co/ramat-gan-israel/0C.D60/vp-business-applications/all/"
-  },
-  {
     "company": "ScaleOps",
     "location": "Tel Aviv",
     "posted": "2026-11-17",
@@ -70,14 +62,6 @@
     "source": "greenhouse:jfrog",
     "title": "Director of Product Management - Business Applications",
     "url": "https://join.jfrog.com/job/?job=8438841&gh_jid=8438841"
-  },
-  {
-    "company": "Talentium",
-    "location": "Center District, Israel",
-    "posted": "2026-12-13",
-    "source": "linkedin",
-    "title": "General Manager - Relocation",
-    "url": "https://il.linkedin.com/jobs/view/general-manager-relocation-at-talentium-4500929515"
   },
   {
     "company": "BTC searching",
@@ -256,14 +240,6 @@
     "url": "https://il.linkedin.com/jobs/view/head-of-sales-at-okoora-4427436409"
   },
   {
-    "company": "DealHub",
-    "location": "Holon, IL",
-    "posted": "2026-12-18",
-    "source": "comeet:86.005",
-    "title": "Director of Customer Success Operations",
-    "url": "https://dealhub.io/careers/c6.464/director-of-customer-success-operations/"
-  },
-  {
     "company": "EWOR",
     "location": "Yokneam Ilit, North District, Israel",
     "posted": "2026-12-18",
@@ -312,6 +288,14 @@
     "url": "https://www.ceragon.com/about-ceragon/careers/director-of-ai-transformation-10-679"
   },
   {
+    "company": "DealHub",
+    "location": "Holon, IL",
+    "posted": "2026-12-20",
+    "source": "comeet:86.005",
+    "title": "Director of Customer Success Operations",
+    "url": "https://dealhub.io/careers/c6.464/director-of-customer-success-operations/?-updates"
+  },
+  {
     "company": "Dot Compliance",
     "location": "Rehovot, IL",
     "posted": "2026-12-20",
@@ -349,7 +333,7 @@
     "posted": "2026-12-20",
     "source": "comeet:A1.00C",
     "title": "Director of operations",
-    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-of-operations/all/"
+    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6c.477/director-supply-chain/all/"
   },
   {
     "company": "Personetics",
@@ -358,6 +342,15 @@
     "source": "comeet:83.00A",
     "title": "Director Content & Corporate Marketing",
     "url": "https://personetics.com/us/careers-4/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
+  },
+  {
+    "company": "Recruitx",
+    "found": "2026-12-21",
+    "location": "Center District, Israel",
+    "posted": "2026-12-20",
+    "source": "linkedin",
+    "title": "Director of Marketing JB-5796",
+    "url": "https://il.linkedin.com/jobs/view/director-of-marketing-jb-5796-at-recruitx-4504523973"
   },
   {
     "company": "entrypoint",
