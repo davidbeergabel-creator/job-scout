@@ -80,14 +80,6 @@
     "url": "https://il.linkedin.com/jobs/view/head-of-production-operations-at-dataseeds-ai-4500789363"
   },
   {
-    "company": "Google",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-15",
-    "source": "linkedin",
-    "title": "Head of Performance Solutions, Large Customer Sales (Hebrew, English)",
-    "url": "https://il.linkedin.com/jobs/view/head-of-performance-solutions-large-customer-sales-hebrew-english-at-google-4501475222"
-  },
-  {
     "company": "Cognition",
     "location": "Israel",
     "posted": "2026-12-16",
@@ -240,20 +232,20 @@
     "url": "https://il.linkedin.com/jobs/view/director-of-marketing-jb-5796-at-recruitx-4504523973"
   },
   {
+    "company": "Vishay Intertechnology, Inc.",
+    "location": "Dimona, South District, Israel",
+    "posted": "2026-12-20",
+    "source": "linkedin",
+    "title": "Director Operations and Site Management",
+    "url": "https://il.linkedin.com/jobs/view/director-operations-and-site-management-at-vishay-intertechnology-inc-4503613063"
+  },
+  {
     "company": "entrypoint",
     "location": "Petah Tikva, Center District, Israel",
     "posted": "2026-12-20",
     "source": "linkedin",
     "title": "VP of Sales-5728",
     "url": "https://il.linkedin.com/jobs/view/vp-of-sales-5728-at-entrypoint-4503605536"
-  },
-  {
-    "company": "pomela",
-    "location": "Israel",
-    "posted": "2026-12-20",
-    "source": "linkedin",
-    "title": "Founding Head of Growth",
-    "url": "https://il.linkedin.com/jobs/view/founding-head-of-growth-at-pomela-4503710207"
   },
   {
     "company": "Ceragon",
@@ -270,14 +262,6 @@
     "source": "comeet:D3.003",
     "title": "Director of Global Planning",
     "url": "https://www.ceragon.com/about-ceragon/careers/director-of-global-planning-ca-674"
-  },
-  {
-    "company": "Cyera",
-    "location": "Tel Aviv-Yafo, IL",
-    "posted": "2026-12-21",
-    "source": "comeet:17.008",
-    "title": "Senior Director of Product Marketing, Identity Security",
-    "url": "https://www.comeet.com/jobs/cyera/17.008/senior-director-of-product-marketing-identity-security/AA.675"
   },
   {
     "company": "IAI - Israel Aerospace Industries",
@@ -304,14 +288,6 @@
     "url": "https://il.linkedin.com/jobs/view/head-of-ai-transformation-at-rafael-advanced-defense-systems-4504588349"
   },
   {
-    "company": "Sapiens",
-    "location": "Holon, Tel Aviv District, Israel",
-    "posted": "2026-12-21",
-    "source": "linkedin",
-    "title": "SVP Delivery Centre of Excellence",
-    "url": "https://il.linkedin.com/jobs/view/svp-delivery-centre-of-excellence-at-sapiens-4504829052"
-  },
-  {
     "company": "Scytale",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
     "posted": "2026-12-21",
@@ -320,12 +296,29 @@
     "url": "https://il.linkedin.com/jobs/view/head-of-partnerships-alliances-at-scytale-4504811940"
   },
   {
+    "company": "CloudZone",
+    "found": "2026-12-22",
+    "location": "Tel Aviv District, Israel",
+    "posted": "2026-12-22",
+    "source": "linkedin",
+    "title": "VP Marketing",
+    "url": "https://il.linkedin.com/jobs/view/vp-marketing-at-cloudzone-4505459060"
+  },
+  {
+    "company": "Cyera",
+    "location": "Tel Aviv-Yafo, IL",
+    "posted": "2026-12-22",
+    "source": "comeet:17.008",
+    "title": "Senior Director of Product Marketing, Identity Security",
+    "url": "https://www.comeet.com/jobs/cyera/17.008/senior-director-of-product-marketing-identity-security/AA.675"
+  },
+  {
     "company": "DealHub",
     "location": "Holon, IL",
     "posted": "2026-12-22",
     "source": "comeet:86.005",
     "title": "Director of Customer Success Operations",
-    "url": "https://dealhub.io/careers/C6.464/customer-success-operations-manager/"
+    "url": "https://dealhub.io/careers/c6.464/director-of-customer-success-operations/?-updates"
   },
   {
     "company": "Dot Compliance",
@@ -341,7 +334,7 @@
     "posted": "2026-12-22",
     "source": "comeet:A1.00C",
     "title": "Director of operations",
-    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-supply-chain/all/"
+    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6c.477/director-supply-chain/all/"
   },
   {
     "company": "Personetics",
@@ -349,6 +342,15 @@
     "posted": "2026-12-22",
     "source": "comeet:83.00A",
     "title": "Director Content & Corporate Marketing",
-    "url": "https://personetics.com/us/careers-4/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
+    "url": "https://personetics.com/us/careers/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
+  },
+  {
+    "company": "Step Up Career Ltd.",
+    "found": "2026-12-22",
+    "location": "Caesarea, Haifa District, Israel",
+    "posted": "2026-12-22",
+    "source": "linkedin",
+    "title": "Vice President, Operations for Medical devices Company",
+    "url": "https://il.linkedin.com/jobs/view/vice-president-operations-for-medical-devices-company-at-step-up-career-ltd-4503168752"
   }
 ]
