@@ -4,14 +4,6 @@
     "location": "Tel Aviv",
     "posted": "2026-11-17",
     "source": "greenhouse:scaleops",
-    "title": "VP AI",
-    "url": "https://job-boards.eu.greenhouse.io/scaleops/jobs/4941455101"
-  },
-  {
-    "company": "ScaleOps",
-    "location": "Tel Aviv",
-    "posted": "2026-11-17",
-    "source": "greenhouse:scaleops",
     "title": "VP Operations",
     "url": "https://job-boards.eu.greenhouse.io/scaleops/jobs/4971272101"
   },
@@ -110,14 +102,6 @@
     "source": "linkedin",
     "title": "Agentic AI Co-Founder / CCO (100 % remote) (m/f/d)",
     "url": "https://il.linkedin.com/jobs/view/agentic-ai-co-founder-cco-100-%25-remote-m-f-d-at-ewor-4503976660"
-  },
-  {
-    "company": "BeOne Medicines",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-19",
-    "source": "linkedin",
-    "title": "Business Unit Director - Solid Tumors Israel",
-    "url": "https://il.linkedin.com/jobs/view/business-unit-director-solid-tumors-israel-at-beone-medicines-4487361085"
   },
   {
     "company": "EWOR",
@@ -253,7 +237,7 @@
     "posted": "2026-12-22",
     "source": "linkedin",
     "title": "Director, Sales, EEMEA (RSD)",
-    "url": "https://il.linkedin.com/jobs/view/director-sales-eemea-rsd-at-thermo-fisher-scientific-4503542894"
+    "url": "https://il.linkedin.com/jobs/view/director-sales-eemea-rsd-at-thermo-fisher-scientific-4503548576"
   },
   {
     "company": "Canonical",
@@ -262,22 +246,6 @@
     "source": "linkedin",
     "title": "Partner Sales Director - IHV Alliances",
     "url": "https://il.linkedin.com/jobs/view/partner-sales-director-ihv-alliances-at-canonical-4489177839"
-  },
-  {
-    "company": "Ceragon",
-    "location": "Rosh Ha'ayin, IL",
-    "posted": "2026-12-23",
-    "source": "comeet:D3.003",
-    "title": "Director of Global Planning",
-    "url": "https://www.ceragon.com/about-ceragon/careers/director-of-global-planning-ca-674"
-  },
-  {
-    "company": "Cyera",
-    "location": "Tel Aviv-Yafo, IL",
-    "posted": "2026-12-23",
-    "source": "comeet:17.008",
-    "title": "Senior Director of Product Marketing, Identity Security",
-    "url": "https://www.comeet.com/jobs/cyera/17.008/senior-director-of-product-marketing-identity-security/AA.675"
   },
   {
     "company": "DealHub",
@@ -296,36 +264,12 @@
     "url": "https://il.linkedin.com/jobs/view/vice-president-client-services-at-jobsseek-4505921343"
   },
   {
-    "company": "Lumenis",
-    "location": "Petah Tikva, IL",
-    "posted": "2026-12-23",
-    "source": "comeet:A1.00C",
-    "title": "Director of operations",
-    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-supply-chain/all/"
-  },
-  {
-    "company": "Personetics",
-    "location": "Giv'atayim, IL",
-    "posted": "2026-12-23",
-    "source": "comeet:83.00A",
-    "title": "Director Content & Corporate Marketing",
-    "url": "https://personetics.com/us/careers/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
-  },
-  {
     "company": "ScaleOps",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
     "posted": "2026-12-23",
     "source": "linkedin",
     "title": "VP Operations",
     "url": "https://il.linkedin.com/jobs/view/vp-operations-at-scaleops-4488677438"
-  },
-  {
-    "company": "ScaleOps",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-23",
-    "source": "linkedin",
-    "title": "VP AI",
-    "url": "https://il.linkedin.com/jobs/view/vp-ai-at-scaleops-4488870361"
   },
   {
     "company": "Vetric",
@@ -336,11 +280,51 @@
     "url": "https://il.linkedin.com/jobs/view/director-of-sales-at-vetric-4504686095"
   },
   {
+    "company": "Ceragon",
+    "location": "Rosh Ha'ayin, IL",
+    "posted": "2026-12-24",
+    "source": "comeet:D3.003",
+    "title": "Director of Global Planning",
+    "url": "https://www.ceragon.com/about-ceragon/careers/director-of-global-planning-ca-674"
+  },
+  {
+    "company": "Cyera",
+    "location": "Tel Aviv-Yafo, IL",
+    "posted": "2026-12-24",
+    "source": "comeet:17.008",
+    "title": "Senior Director of Product Marketing, Identity Security",
+    "url": "https://www.comeet.com/jobs/cyera/17.008/senior-director-of-product-marketing-identity-security/AA.675"
+  },
+  {
     "company": "DealHub",
     "location": "Holon, IL",
     "posted": "2026-12-24",
     "source": "comeet:86.005",
     "title": "Director of Customer Success Operations",
     "url": "https://dealhub.io/careers/C6.464/customer-success-operations-manager/"
+  },
+  {
+    "company": "Lumenis",
+    "location": "Petah Tikva, IL",
+    "posted": "2026-12-24",
+    "source": "comeet:A1.00C",
+    "title": "Director of operations",
+    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-of-operations/all/"
+  },
+  {
+    "company": "Personetics",
+    "location": "Giv'atayim, IL",
+    "posted": "2026-12-24",
+    "source": "comeet:83.00A",
+    "title": "Director Content & Corporate Marketing",
+    "url": "https://personetics.com/us/careers-4/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
+  },
+  {
+    "company": "Scytale",
+    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+    "posted": "2026-12-24",
+    "source": "linkedin",
+    "title": "Head of Partnerships & Alliances",
+    "url": "https://il.linkedin.com/jobs/view/head-of-partnerships-alliances-at-scytale-4506155592"
   }
 ]
