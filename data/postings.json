@@ -56,52 +56,12 @@
     "url": "https://join.jfrog.com/job/?job=8419108&gh_jid=8419108"
   },
   {
-    "company": "Earnix",
-    "location": "Ramat Gan, Tel Aviv District, Israel",
-    "posted": "2026-12-17",
-    "source": "linkedin",
-    "title": "Head of Data & AI",
-    "url": "https://il.linkedin.com/jobs/view/head-of-data-ai-at-earnix-4503738477"
-  },
-  {
-    "company": "GeoEdge",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-17",
-    "source": "linkedin",
-    "title": "VP Marketing",
-    "url": "https://il.linkedin.com/jobs/view/vp-marketing-at-geoedge-4489382979"
-  },
-  {
-    "company": "HR Home",
-    "location": "Center District, Israel",
-    "posted": "2026-12-17",
-    "source": "linkedin",
-    "title": "VP Global Business Development & Sales",
-    "url": "https://il.linkedin.com/jobs/view/vp-global-business-development-sales-at-hr-home-4491838763"
-  },
-  {
     "company": "JFrog",
     "location": "tel aviv",
     "posted": "2026-12-17",
     "source": "greenhouse:jfrog",
     "title": "VP of Professional Services",
     "url": "https://join.jfrog.com/job/?job=8474612&gh_jid=8474612"
-  },
-  {
-    "company": "Okoora",
-    "location": "Ramat Gan, Tel Aviv District, Israel",
-    "posted": "2026-12-17",
-    "source": "linkedin",
-    "title": "Head of Sales",
-    "url": "https://il.linkedin.com/jobs/view/head-of-sales-at-okoora-4427436409"
-  },
-  {
-    "company": "EWOR",
-    "location": "Yokneam Ilit, North District, Israel",
-    "posted": "2026-12-18",
-    "source": "linkedin",
-    "title": "Agentic AI Co-Founder / CCO (100 % remote) (m/f/d)",
-    "url": "https://il.linkedin.com/jobs/view/agentic-ai-co-founder-cco-100-%25-remote-m-f-d-at-ewor-4503976660"
   },
   {
     "company": "EWOR",
@@ -144,20 +104,20 @@
     "url": "https://il.linkedin.com/jobs/view/head-of-marketing-at-jurni-4503628342"
   },
   {
-    "company": "Kela Technologies",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-20",
-    "source": "linkedin",
-    "title": "Country Manager",
-    "url": "https://il.linkedin.com/jobs/view/country-manager-at-kela-technologies-4504516475"
-  },
-  {
     "company": "Recruitx",
     "location": "Center District, Israel",
     "posted": "2026-12-20",
     "source": "linkedin",
     "title": "Director of Marketing JB-5796",
     "url": "https://il.linkedin.com/jobs/view/director-of-marketing-jb-5796-at-recruitx-4504523973"
+  },
+  {
+    "company": "Strauss Water Ltd. שטראוס מים",
+    "location": "Or Yehuda, Tel Aviv District, Israel",
+    "posted": "2026-12-20",
+    "source": "linkedin",
+    "title": "Director of Customer Experience & Service",
+    "url": "https://il.linkedin.com/jobs/view/director-of-customer-experience-service-at-strauss-water-ltd-%D7%A9%D7%98%D7%A8%D7%90%D7%95%D7%A1-%D7%9E%D7%99%D7%9D-4502823506"
   },
   {
     "company": "Vishay Intertechnology, Inc.",
@@ -312,12 +272,28 @@
     "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-of-operations/all/"
   },
   {
+    "company": "Moveo Source",
+    "location": "Lod, Center District, Israel",
+    "posted": "2026-12-24",
+    "source": "linkedin",
+    "title": "Head of Commercial Planning & Analytics",
+    "url": "https://il.linkedin.com/jobs/view/head-of-commercial-planning-analytics-at-moveo-source-4505205299"
+  },
+  {
     "company": "Personetics",
     "location": "Giv'atayim, IL",
     "posted": "2026-12-24",
     "source": "comeet:83.00A",
     "title": "Director Content & Corporate Marketing",
-    "url": "https://personetics.com/us/careers-4/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
+    "url": "https://personetics.com/us/careers/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
+  },
+  {
+    "company": "ScaleOps",
+    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+    "posted": "2026-12-24",
+    "source": "linkedin",
+    "title": "Head of Channels",
+    "url": "https://il.linkedin.com/jobs/view/head-of-channels-at-scaleops-4488680348"
   },
   {
     "company": "Scytale",
