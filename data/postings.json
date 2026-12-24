@@ -64,14 +64,6 @@
     "url": "https://join.jfrog.com/job/?job=8419108&gh_jid=8419108"
   },
   {
-    "company": "Cognition",
-    "location": "Israel",
-    "posted": "2026-12-16",
-    "source": "linkedin",
-    "title": "Regional Sales Director, Enterprise (Israel)",
-    "url": "https://il.linkedin.com/jobs/view/regional-sales-director-enterprise-israel-at-cognition-4501198738"
-  },
-  {
     "company": "Earnix",
     "location": "Ramat Gan, Tel Aviv District, Israel",
     "posted": "2026-12-17",
@@ -161,7 +153,6 @@
   },
   {
     "company": "Jurni",
-    "found": "2026-12-23",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
     "posted": "2026-12-20",
     "source": "linkedin",
@@ -293,14 +284,6 @@
     "location": "Holon, IL",
     "posted": "2026-12-23",
     "source": "comeet:86.005",
-    "title": "Director of Customer Success Operations",
-    "url": "https://dealhub.io/careers/c6.464/director-of-customer-success-operations/"
-  },
-  {
-    "company": "DealHub",
-    "location": "Holon, IL",
-    "posted": "2026-12-23",
-    "source": "comeet:86.005",
     "title": "Director of Customer Support",
     "url": "https://dealhub.io/careers/91.67A/director-of-customer-support/"
   },
@@ -318,7 +301,7 @@
     "posted": "2026-12-23",
     "source": "comeet:A1.00C",
     "title": "Director of operations",
-    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-of-operations/all/"
+    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-supply-chain/all/"
   },
   {
     "company": "Personetics",
@@ -326,7 +309,7 @@
     "posted": "2026-12-23",
     "source": "comeet:83.00A",
     "title": "Director Content & Corporate Marketing",
-    "url": "https://personetics.com/us/careers-4/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
+    "url": "https://personetics.com/us/careers/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
   },
   {
     "company": "ScaleOps",
@@ -346,11 +329,18 @@
   },
   {
     "company": "Vetric",
-    "found": "2026-12-23",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
     "posted": "2026-12-23",
     "source": "linkedin",
     "title": "Director of Sales",
     "url": "https://il.linkedin.com/jobs/view/director-of-sales-at-vetric-4504686095"
+  },
+  {
+    "company": "DealHub",
+    "location": "Holon, IL",
+    "posted": "2026-12-24",
+    "source": "comeet:86.005",
+    "title": "Director of Customer Success Operations",
+    "url": "https://dealhub.io/careers/C6.464/customer-success-operations-manager/"
   }
 ]

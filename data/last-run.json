@@ -1,11 +1,17 @@
 {
-  "board_errors": 8,
+  "board_errors": 14,
   "boards": 145,
   "failed_boards": [
     "AllCloud (comeet-page:403)",
+    "Cognyte (comeet-page:no token)",
+    "Dataloop (comeet-page:no token)",
     "Explorium (comeet-page:no token)",
+    "Infinidat (comeet-page:no token)",
+    "Insightec (comeet-page:403)",
     "Max (recruitee:404)",
+    "MazeBolt (comeet-page:no token)",
     "NeuReality (comeet-page:no token)",
+    "Nym Health (comeet-page:no token)",
     "Pango (comeet-page:470)",
     "Upwind (comeet-page:429)",
     "Valens (recruitee:404)",
@@ -30,13 +36,9 @@
       200
     ]
   },
-  "new": 2,
-  "notion": {
-    "created": 2,
-    "failed": 0,
-    "skipped": 0
-  },
-  "raw": 3468,
-  "relevant": 42,
-  "run": "2026-12-23T20:39:07+00:00"
+  "new": 0,
+  "notion": "nothing new",
+  "raw": 3366,
+  "relevant": 41,
+  "run": "2026-12-24T01:25:28+00:00"
 }
