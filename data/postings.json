@@ -64,14 +64,6 @@
     "url": "https://join.jfrog.com/job/?job=8474612&gh_jid=8474612"
   },
   {
-    "company": "EWOR",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-19",
-    "source": "linkedin",
-    "title": "DeepTech Co-Founder / Head of Sales (100 % remote) (m/f/d)",
-    "url": "https://il.linkedin.com/jobs/view/deeptech-co-founder-head-of-sales-100-%25-remote-m-f-d-at-ewor-4504305089"
-  },
-  {
     "company": "Aidoc",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
     "posted": "2026-12-20",
@@ -264,14 +256,6 @@
     "url": "https://dealhub.io/careers/C6.464/customer-success-operations-manager/"
   },
   {
-    "company": "Lumenis",
-    "location": "Petah Tikva, IL",
-    "posted": "2026-12-24",
-    "source": "comeet:A1.00C",
-    "title": "Director of operations",
-    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-of-operations/all/"
-  },
-  {
     "company": "Moveo Source",
     "location": "Lod, Center District, Israel",
     "posted": "2026-12-24",
@@ -302,5 +286,13 @@
     "source": "linkedin",
     "title": "Head of Partnerships & Alliances",
     "url": "https://il.linkedin.com/jobs/view/head-of-partnerships-alliances-at-scytale-4506155592"
+  },
+  {
+    "company": "Lumenis",
+    "location": "Petah Tikva, IL",
+    "posted": "2026-12-25",
+    "source": "comeet:A1.00C",
+    "title": "Director of operations",
+    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-supply-chain/all/"
   }
 ]
