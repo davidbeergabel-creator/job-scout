@@ -248,14 +248,6 @@
     "url": "https://www.comeet.com/jobs/cyera/17.008/senior-director-of-product-marketing-identity-security/AA.675"
   },
   {
-    "company": "DealHub",
-    "location": "Holon, IL",
-    "posted": "2026-12-24",
-    "source": "comeet:86.005",
-    "title": "Director of Customer Success Operations",
-    "url": "https://dealhub.io/careers/C6.464/customer-success-operations-manager/"
-  },
-  {
     "company": "Moveo Source",
     "location": "Lod, Center District, Israel",
     "posted": "2026-12-24",
@@ -281,7 +273,6 @@
   },
   {
     "company": "Aworkado",
-    "found": "2026-12-25",
     "location": "Israel",
     "posted": "2026-12-25",
     "source": "linkedin",
@@ -311,5 +302,13 @@
     "source": "comeet:83.00A",
     "title": "Director Content & Corporate Marketing",
     "url": "https://personetics.com/us/careers/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
+  },
+  {
+    "company": "DealHub",
+    "location": "Holon, IL",
+    "posted": "2026-12-26",
+    "source": "comeet:86.005",
+    "title": "Director of Customer Success Operations",
+    "url": "https://dealhub.io/careers/C6.464/director-of-customer-success-operations/"
   }
 ]
