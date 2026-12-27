@@ -104,14 +104,6 @@
     "url": "https://il.linkedin.com/jobs/view/director-of-marketing-jb-5796-at-recruitx-4504523973"
   },
   {
-    "company": "Strauss Water Ltd. שטראוס מים",
-    "location": "Or Yehuda, Tel Aviv District, Israel",
-    "posted": "2026-12-20",
-    "source": "linkedin",
-    "title": "Director of Customer Experience & Service",
-    "url": "https://il.linkedin.com/jobs/view/director-of-customer-experience-service-at-strauss-water-ltd-%D7%A9%D7%98%D7%A8%D7%90%D7%95%D7%A1-%D7%9E%D7%99%D7%9D-4502823506"
-  },
-  {
     "company": "Vishay Intertechnology, Inc.",
     "location": "Dimona, South District, Israel",
     "posted": "2026-12-20",
@@ -272,14 +264,6 @@
     "url": "https://il.linkedin.com/jobs/view/head-of-global-delivery-at-five-sigma-ai-claims-management-4505251112"
   },
   {
-    "company": "Personetics",
-    "location": "Giv'atayim, IL",
-    "posted": "2026-12-25",
-    "source": "comeet:83.00A",
-    "title": "Director Content & Corporate Marketing",
-    "url": "https://personetics.com/us/careers/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
-  },
-  {
     "company": "DealHub",
     "location": "Holon, IL",
     "posted": "2026-12-26",
@@ -288,12 +272,12 @@
     "url": "https://dealhub.io/careers/C6.464/customer-success-operations-manager/"
   },
   {
-    "company": "Lumenis",
-    "location": "Petah Tikva, IL",
+    "company": "Personetics",
+    "location": "Giv'atayim, IL",
     "posted": "2026-12-26",
-    "source": "comeet:A1.00C",
-    "title": "Director of operations",
-    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-of-operations/all/"
+    "source": "comeet:83.00A",
+    "title": "Director Content & Corporate Marketing",
+    "url": "https://personetics.com/us/careers-4/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
   },
   {
     "company": "adidas",
@@ -302,5 +286,13 @@
     "source": "linkedin",
     "title": "SR. Director WHS & Franchise, Israel",
     "url": "https://il.linkedin.com/jobs/view/sr-director-whs-franchise-israel-at-adidas-4488532887"
+  },
+  {
+    "company": "Lumenis",
+    "location": "Petah Tikva, IL",
+    "posted": "2026-12-27",
+    "source": "comeet:A1.00C",
+    "title": "Director of operations",
+    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-of-operations/all/"
   }
 ]
