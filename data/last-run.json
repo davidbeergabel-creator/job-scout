@@ -14,7 +14,7 @@
   "jsearch": null,
   "linkedin": {
     "requests": 12,
-    "results": 49,
+    "results": 48,
     "statuses": [
       200,
       200,
@@ -34,5 +34,5 @@
   "notion": "nothing new",
   "raw": 3472,
   "relevant": 36,
-  "run": "2026-12-27T00:41:09+00:00"
+  "run": "2026-12-27T10:10:43+00:00"
 }

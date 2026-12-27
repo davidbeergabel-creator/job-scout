@@ -104,22 +104,6 @@
     "url": "https://il.linkedin.com/jobs/view/director-of-marketing-jb-5796-at-recruitx-4504523973"
   },
   {
-    "company": "Vishay Intertechnology, Inc.",
-    "location": "Dimona, South District, Israel",
-    "posted": "2026-12-20",
-    "source": "linkedin",
-    "title": "Director Operations and Site Management",
-    "url": "https://il.linkedin.com/jobs/view/director-operations-and-site-management-at-vishay-intertechnology-inc-4503613063"
-  },
-  {
-    "company": "Ceragon",
-    "location": "Rosh Ha'ayin, IL",
-    "posted": "2026-12-21",
-    "source": "comeet:D3.003",
-    "title": "Director of AI Transformation",
-    "url": "https://www.ceragon.com/about-ceragon/careers/director-of-ai-transformation-10-679"
-  },
-  {
     "company": "IAI - Israel Aerospace Industries",
     "location": "Yehud Monosson, Center District, Israel",
     "posted": "2026-12-21",
@@ -264,22 +248,6 @@
     "url": "https://il.linkedin.com/jobs/view/head-of-global-delivery-at-five-sigma-ai-claims-management-4505251112"
   },
   {
-    "company": "DealHub",
-    "location": "Holon, IL",
-    "posted": "2026-12-26",
-    "source": "comeet:86.005",
-    "title": "Director of Customer Success Operations",
-    "url": "https://dealhub.io/careers/C6.464/customer-success-operations-manager/"
-  },
-  {
-    "company": "Personetics",
-    "location": "Giv'atayim, IL",
-    "posted": "2026-12-26",
-    "source": "comeet:83.00A",
-    "title": "Director Content & Corporate Marketing",
-    "url": "https://personetics.com/us/careers-4/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
-  },
-  {
     "company": "adidas",
     "location": "Holon, Tel Aviv District, Israel",
     "posted": "2026-12-26",
@@ -288,11 +256,43 @@
     "url": "https://il.linkedin.com/jobs/view/sr-director-whs-franchise-israel-at-adidas-4488532887"
   },
   {
+    "company": "Ceragon",
+    "location": "Rosh Ha'ayin, IL",
+    "posted": "2026-12-27",
+    "source": "comeet:D3.003",
+    "title": "Director of AI Transformation",
+    "url": "https://www.ceragon.com/about-ceragon/careers/director-of-ai-transformation-10-679"
+  },
+  {
+    "company": "DealHub",
+    "location": "Holon, IL",
+    "posted": "2026-12-27",
+    "source": "comeet:86.005",
+    "title": "Director of Customer Success Operations",
+    "url": "https://dealhub.io/careers/C6.464/customer-success-operations-manager/"
+  },
+  {
+    "company": "Dun & Bradstreet (Israel) Ltd.",
+    "location": "Bnei Brak, Tel Aviv District, Israel",
+    "posted": "2026-12-27",
+    "source": "linkedin",
+    "title": "Director of Strategic Division & Enterprise Sales",
+    "url": "https://il.linkedin.com/jobs/view/director-of-strategic-division-enterprise-sales-at-dun-bradstreet-israel-ltd-4505505862"
+  },
+  {
     "company": "Lumenis",
     "location": "Petah Tikva, IL",
     "posted": "2026-12-27",
     "source": "comeet:A1.00C",
     "title": "Director of operations",
-    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-of-operations/all/"
+    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-supply-chain/all/"
+  },
+  {
+    "company": "Personetics",
+    "location": "Giv'atayim, IL",
+    "posted": "2026-12-27",
+    "source": "comeet:83.00A",
+    "title": "Director Content & Corporate Marketing",
+    "url": "https://personetics.com/us/careers/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJmZGlkFlFOQsNeQKBlfwaXQjWZd0VF9I8aOCJzcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAadSMbs3T7wkVEz7MdCwYUGTEeKTkfD6KnHf7xajY31Y_DdrK_i5zOJoN51Xxg_aem_Ez6f7nRPINH1mrpcHx87Fg"
   }
 ]
