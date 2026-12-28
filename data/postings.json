@@ -88,22 +88,6 @@
     "url": "https://il.linkedin.com/jobs/view/head-of-business-%E2%80%93-electro-optics-at-iai-israel-aerospace-industries-4502875970"
   },
   {
-    "company": "MKS Inc.",
-    "location": "Jerusalem District, Israel",
-    "posted": "2026-12-21",
-    "source": "linkedin",
-    "title": "Sales Director",
-    "url": "https://il.linkedin.com/jobs/view/sales-director-at-mks-inc-4502877283"
-  },
-  {
-    "company": "Rafael Advanced Defense Systems",
-    "location": "North District, Israel",
-    "posted": "2026-12-21",
-    "source": "linkedin",
-    "title": "Head Of AI Transformation",
-    "url": "https://il.linkedin.com/jobs/view/head-of-ai-transformation-at-rafael-advanced-defense-systems-4504588349"
-  },
-  {
     "company": "CloudZone",
     "location": "Tel Aviv District, Israel",
     "posted": "2026-12-22",
@@ -168,14 +152,6 @@
     "url": "https://il.linkedin.com/jobs/view/director-of-sales-at-vetric-4504686095"
   },
   {
-    "company": "Ceragon",
-    "location": "Rosh Ha'ayin, IL",
-    "posted": "2026-12-24",
-    "source": "comeet:D3.003",
-    "title": "Director of Global Planning",
-    "url": "https://www.ceragon.com/about-ceragon/careers/director-of-global-planning-ca-674"
-  },
-  {
     "company": "Cyera",
     "location": "Tel Aviv-Yafo, IL",
     "posted": "2026-12-24",
@@ -190,6 +166,15 @@
     "source": "linkedin",
     "title": "Head of Commercial Planning & Analytics",
     "url": "https://il.linkedin.com/jobs/view/head-of-commercial-planning-analytics-at-moveo-source-4505205299"
+  },
+  {
+    "company": "Rapaport",
+    "found": "2026-12-28",
+    "location": "Ramat Gan, Tel Aviv District, Israel",
+    "posted": "2026-12-24",
+    "source": "linkedin",
+    "title": "Director of Marketing & Growth – Rapaport Price List",
+    "url": "https://il.linkedin.com/jobs/view/director-of-marketing-growth-%E2%80%93-rapaport-price-list-at-rapaport-4504209598"
   },
   {
     "company": "ScaleOps",
@@ -232,29 +217,12 @@
     "url": "https://il.linkedin.com/jobs/view/global-vp-operations-at-acs-motion-control-4505525378"
   },
   {
-    "company": "Aworkado",
-    "found": "2026-12-28",
-    "location": "Israel",
-    "posted": "2026-12-27",
-    "source": "linkedin",
-    "title": "Head Of Customer Service",
-    "url": "https://il.linkedin.com/jobs/view/head-of-customer-service-at-aworkado-4506643937"
-  },
-  {
     "company": "Ceragon",
     "location": "Rosh Ha'ayin, IL",
     "posted": "2026-12-27",
     "source": "comeet:D3.003",
     "title": "Director of AI Transformation",
     "url": "https://www.ceragon.com/about-ceragon/careers/director-of-ai-transformation-10-679"
-  },
-  {
-    "company": "DealHub",
-    "location": "Holon, IL",
-    "posted": "2026-12-27",
-    "source": "comeet:86.005",
-    "title": "Director of Customer Success Operations",
-    "url": "https://dealhub.io/careers/C6.464/director-of-customer-success-operations/"
   },
   {
     "company": "Dot Compliance",
@@ -281,19 +249,52 @@
     "url": "https://www.comeet.com/jobs/immunai/37.009/director-of-ai-product-management/97.67A"
   },
   {
+    "company": "Ceragon",
+    "location": "Rosh Ha'ayin, IL",
+    "posted": "2026-12-28",
+    "source": "comeet:D3.003",
+    "title": "Director of Global Planning",
+    "url": "https://www.ceragon.com/about-ceragon/careers/director-of-global-planning-ca-674?t=1798455439181"
+  },
+  {
+    "company": "DealHub",
+    "location": "Holon, IL",
+    "posted": "2026-12-28",
+    "source": "comeet:86.005",
+    "title": "Director of Customer Success Operations",
+    "url": "https://dealhub.io/careers/c6.464/director-of-customer-success-operations/"
+  },
+  {
     "company": "Lumenis",
     "location": "Petah Tikva, IL",
-    "posted": "2026-12-27",
+    "posted": "2026-12-28",
     "source": "comeet:A1.00C",
     "title": "Director of operations",
-    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6c.477/director-supply-chain/all/"
+    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-of-operations/all/"
+  },
+  {
+    "company": "Nova Ltd.",
+    "location": "Rehovot, Center District, Israel",
+    "posted": "2026-12-28",
+    "source": "linkedin",
+    "title": "AI Director",
+    "url": "https://il.linkedin.com/jobs/view/ai-director-at-nova-ltd-4496276986"
   },
   {
     "company": "Personetics",
     "location": "Giv'atayim, IL",
-    "posted": "2026-12-27",
+    "posted": "2026-12-28",
     "source": "comeet:83.00A",
     "title": "Director Content & Corporate Marketing",
-    "url": "https://personetics.com/us/careers-4/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
+    "url": "https://personetics.com/us/careers/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/?t=1798082767134"
+  },
+  {
+    "company": "Quantum Machines",
+    "found": "2026-12-28",
+    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+    "posted": "2026-12-28",
+    "source": "linkedin",
+    "title": "Director of QPU Packaging Business",
+    "url": "https://il.linkedin.com/jobs/view/director-of-qpu-packaging-business-at-quantum-machines-4505573114"
   }
 ]
