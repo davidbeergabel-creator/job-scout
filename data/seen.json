@@ -29,12 +29,6 @@
     "title": "Director of GenAI Operations",
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4941568101"
   },
-  "aidoc|director of operations workplace experience": {
-    "company": "Aidoc",
-    "first_seen": "2026-10-28",
-    "title": "Director of Operations, Workplace Experience",
-    "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5011870101"
-  },
   "airwallex|sales director israel": {
     "company": "Airwallex",
     "first_seen": "2026-12-08",
@@ -52,6 +46,12 @@
     "first_seen": "2026-12-01",
     "title": "Business Unit Director (R&I BUD or Oncology BUD)",
     "url": "https://il.linkedin.com/jobs/view/business-unit-director-r-i-bud-or-oncology-bud-at-astrazeneca-4495994182"
+  },
+  "aworkado|head of customer service": {
+    "company": "Aworkado",
+    "first_seen": "2026-12-28",
+    "title": "Head Of Customer Service",
+    "url": "https://il.linkedin.com/jobs/view/head-of-customer-service-at-aworkado-4506643937"
   },
   "aworkado|head of global delivery": {
     "company": "Aworkado",
@@ -161,12 +161,6 @@
     "title": "Partner Sales Director - IHV Alliances",
     "url": "https://il.linkedin.com/jobs/view/partner-sales-director-ihv-alliances-at-canonical-4489177839"
   },
-  "cato networks|vp of product management management platform network and security operations": {
-    "company": "Cato Networks",
-    "first_seen": "2026-10-28",
-    "title": "VP of Product Management, Management Platform & Network and Security Operations",
-    "url": "https://www.catonetworks.com/careers/careers-post/4977295101?gh_jid=4977295101"
-  },
   "ceragon networks|director of ai transformation": {
     "company": "Ceragon Networks",
     "first_seen": "2026-12-07",
@@ -202,12 +196,6 @@
     "first_seen": "2026-12-03",
     "title": "Head of Sales HeyBrain - Middle East",
     "url": "https://il.linkedin.com/jobs/view/head-of-sales-heybrain-middle-east-at-chaingpt-4495185030"
-  },
-  "cloudinary|director of global corporate program management": {
-    "company": "Cloudinary",
-    "first_seen": "2026-10-28",
-    "title": "Director of Global Corporate Program Management",
-    "url": "https://jobs.lever.co/cloudinary/58464bf0-84a9-4b6a-91e1-9b0844475583"
   },
   "cloudzone|vp marketing": {
     "company": "CloudZone",
@@ -557,12 +545,6 @@
     "title": "Head of Business Development & Partnerships",
     "url": "https://il.linkedin.com/jobs/view/head-of-business-development-partnerships-at-givingtech-4491622167"
   },
-  "gong|head of ai security": {
-    "company": "Gong",
-    "first_seen": "2026-10-28",
-    "title": "Head of AI Security",
-    "url": "https://job-boards.greenhouse.io/gongio/jobs/4672107006"
-  },
   "google|head of performance solutions large customer sales hebrew english": {
     "company": "Google",
     "first_seen": "2026-12-15",
@@ -863,12 +845,6 @@
     "title": "Head of Digital, Data, AI & Channels",
     "url": "https://il.linkedin.com/jobs/view/head-of-digital-data-ai-channels-at-logica-it-4489769977"
   },
-  "logz io|head of business operations": {
-    "company": "Logz.io",
-    "first_seen": "2026-10-28",
-    "title": "Head Of Business Operations",
-    "url": "https://jobs.lever.co/logz/2e02efbc-b0c5-49f3-8a76-9fa56ffe7242"
-  },
   "lsports|chief marketing officer": {
     "company": "LSports",
     "first_seen": "2026-11-05",
@@ -1061,18 +1037,6 @@
     "title": "Director, AI Governance & Responsible AI",
     "url": "https://www.payoneer.com/careers/position/8364230/?gh_jid=8364230"
   },
-  "payoneer|director corporate strategy": {
-    "company": "Payoneer",
-    "first_seen": "2026-10-28",
-    "title": "Director, Corporate Strategy",
-    "url": "https://www.payoneer.com/careers/position/8236582/?gh_jid=8236582"
-  },
-  "payoneer|director of product growth": {
-    "company": "Payoneer",
-    "first_seen": "2026-10-28",
-    "title": "Director of Product, Growth",
-    "url": "https://www.payoneer.com/careers/position/8284597/?gh_jid=8284597"
-  },
   "personetics|director content corporate marketing": {
     "company": "Personetics",
     "first_seen": "2026-11-21",
@@ -1217,12 +1181,6 @@
     "title": "Head of Channels",
     "url": "https://il.linkedin.com/jobs/view/head-of-channels-at-scaleops-4488680348"
   },
-  "scaleops|vp ai": {
-    "company": "ScaleOps",
-    "first_seen": "2026-10-28",
-    "title": "VP AI",
-    "url": "https://job-boards.eu.greenhouse.io/scaleops/jobs/4941455101"
-  },
   "scaleops|vp operations": {
     "company": "ScaleOps",
     "first_seen": "2026-10-28",
@@ -1271,23 +1229,11 @@
     "title": "VP of Customer Success",
     "url": "https://www.comeet.com/jobs/silverfort/54.007/vp-of-customer-success/DB.D66-21.10A"
   },
-  "similarweb|director of product management sales intelligence": {
-    "company": "Similarweb",
-    "first_seen": "2026-10-28",
-    "title": "Director of Product Management -Sales Intelligence",
-    "url": "https://job-boards.greenhouse.io/similarweb/jobs/8258464"
-  },
   "snatch up jobs|vp marketing": {
     "company": "Snatch UP Jobs",
     "first_seen": "2026-11-01",
     "title": "VP Marketing",
     "url": "https://il.linkedin.com/jobs/view/vp-marketing-at-snatch-up-jobs-4485408618"
-  },
-  "snyk|account director central": {
-    "company": "Snyk",
-    "first_seen": "2026-10-28",
-    "title": "Account Director Central",
-    "url": "https://jobs.ashbyhq.com/snyk/4249fff7-70c9-443b-863e-68fdc5fe0ee5"
   },
   "soho house co|general manager": {
     "company": "Soho House & Co",
@@ -1354,12 +1300,6 @@
     "first_seen": "2026-11-18",
     "title": "Country Manager, Israel",
     "url": "https://il.linkedin.com/jobs/view/country-manager-israel-at-stripe-4491481937"
-  },
-  "taboola|revenue operations director": {
-    "company": "Taboola",
-    "first_seen": "2026-10-28",
-    "title": "Revenue Operations Director",
-    "url": "https://www.taboola.com/careers/job/8305421?gh_jid=8305421"
   },
   "talent integration|head of marketing": {
     "company": "Talent Integration",
