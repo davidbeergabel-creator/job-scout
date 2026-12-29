@@ -152,14 +152,6 @@
     "url": "https://il.linkedin.com/jobs/view/head-of-commercial-planning-analytics-at-moveo-source-4505205299"
   },
   {
-    "company": "Rapaport",
-    "location": "Ramat Gan, Tel Aviv District, Israel",
-    "posted": "2026-12-24",
-    "source": "linkedin",
-    "title": "Director of Marketing & Growth – Rapaport Price List",
-    "url": "https://il.linkedin.com/jobs/view/director-of-marketing-growth-%E2%80%93-rapaport-price-list-at-rapaport-4504209598"
-  },
-  {
     "company": "ScaleOps",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
     "posted": "2026-12-24",
@@ -232,14 +224,6 @@
     "url": "https://www.comeet.com/jobs/immunai/37.009/director-of-ai-product-management/97.67A"
   },
   {
-    "company": "Ceragon",
-    "location": "Rosh Ha'ayin, IL",
-    "posted": "2026-12-28",
-    "source": "comeet:D3.003",
-    "title": "Director of Global Planning",
-    "url": "https://www.ceragon.com/about-ceragon/careers/director-of-global-planning-ca-674?t=1798475483364"
-  },
-  {
     "company": "DealHub",
     "location": "Holon, IL",
     "posted": "2026-12-28",
@@ -256,14 +240,6 @@
     "url": "https://dealhub.io/careers/91.67A/director-of-customer-support/"
   },
   {
-    "company": "Lumenis",
-    "location": "Petah Tikva, IL",
-    "posted": "2026-12-28",
-    "source": "comeet:A1.00C",
-    "title": "Director of operations",
-    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6c.477/director-supply-chain/all/"
-  },
-  {
     "company": "Nova Ltd.",
     "location": "Rehovot, Center District, Israel",
     "posted": "2026-12-28",
@@ -273,20 +249,11 @@
   },
   {
     "company": "Pagaya",
-    "found": "2026-12-29",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
     "posted": "2026-12-28",
     "source": "linkedin",
     "title": "Director of Business Applications & AI",
     "url": "https://il.linkedin.com/jobs/view/director-of-business-applications-ai-at-pagaya-4506822481"
-  },
-  {
-    "company": "Personetics",
-    "location": "Giv'atayim, IL",
-    "posted": "2026-12-28",
-    "source": "comeet:83.00A",
-    "title": "Director Content & Corporate Marketing",
-    "url": "https://personetics.com/us/careers-4/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
   },
   {
     "company": "Quantum Machines",
@@ -295,5 +262,62 @@
     "source": "linkedin",
     "title": "Director of QPU Packaging Business",
     "url": "https://il.linkedin.com/jobs/view/director-of-qpu-packaging-business-at-quantum-machines-4505573114"
+  },
+  {
+    "company": "Arcora",
+    "found": "2026-12-29",
+    "location": "Tel Aviv District, Israel",
+    "posted": "2026-12-29",
+    "source": "linkedin",
+    "title": "Chief Commercial Officer",
+    "url": "https://il.linkedin.com/jobs/view/chief-commercial-officer-at-arcora-4505072353"
+  },
+  {
+    "company": "Ceragon",
+    "location": "Rosh Ha'ayin, IL",
+    "posted": "2026-12-29",
+    "source": "comeet:D3.003",
+    "title": "Director of Global Planning",
+    "url": "https://www.ceragon.com/about-ceragon/careers/director-of-global-planning-ca-674"
+  },
+  {
+    "company": "GeoEdge",
+    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+    "posted": "2026-12-29",
+    "source": "linkedin",
+    "title": "VP Marketing",
+    "url": "https://il.linkedin.com/jobs/view/vp-marketing-at-geoedge-4489382979"
+  },
+  {
+    "company": "Lumenis",
+    "location": "Petah Tikva, IL",
+    "posted": "2026-12-29",
+    "source": "comeet:A1.00C",
+    "title": "Director of operations",
+    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6c.477/director-supply-chain/all/"
+  },
+  {
+    "company": "Personetics",
+    "location": "Giv'atayim, IL",
+    "posted": "2026-12-29",
+    "source": "comeet:83.00A",
+    "title": "Director Content & Corporate Marketing",
+    "url": "https://personetics.com/us/careers-4/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
+  },
+  {
+    "company": "Rafael Advanced Defense Systems",
+    "location": "North District, Israel",
+    "posted": "2026-12-29",
+    "source": "linkedin",
+    "title": "Director of Business Development",
+    "url": "https://il.linkedin.com/jobs/view/director-of-business-development-at-rafael-advanced-defense-systems-4500261756"
+  },
+  {
+    "company": "Septier Communication",
+    "location": "Petah Tikva, Center District, Israel",
+    "posted": "2026-12-29",
+    "source": "linkedin",
+    "title": "Vice President of Sales",
+    "url": "https://il.linkedin.com/jobs/view/vice-president-of-sales-at-septier-communication-4505078218"
   }
 ]
