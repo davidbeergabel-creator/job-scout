@@ -1,11 +1,38 @@
 [
   {
-    "company": "Arcora",
+    "company": "Ceragon",
     "found": "2026-12-29",
-    "location": "Tel Aviv District, Israel",
+    "location": "Rosh Ha'ayin, IL",
+    "posted": "2026-12-29",
+    "source": "comeet:D3.003",
+    "title": "Director of Product & Solutions Marketing",
+    "url": "https://www.ceragon.com/about-ceragon/careers/director-of-product-solutions-marketing-48-775"
+  },
+  {
+    "company": "BTC searching",
+    "found": "2026-12-29",
+    "location": "Center District, Israel",
     "posted": "2026-12-29",
     "source": "linkedin",
-    "title": "Chief Commercial Officer",
-    "url": "https://il.linkedin.com/jobs/view/chief-commercial-officer-at-arcora-4505072353"
+    "title": "VP Sales – International Markets (ROW)",
+    "url": "https://il.linkedin.com/jobs/view/vp-sales-%E2%80%93-international-markets-row-at-btc-searching-4507043115"
+  },
+  {
+    "company": "Agilite",
+    "found": "2026-12-29",
+    "location": "Center District, Israel",
+    "posted": "2026-12-29",
+    "source": "linkedin",
+    "title": "Chief Sales Officer",
+    "url": "https://il.linkedin.com/jobs/view/chief-sales-officer-at-agilite-4505084464"
+  },
+  {
+    "company": "Notch",
+    "found": "2026-12-29",
+    "location": "Ramat Gan, Tel Aviv District, Israel",
+    "posted": "2026-12-29",
+    "source": "linkedin",
+    "title": "VP Deployment Strategy",
+    "url": "https://il.linkedin.com/jobs/view/vp-deployment-strategy-at-notch-4506233550"
   }
 ]
