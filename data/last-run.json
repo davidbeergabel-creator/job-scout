@@ -13,8 +13,9 @@
   ],
   "jsearch": null,
   "linkedin": {
+    "error": "429: <html><head>\n    <meta http-equiv=\"refresh\" content=\"1;url=https://www.linkedin.com\" />\n    <script type=\"text/javascrip",
     "requests": 12,
-    "results": 50,
+    "results": 49,
     "statuses": [
       200,
       200,
@@ -26,17 +27,13 @@
       200,
       200,
       200,
-      200,
+      429,
       200
     ]
   },
-  "new": 4,
-  "notion": {
-    "created": 4,
-    "failed": 0,
-    "skipped": 0
-  },
-  "raw": 3499,
-  "relevant": 41,
-  "run": "2026-12-29T21:49:31+00:00"
+  "new": 0,
+  "notion": "nothing new",
+  "raw": 3501,
+  "relevant": 39,
+  "run": "2026-12-30T10:39:18+00:00"
 }

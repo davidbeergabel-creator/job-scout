@@ -80,28 +80,12 @@
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4941568101"
   },
   {
-    "company": "Thermo Fisher Scientific",
-    "location": "Israel",
-    "posted": "2026-12-22",
-    "source": "linkedin",
-    "title": "Director, Sales, EEMEA (RSD)",
-    "url": "https://il.linkedin.com/jobs/view/director-sales-eemea-rsd-at-thermo-fisher-scientific-4503548576"
-  },
-  {
     "company": "Canonical",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
     "posted": "2026-12-23",
     "source": "linkedin",
     "title": "Partner Sales Director - IHV Alliances",
     "url": "https://il.linkedin.com/jobs/view/partner-sales-director-ihv-alliances-at-canonical-4489177839"
-  },
-  {
-    "company": "JobsSeek",
-    "location": "Tel Aviv District, Israel",
-    "posted": "2026-12-23",
-    "source": "linkedin",
-    "title": "Vice President Client Services",
-    "url": "https://il.linkedin.com/jobs/view/vice-president-client-services-at-jobsseek-4505921343"
   },
   {
     "company": "ScaleOps",
@@ -225,7 +209,6 @@
   },
   {
     "company": "Agilite",
-    "found": "2026-12-29",
     "location": "Center District, Israel",
     "posted": "2026-12-29",
     "source": "linkedin",
@@ -242,45 +225,11 @@
   },
   {
     "company": "BTC searching",
-    "found": "2026-12-29",
     "location": "Center District, Israel",
     "posted": "2026-12-29",
     "source": "linkedin",
     "title": "VP Sales – International Markets (ROW)",
     "url": "https://il.linkedin.com/jobs/view/vp-sales-%E2%80%93-international-markets-row-at-btc-searching-4507043115"
-  },
-  {
-    "company": "Ceragon",
-    "location": "Rosh Ha'ayin, IL",
-    "posted": "2026-12-29",
-    "source": "comeet:D3.003",
-    "title": "Director of AI Transformation",
-    "url": "https://www.ceragon.com/about-ceragon/careers/director-of-ai-transformation-10-679?t=1798427537475"
-  },
-  {
-    "company": "Ceragon",
-    "location": "Rosh Ha'ayin, IL",
-    "posted": "2026-12-29",
-    "source": "comeet:D3.003",
-    "title": "Director of Global Planning",
-    "url": "https://www.ceragon.com/about-ceragon/careers/director-of-global-planning-ca-674"
-  },
-  {
-    "company": "Ceragon",
-    "found": "2026-12-29",
-    "location": "Rosh Ha'ayin, IL",
-    "posted": "2026-12-29",
-    "source": "comeet:D3.003",
-    "title": "Director of Product & Solutions Marketing",
-    "url": "https://www.ceragon.com/about-ceragon/careers/director-of-product-solutions-marketing-48-775"
-  },
-  {
-    "company": "DealHub",
-    "location": "Holon, IL",
-    "posted": "2026-12-29",
-    "source": "comeet:86.005",
-    "title": "Director of Customer Success Operations",
-    "url": "https://dealhub.io/careers/c6.464/director-of-customer-success-operations/"
   },
   {
     "company": "GeoEdge",
@@ -291,37 +240,12 @@
     "url": "https://il.linkedin.com/jobs/view/vp-marketing-at-geoedge-4489382979"
   },
   {
-    "company": "Kroll Consulting",
-    "location": "Herzliya, Tel Aviv District, Israel",
-    "posted": "2026-12-29",
-    "source": "linkedin",
-    "title": "Vice President of Sales- Defense Technology",
-    "url": "https://il.linkedin.com/jobs/view/vice-president-of-sales-defense-technology-at-kroll-consulting-4507035626"
-  },
-  {
-    "company": "Lumenis",
-    "location": "Petah Tikva, IL",
-    "posted": "2026-12-29",
-    "source": "comeet:A1.00C",
-    "title": "Director of operations",
-    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-supply-chain/all/"
-  },
-  {
     "company": "Notch",
-    "found": "2026-12-29",
     "location": "Ramat Gan, Tel Aviv District, Israel",
     "posted": "2026-12-29",
     "source": "linkedin",
     "title": "VP Deployment Strategy",
     "url": "https://il.linkedin.com/jobs/view/vp-deployment-strategy-at-notch-4506233550"
-  },
-  {
-    "company": "Personetics",
-    "location": "Giv'atayim, IL",
-    "posted": "2026-12-29",
-    "source": "comeet:83.00A",
-    "title": "Director Content & Corporate Marketing",
-    "url": "https://personetics.com/us/careers-4/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
   },
   {
     "company": "Rafael Advanced Defense Systems",
@@ -338,5 +262,61 @@
     "source": "linkedin",
     "title": "Vice President of Sales",
     "url": "https://il.linkedin.com/jobs/view/vice-president-of-sales-at-septier-communication-4505078218"
+  },
+  {
+    "company": "Ceragon",
+    "location": "Rosh Ha'ayin, IL",
+    "posted": "2026-12-30",
+    "source": "comeet:D3.003",
+    "title": "Director of AI Transformation",
+    "url": "https://www.ceragon.com/about-ceragon/careers/director-of-ai-transformation-10-679"
+  },
+  {
+    "company": "Ceragon",
+    "location": "Rosh Ha'ayin, IL",
+    "posted": "2026-12-30",
+    "source": "comeet:D3.003",
+    "title": "Director of Global Planning",
+    "url": "https://www.ceragon.com/about-ceragon/careers/director-of-global-planning-ca-674"
+  },
+  {
+    "company": "Ceragon",
+    "location": "Rosh Ha'ayin, IL",
+    "posted": "2026-12-30",
+    "source": "comeet:D3.003",
+    "title": "Director of Product & Solutions Marketing",
+    "url": "https://www.ceragon.com/about-ceragon/careers/director-of-product-solutions-marketing-48-775"
+  },
+  {
+    "company": "DealHub",
+    "location": "Holon, IL",
+    "posted": "2026-12-30",
+    "source": "comeet:86.005",
+    "title": "Director of Customer Success Operations",
+    "url": "https://dealhub.io/careers/c6.464/director-of-customer-success-operations/"
+  },
+  {
+    "company": "Genpact",
+    "location": "Netanya, Center District, Israel",
+    "posted": "2026-12-30",
+    "source": "linkedin",
+    "title": "Director of Artificial Intelligence",
+    "url": "https://il.linkedin.com/jobs/view/director-of-artificial-intelligence-at-genpact-4505344918"
+  },
+  {
+    "company": "Lumenis",
+    "location": "Petah Tikva, IL",
+    "posted": "2026-12-30",
+    "source": "comeet:A1.00C",
+    "title": "Director of operations",
+    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-supply-chain/all/"
+  },
+  {
+    "company": "Personetics",
+    "location": "Giv'atayim, IL",
+    "posted": "2026-12-30",
+    "source": "comeet:83.00A",
+    "title": "Director Content & Corporate Marketing",
+    "url": "https://personetics.com/us/careers/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
   }
 ]
