@@ -32,38 +32,6 @@
     "url": "https://www.fireblocks.com/careers/position?gh_jid=4730676006"
   },
   {
-    "company": "JFrog",
-    "location": "Tel Aviv, Israel",
-    "posted": "2026-12-13",
-    "source": "greenhouse:jfrog",
-    "title": "Director of Product Management, AI Security",
-    "url": "https://join.jfrog.com/job/?job=8427429&gh_jid=8427429"
-  },
-  {
-    "company": "JFrog",
-    "location": "Tel Aviv/ Netanya, Israel",
-    "posted": "2026-12-13",
-    "source": "greenhouse:jfrog",
-    "title": "Director of Product Management - Business Applications",
-    "url": "https://join.jfrog.com/job/?job=8438841&gh_jid=8438841"
-  },
-  {
-    "company": "JFrog",
-    "location": "Tel Aviv/ Netanya, Israel",
-    "posted": "2026-12-14",
-    "source": "greenhouse:jfrog",
-    "title": "Director of Product Marketing, Governance",
-    "url": "https://join.jfrog.com/job/?job=8419108&gh_jid=8419108"
-  },
-  {
-    "company": "JFrog",
-    "location": "tel aviv",
-    "posted": "2026-12-17",
-    "source": "greenhouse:jfrog",
-    "title": "VP of Professional Services",
-    "url": "https://join.jfrog.com/job/?job=8474612&gh_jid=8474612"
-  },
-  {
     "company": "Aidoc",
     "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
     "posted": "2026-12-20",
@@ -80,30 +48,6 @@
     "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4941568101"
   },
   {
-    "company": "Canonical",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-23",
-    "source": "linkedin",
-    "title": "Partner Sales Director - IHV Alliances",
-    "url": "https://il.linkedin.com/jobs/view/partner-sales-director-ihv-alliances-at-canonical-4489177839"
-  },
-  {
-    "company": "ScaleOps",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-23",
-    "source": "linkedin",
-    "title": "VP Operations",
-    "url": "https://il.linkedin.com/jobs/view/vp-operations-at-scaleops-4488677438"
-  },
-  {
-    "company": "Vetric",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-23",
-    "source": "linkedin",
-    "title": "Director of Sales",
-    "url": "https://il.linkedin.com/jobs/view/director-of-sales-at-vetric-4504686095"
-  },
-  {
     "company": "Cyera",
     "location": "Tel Aviv-Yafo, IL",
     "posted": "2026-12-24",
@@ -112,12 +56,21 @@
     "url": "https://www.comeet.com/jobs/cyera/17.008/senior-director-of-product-marketing-identity-security/AA.675"
   },
   {
-    "company": "Moveo Source",
-    "location": "Lod, Center District, Israel",
+    "company": "JobsSeek",
+    "found": "2026-12-30",
+    "location": "Netanya, Center District, Israel",
     "posted": "2026-12-24",
     "source": "linkedin",
-    "title": "Head of Commercial Planning & Analytics",
-    "url": "https://il.linkedin.com/jobs/view/head-of-commercial-planning-analytics-at-moveo-source-4505205299"
+    "title": "Account Director",
+    "url": "https://il.linkedin.com/jobs/view/account-director-at-jobsseek-4506129881"
+  },
+  {
+    "company": "Rapaport",
+    "location": "Ramat Gan, Tel Aviv District, Israel",
+    "posted": "2026-12-24",
+    "source": "linkedin",
+    "title": "Director of Marketing & Growth – Rapaport Price List",
+    "url": "https://il.linkedin.com/jobs/view/director-of-marketing-growth-%E2%80%93-rapaport-price-list-at-rapaport-4504209598"
   },
   {
     "company": "ScaleOps",
@@ -136,28 +89,12 @@
     "url": "https://il.linkedin.com/jobs/view/head-of-partnerships-alliances-at-scytale-4506155592"
   },
   {
-    "company": "Five Sigma - AI Claims Management",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-25",
-    "source": "linkedin",
-    "title": "Head of Global Delivery",
-    "url": "https://il.linkedin.com/jobs/view/head-of-global-delivery-at-five-sigma-ai-claims-management-4505251112"
-  },
-  {
     "company": "adidas",
     "location": "Holon, Tel Aviv District, Israel",
     "posted": "2026-12-26",
     "source": "linkedin",
     "title": "SR. Director WHS & Franchise, Israel",
     "url": "https://il.linkedin.com/jobs/view/sr-director-whs-franchise-israel-at-adidas-4488532887"
-  },
-  {
-    "company": "ACS Motion Control",
-    "location": "Yoqneam Illit, North District, Israel",
-    "posted": "2026-12-27",
-    "source": "linkedin",
-    "title": "Global VP Operations",
-    "url": "https://il.linkedin.com/jobs/view/global-vp-operations-at-acs-motion-control-4505525378"
   },
   {
     "company": "Dot Compliance",
@@ -174,30 +111,6 @@
     "source": "linkedin",
     "title": "Director of Strategic Division & Enterprise Sales",
     "url": "https://il.linkedin.com/jobs/view/director-of-strategic-division-enterprise-sales-at-dun-bradstreet-israel-ltd-4505505862"
-  },
-  {
-    "company": "Immunai",
-    "location": "Ramat Gan, IL",
-    "posted": "2026-12-27",
-    "source": "comeet:37.009",
-    "title": "Director of AI Product Management",
-    "url": "https://www.comeet.com/jobs/immunai/37.009/director-of-ai-product-management/97.67A"
-  },
-  {
-    "company": "Nova Ltd.",
-    "location": "Rehovot, Center District, Israel",
-    "posted": "2026-12-28",
-    "source": "linkedin",
-    "title": "AI Director",
-    "url": "https://il.linkedin.com/jobs/view/ai-director-at-nova-ltd-4496276986"
-  },
-  {
-    "company": "Pagaya",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-28",
-    "source": "linkedin",
-    "title": "Director of Business Applications & AI",
-    "url": "https://il.linkedin.com/jobs/view/director-of-business-applications-ai-at-pagaya-4506822481"
   },
   {
     "company": "Quantum Machines",
@@ -222,14 +135,6 @@
     "source": "linkedin",
     "title": "Chief Commercial Officer",
     "url": "https://il.linkedin.com/jobs/view/chief-commercial-officer-at-arcora-4505072353"
-  },
-  {
-    "company": "BTC searching",
-    "location": "Center District, Israel",
-    "posted": "2026-12-29",
-    "source": "linkedin",
-    "title": "VP Sales – International Markets (ROW)",
-    "url": "https://il.linkedin.com/jobs/view/vp-sales-%E2%80%93-international-markets-row-at-btc-searching-4507043115"
   },
   {
     "company": "GeoEdge",
@@ -264,6 +169,23 @@
     "url": "https://il.linkedin.com/jobs/view/vice-president-of-sales-at-septier-communication-4505078218"
   },
   {
+    "company": "AI21 Labs",
+    "found": "2026-12-30",
+    "location": "Tel Aviv-Yafo, IL",
+    "posted": "2026-12-30",
+    "source": "comeet:E6.001",
+    "title": "VP of Go-To-Market",
+    "url": "https://www.ai21.com/careers/"
+  },
+  {
+    "company": "Airwallex",
+    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+    "posted": "2026-12-30",
+    "source": "linkedin",
+    "title": "Sales Director, Israel",
+    "url": "https://il.linkedin.com/jobs/view/sales-director-israel-at-airwallex-4497449874"
+  },
+  {
     "company": "Ceragon",
     "location": "Rosh Ha'ayin, IL",
     "posted": "2026-12-30",
@@ -288,20 +210,52 @@
     "url": "https://www.ceragon.com/about-ceragon/careers/director-of-product-solutions-marketing-48-775"
   },
   {
-    "company": "DealHub",
-    "location": "Holon, IL",
-    "posted": "2026-12-30",
-    "source": "comeet:86.005",
-    "title": "Director of Customer Success Operations",
-    "url": "https://dealhub.io/careers/c6.464/director-of-customer-success-operations/"
-  },
-  {
-    "company": "Genpact",
-    "location": "Netanya, Center District, Israel",
+    "company": "IBI Investment House",
+    "location": "Tel Aviv District, Israel",
     "posted": "2026-12-30",
     "source": "linkedin",
-    "title": "Director of Artificial Intelligence",
-    "url": "https://il.linkedin.com/jobs/view/director-of-artificial-intelligence-at-genpact-4505344918"
+    "title": "VP Operations & Transformation - Position No. 1736",
+    "url": "https://il.linkedin.com/jobs/view/vp-operations-transformation-position-no-1736-at-ibi-investment-house-4473463676"
+  },
+  {
+    "company": "Immunai",
+    "location": "Ramat Gan, IL",
+    "posted": "2026-12-30",
+    "source": "comeet:37.009",
+    "title": "Director of AI Product Management",
+    "url": "https://www.comeet.com/jobs/immunai/37.009/director-of-ai-product-management/97.67A"
+  },
+  {
+    "company": "JFrog",
+    "location": "Tel Aviv, Israel",
+    "posted": "2026-12-30",
+    "source": "greenhouse:jfrog",
+    "title": "Director of Product Management, AI Security",
+    "url": "https://join.jfrog.com/job/?job=8427429&gh_jid=8427429"
+  },
+  {
+    "company": "JFrog",
+    "location": "Tel Aviv/ Netanya, Israel",
+    "posted": "2026-12-30",
+    "source": "greenhouse:jfrog",
+    "title": "Director of Product Management - Business Applications",
+    "url": "https://join.jfrog.com/job/?job=8438841&gh_jid=8438841"
+  },
+  {
+    "company": "JFrog",
+    "location": "Tel Aviv/ Netanya, Israel",
+    "posted": "2026-12-30",
+    "source": "greenhouse:jfrog",
+    "title": "Director of Product Marketing, Governance",
+    "url": "https://join.jfrog.com/job/?job=8419108&gh_jid=8419108"
+  },
+  {
+    "company": "JFrog",
+    "location": "tel aviv",
+    "posted": "2026-12-30",
+    "source": "greenhouse:jfrog",
+    "title": "VP of Professional Services",
+    "url": "https://join.jfrog.com/job/?job=8474612&gh_jid=8474612"
   },
   {
     "company": "Lumenis",
@@ -318,5 +272,14 @@
     "source": "comeet:83.00A",
     "title": "Director Content & Corporate Marketing",
     "url": "https://personetics.com/us/careers/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
+  },
+  {
+    "company": "SciPlay",
+    "found": "2026-12-30",
+    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+    "posted": "2026-12-30",
+    "source": "linkedin",
+    "title": "General Manager",
+    "url": "https://il.linkedin.com/jobs/view/general-manager-at-sciplay-4507381022"
   }
 ]
