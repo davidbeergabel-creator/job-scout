@@ -1,20 +1,29 @@
 [
   {
-    "company": "iLeadX - Executive search",
+    "company": "HR Home",
     "found": "2026-12-31",
-    "location": "Tel Aviv District, Israel",
-    "posted": "2026-12-30",
-    "source": "linkedin",
-    "title": "VP Global Delivery & Customer Operations",
-    "url": "https://il.linkedin.com/jobs/view/vp-global-delivery-customer-operations-at-ileadx-executive-search-4505371769"
-  },
-  {
-    "company": "Recruitx",
-    "found": "2026-12-31",
-    "location": "Herzliya, Tel Aviv District, Israel",
+    "location": "Center District, Israel",
     "posted": "2026-12-31",
     "source": "linkedin",
-    "title": "Head of User Acquisition & Performance Marketing JB-5821",
-    "url": "https://il.linkedin.com/jobs/view/head-of-user-acquisition-performance-marketing-jb-5821-at-recruitx-4507587039"
+    "title": "Director of Strategic Growth & Investments",
+    "url": "https://il.linkedin.com/jobs/view/director-of-strategic-growth-investments-at-hr-home-4506711473"
+  },
+  {
+    "company": "CyberproAI",
+    "found": "2026-12-31",
+    "location": "Raanana, Center District, Israel",
+    "posted": "2026-12-30",
+    "source": "linkedin",
+    "title": "Head of Artificial Intelligence",
+    "url": "https://il.linkedin.com/jobs/view/head-of-artificial-intelligence-at-cyberproai-4507377798"
+  },
+  {
+    "company": "LTX.io",
+    "found": "2026-12-31",
+    "location": "Jerusalem District, Israel",
+    "posted": "2026-12-30",
+    "source": "linkedin",
+    "title": "Director, Applied Physical AI",
+    "url": "https://il.linkedin.com/jobs/view/director-applied-physical-ai-at-ltx-io-4507017806"
   }
 ]
