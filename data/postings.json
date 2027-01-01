@@ -56,14 +56,6 @@
     "url": "https://www.comeet.com/jobs/cyera/17.008/senior-director-of-product-marketing-identity-security/AA.675"
   },
   {
-    "company": "Five Sigma - AI Claims Management",
-    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-    "posted": "2026-12-25",
-    "source": "linkedin",
-    "title": "Head of Global Delivery",
-    "url": "https://il.linkedin.com/jobs/view/head-of-global-delivery-at-five-sigma-ai-claims-management-4505251112"
-  },
-  {
     "company": "adidas",
     "location": "Holon, Tel Aviv District, Israel",
     "posted": "2026-12-26",
@@ -185,7 +177,6 @@
   },
   {
     "company": "CyberproAI",
-    "found": "2026-12-31",
     "location": "Raanana, Center District, Israel",
     "posted": "2026-12-30",
     "source": "linkedin",
@@ -258,7 +249,6 @@
   },
   {
     "company": "LTX.io",
-    "found": "2026-12-31",
     "location": "Jerusalem District, Israel",
     "posted": "2026-12-30",
     "source": "linkedin",
@@ -299,28 +289,11 @@
   },
   {
     "company": "HR Home",
-    "found": "2026-12-31",
     "location": "Center District, Israel",
     "posted": "2026-12-31",
     "source": "linkedin",
     "title": "Director of Strategic Growth & Investments",
     "url": "https://il.linkedin.com/jobs/view/director-of-strategic-growth-investments-at-hr-home-4506711473"
-  },
-  {
-    "company": "Lumenis",
-    "location": "Petah Tikva, IL",
-    "posted": "2026-12-31",
-    "source": "comeet:A1.00C",
-    "title": "Director of operations",
-    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-of-operations/all/"
-  },
-  {
-    "company": "Personetics",
-    "location": "Giv'atayim, IL",
-    "posted": "2026-12-31",
-    "source": "comeet:83.00A",
-    "title": "Director Content & Corporate Marketing",
-    "url": "https://personetics.com/us/careers/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/?t=1797748898582"
   },
   {
     "company": "Recruitx",
@@ -329,5 +302,21 @@
     "source": "linkedin",
     "title": "Head of User Acquisition & Performance Marketing JB-5821",
     "url": "https://il.linkedin.com/jobs/view/head-of-user-acquisition-performance-marketing-jb-5821-at-recruitx-4507587039"
+  },
+  {
+    "company": "Lumenis",
+    "location": "Petah Tikva, IL",
+    "posted": "2027-01-01",
+    "source": "comeet:A1.00C",
+    "title": "Director of operations",
+    "url": "https://lumenis.com/about/careers/co/pollogen-ptv-israel/6C.477/director-of-operations/all/"
+  },
+  {
+    "company": "Personetics",
+    "location": "Giv'atayim, IL",
+    "posted": "2027-01-01",
+    "source": "comeet:83.00A",
+    "title": "Director Content & Corporate Marketing",
+    "url": "https://personetics.com/us/careers/co/tel-aviv-israel/C8.575/director-content-corporate-marketing/all/"
   }
 ]
