@@ -15,25 +15,29 @@
   "linkedin": {
     "error": "429: <html><head>\n    <meta http-equiv=\"refresh\" content=\"1;url=https://www.linkedin.com\" />\n    <script type=\"text/javascrip",
     "requests": 12,
-    "results": 51,
+    "results": 46,
     "statuses": [
       200,
       200,
       200,
       200,
-      429,
       200,
       429,
       200,
-      429,
+      200,
+      200,
       200,
       200,
       200
     ]
   },
-  "new": 0,
-  "notion": "nothing new",
-  "raw": 3482,
-  "relevant": 40,
-  "run": "2027-01-01T10:58:10+00:00"
+  "new": 1,
+  "notion": {
+    "created": 0,
+    "failed": 0,
+    "skipped": 1
+  },
+  "raw": 3475,
+  "relevant": 41,
+  "run": "2027-01-01T21:41:36+00:00"
 }
